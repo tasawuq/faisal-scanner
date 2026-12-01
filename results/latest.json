@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-01T10:42:53.486442+00:00",
- "generated_at_et": "2026-12-01T05:42:53.486442-05:00",
+ "generated_at_utc": "2026-12-01T10:52:53.486658+00:00",
+ "generated_at_et": "2026-12-01T05:52:53.486658-05:00",
  "session": "pre",
  "provider": "yahoo",
  "funnel": {
@@ -20,7 +20,7 @@
   "ready": 0,
   "watch": 90,
   "momentum": 0,
-  "ext_quotes": 60,
+  "ext_quotes": 41,
   "ext_movers_5pct": 0
  },
  "ready": [],
@@ -234,8 +234,8 @@
     "last_split": "عكسي 1:24 (2026-11-16)",
     "short_available": null,
     "short_pct_float": 0.0069999998,
-    "ext_price": 2.997,
-    "ext_chg": -0.001000007,
+    "ext_price": 2.99,
+    "ext_chg": null,
     "ext_session": "pre"
    },
    "news": []
@@ -664,8 +664,8 @@
     "last_split": "عكسي 1:100 (2026-06-18)",
     "short_available": null,
     "short_pct_float": 0.013300001,
-    "ext_price": 1.1578,
-    "ext_chg": 0.015614012,
+    "ext_price": 1.14,
+    "ext_chg": null,
     "ext_session": "pre"
    },
    "news": []
@@ -870,8 +870,8 @@
     "last_split": null,
     "short_available": null,
     "short_pct_float": 0.1725,
-    "ext_price": 0.3481,
-    "ext_chg": -0.012482226999999999,
+    "ext_price": 0.343,
+    "ext_chg": null,
     "ext_session": "pre"
    },
    "news": []
@@ -1088,8 +1088,8 @@
     "last_split": "عكسي 1:12 (2026-08-04)",
     "short_available": null,
     "short_pct_float": 0.024600001,
-    "ext_price": 1.32,
-    "ext_chg": 0.039370136,
+    "ext_price": 1.29,
+    "ext_chg": null,
     "ext_session": "pre"
    },
    "news": []
@@ -1310,7 +1310,7 @@
     "last_split": "عكسي 1:10 (2026-11-16)",
     "short_available": null,
     "ext_price": 1.12,
-    "ext_chg": 0.046728926,
+    "ext_chg": null,
     "ext_session": "pre"
    },
    "news": []
@@ -1530,8 +1530,8 @@
     "last_split": "عكسي 1:25 (2026-10-30)",
     "short_available": null,
     "short_pct_float": 0.4889,
-    "ext_price": 1.14,
-    "ext_chg": 0.017857126,
+    "ext_price": 1.1498,
+    "ext_chg": null,
     "ext_session": "pre"
    },
    "news": []
@@ -1748,8 +1748,8 @@
     "last_split": "عكسي 1:100 (2026-11-17)",
     "short_available": null,
     "short_pct_float": 0.033299997,
-    "ext_price": 1.4943,
-    "ext_chg": 0.016530597,
+    "ext_price": 1.5007,
+    "ext_chg": null,
     "ext_session": "pre"
    },
    "news": []
@@ -1961,8 +1961,8 @@
     "last_split": "عكسي 1:10 (2024-07-18)",
     "short_available": null,
     "short_pct_float": 0.027,
-    "ext_price": 1.6603,
-    "ext_chg": -0.11213903,
+    "ext_price": 1.81,
+    "ext_chg": null,
     "ext_session": "pre"
    },
    "news": []
@@ -2596,7 +2596,7 @@
     "short_available": null,
     "short_pct_float": 0.0094,
     "ext_price": 1.59,
-    "ext_chg": -0.036363602,
+    "ext_chg": null,
     "ext_session": "pre"
    },
    "news": []
@@ -2811,8 +2811,8 @@
     "last_split": "عكسي 1:100 (2025-09-02)",
     "short_available": null,
     "short_pct_float": 0.3198,
-    "ext_price": 0.2952,
-    "ext_chg": -0.032131202,
+    "ext_price": 0.2981,
+    "ext_chg": null,
     "ext_session": "pre"
    },
    "news": []
@@ -8599,14 +8599,16 @@
   }
  ],
  "momentum": [],
- "errors": [],
+ "errors": [
+  "yahoo quotes empty in pre — nasdaq fallback 41/60"
+ ],
  "ext_debug": [],
  "faisal": [],
  "new_alerts": [],
  "ext_probe": {
   "AAPL": {
-   "volume": 106044.0,
-   "price": 352.41
+   "volume": 108688.0,
+   "price": 352.4573
   },
   "SNDL": {
    "volume": 1.0,

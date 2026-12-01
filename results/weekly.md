@@ -1,6 +1,16 @@
-# قائمة الارتكاز (أسلوب فيصل) — 2026-12-01T08:02 نيويورك
+# قائمة الارتكاز (أسلوب فيصل) — 2026-12-01T09:03 نيويورك
 
 كل الأسهم هنا **متابعة فقط — غير جاهزة للدخول** (ص54، ص70). الإشارة الوحيدة: اكتمال شروط ص86 على اليومي أو 4 ساعات، وبعدها طلبات Limit مقسّمة داخل المنطقة.
+
+## $SCNI — طبي — الخبر يحرّكه / بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً
+- السعر 1.814 | سحب سيولة ثم استرداد الدعم
+- البيانات: إسرائيلي - Biotechnology - قسم 1:4 (2026-11-19) افتتاح 1.48 - اعلى 1.87 - الشورت المتاح: غير متوفر - فلوت 0.32M - عدد الأسهم 0.66M - سبق صعد من 18.2 (2026-04-23) إلى 42.0 (2026-04-24) +131%
+- الأخبار: Scinai's Nine-Month Revenue Jumps 167% As CDMO Orders Exceed $8 Mln (Nov 5, 2026) | Scinai Announces $4 Mln Private Placement And Warrant Inducement; Shares Fall 16% In Premarket Trade (Oct 15, 2026) | Scinai Turns Profit In H1 Amid Shift To CDMO Operations; Stock Down (Aug 24, 2026)
+- منطقة الطلب 1.56–1.576 | طلبات Limit: 1.57 / 1.56 / 1.56 | الخروج: إغلاق يومي تحت 1.13 | الأهداف 1.83 / 1.873 | منطقة أعمق (غسل) 1.326–1.404
+- شروط ص86 (يومي): 8/11 — ناقص: اختبار الدعم وفشل الكسر، ضغط بيع سابق ثم ضعف الهبوط، محفز أو هدف علوي
+- لماذا غير جاهز: اختبار الدعم وفشل الكسر: كسر الدعم 1.56 وبقي تحته (ص17: ليس سحب سيولة بل ضعف) (ص86/ص17)؛ ضغط بيع سابق ثم ضعف الهبوط: هبط 88% من أعلى 90 يوم، والبيع ما ضعف بعد (ص85)؛ محفز أو هدف علوي: تحت مقاومة مباشرة 1.83 (+17.1%) والخسارة −28.4% (ص66/ص84/ص88)؛ الخسارة من متوسط الطلبات للوقف 28% أكبر من 15% (ص54)
+- متى يكون جاهزاً: اختبار منطقة 1.56–1.58 وفشل كسرها (أو سحب سيولة تحت 1.13 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.25–1.4، ص54)
+- ⚠️ سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)
 
 ## $VCIG — ارتكاز
 - السعر 3.1 | ارتكاز عند الدعم — بانتظار التأكيد
@@ -12,7 +22,7 @@
 - متى يكون جاهزاً: اختبار منطقة 2.63–2.65 وفشل كسرها (أو سحب سيولة تحت 2.63 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (2.1–2.36، ص54)
 
 ## $CXAI — بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً / 🚩 علم/اختراق بعد قاعدة
-- السعر 1.4 (بري/أفتر 1.3) | 🚩 اختراق مقاومة قريبة بعد قاعدة — بانتظار إعادة الاختبار
+- السعر 1.4 (بري/أفتر 1.42) | 🚩 اختراق مقاومة قريبة بعد قاعدة — بانتظار إعادة الاختبار
 - البيانات: أمريكي - Software - Application - قسم 1:50 (2026-08-18) افتتاح 4.35 - اعلى 4.88 - الشورت المتاح: غير متوفر - فلوت 2.45M - عدد الأسهم 2.57M - سبق صعد من 6.55 (2026-05-14) إلى 16.75 (2026-06-04) +156%
 - الأخبار: CXApp (CXAI) Q3 2026 Earnings Call Transcript (Nov 5, 2026) | CXApp Inc. Enters Standstill Agreement with Avondale Capital and Authorizes $1,000,000 Share Repurchase Program (Oct 22, 2026) | CXApp (CXAI) Q1 2026 Earnings Call Transcript (May 20, 2026)
 - منطقة الطلب 1.313–1.353 | طلبات Limit: 1.35 / 1.34 / 1.32 | الخروج: إغلاق يومي تحت 1.3 | الأهداف 1.42 / 1.453 | منطقة أعمق (غسل) 1.247–1.285
@@ -23,7 +33,7 @@
 ## $ONCO — طبي — الخبر يحرّكه / فلووت منخفض جداً / قاع نظيف
 - السعر 2.8 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Biotechnology - قسم 1:10 (2026-11-06) افتتاح 5.68 - اعلى 7.82 - الشورت المتاح: غير متوفر - فلوت 0.82M - عدد الأسهم 0.82M - سبق صعد من 220.0 (2026-03-09) إلى 673.0 (2026-03-27) +206%
-- الأخبار: Intel Stock Fell Again in November. History Says What December Usually Brings. (Dec 1, 2026) | Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next. (Dec 1, 2026) | Black Friday 2026 Spending Just Hit a Record High. 3 Stocks to Buy Now to Profit From the Trend. (Dec 1, 2026)
+- الأخبار: NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results (Dec 1, 2026) | Telefônica Brasil S.A. Announces Date of Payment of Interest on Capital Declared in March 2026 (Dec 1, 2026) | COPT Defense Properties Announces President & Chief Executive Officer Stephen E. Budorick to Take a Temporary Medical Leave of Absence, Names Britt A. Snider as Interim President & Chief Executive Officer (Dec 1, 2026)
 - منطقة الطلب 2.76–2.85 | طلبات Limit: 2.84 / 2.8 / 2.76 | الخروج: إغلاق يومي تحت 2.76 | الأهداف 2.99 / 3.21 | منطقة أعمق (غسل) 2.346–2.484
 - شروط ص86 (يومي): 6/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، RSI وصل 23–27، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 3.86 فوق السعر) (ص66/ص82/ص84/ص86)؛ RSI وصل 23–27: أدنى RSI 31 (الحالي 38) (ص65/ص86)؛ تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 2.77 مو أعلى من اللي قبله 2.85، والشموع تتقلص (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 286K مقابل متوسط شموع البيع 320K (ص85/ص86)
@@ -70,7 +80,7 @@
 - ⚠️ توه مدبل: من 0.14 إلى 3.92
 
 ## $WFF — فلووت منخفض جداً / نموذج W
-- السعر 1.12 (بري/أفتر 1.15) | نموذج W قيد التكوين
+- السعر 1.12 (بري/أفتر 1.14) | نموذج W قيد التكوين
 - البيانات: ماليزي - Specialty Industrial Machinery - قسم 1:25 (2026-10-30) افتتاح 1.64 - اعلى 1.7 - الشورت المتاح: غير متوفر - فلوت 0.55M - عدد الأسهم 2.51M - سبق صعد من 43.75 (2026-10-09) إلى 1265.0 (2026-10-12) +2791%
 - الأخبار: WF Holding Limited Announces Partial Exercise of Over-Allotment Option in Initial Public Offering, Raising Additional $960,000 (May 7, 2025)
 - منطقة الطلب 0.931–1.02 | طلبات Limit: 1.02 / 0.9755 / 0.931 | الخروج: إغلاق يومي تحت 0.931 | الأهداف 1.13 / 1.3 | منطقة أعمق (غسل) 0.7913–0.8379
@@ -80,7 +90,7 @@
 - ⚠️ شمعة ضخ/تصريف قبل 0 يوم (طار إلى 1.49 وأغلق 1.12 بفوليوم 9x)
 
 ## $RCT — فلووت منخفض جداً / قاع نظيف
-- السعر 1.495 (بري/أفتر 1.536) | سحب سيولة ثم استرداد الدعم
+- السعر 1.495 (بري/أفتر 1.54) | سحب سيولة ثم استرداد الدعم
 - البيانات: بريطاني - Software - Application - قسم 1:100 (2026-11-17) افتتاح 3.03 - اعلى 3.23 - الشورت المتاح: غير متوفر - فلوت 0.23M - عدد الأسهم 1.40M - سبق صعد من 56.2 (2026-04-10) إلى 139.0 (2026-04-13) +147%
 - الأخبار: RedCloud Holdings Consensus Price Target Increased 9,900% to $637.50 (Nov 24, 2026) | RedCloud Holdings Stock Surges 96% After Signing Upto $30 Mln Saudi Licensing Deal (Apr 13, 2026) | RedCloud Signs Up To $30 Mln Saudi Licensing Agreement For RAID Deployment; Shares Surge (Apr 13, 2026)
 - منطقة الطلب 1.46–1.475 | طلبات Limit: 1.47 / 1.47 / 1.47 | الخروج: إغلاق يومي تحت 1.44 | الأهداف 1.583 / 1.6 | منطقة أعمق (غسل) 1.241–1.314
@@ -102,7 +112,7 @@
 ## $NWGL — فلووت منخفض جداً / قاع نظيف
 - السعر 2.09 | سحب سيولة ثم استرداد الدعم
 - البيانات: Macau - Lumber & Wood Production - قسم 1:80 (2026-11-06) افتتاح 2.21 - اعلى 8.32 - الشورت المتاح: غير متوفر - فلوت 0.09M - عدد الأسهم 0.56M - سبق صعد من 27.76 (2026-08-18) إلى 158.4 (2026-09-15) +471%
-- الأخبار: Intel Stock Fell Again in November. History Says What December Usually Brings. (Dec 1, 2026) | Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next. (Dec 1, 2026) | Black Friday 2026 Spending Just Hit a Record High. 3 Stocks to Buy Now to Profit From the Trend. (Dec 1, 2026)
+- الأخبار: NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results (Dec 1, 2026) | Telefônica Brasil S.A. Announces Date of Payment of Interest on Capital Declared in March 2026 (Dec 1, 2026) | COPT Defense Properties Announces President & Chief Executive Officer Stephen E. Budorick to Take a Temporary Medical Leave of Absence, Names Britt A. Snider as Interim President & Chief Executive Officer (Dec 1, 2026)
 - منطقة الطلب 1.81–1.828 | طلبات Limit: 1.82 / 1.82 / 1.81 | الخروج: إغلاق يومي تحت 1.75 | الأهداف 2.21 / 2.3 | منطقة أعمق (غسل) 1.538–1.629
 - شروط ص86 (يومي): 8/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 2.58 فوق السعر) (ص66/ص82/ص84/ص86)؛ فوليوم يتحسن مع الارتداد: فوليومها 98K مقابل متوسط شموع البيع 133K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)؛ مرور وقت كافٍ بعد شمعة الضخ/التصريف (ص10، ص20)
@@ -140,7 +150,7 @@
 - ⚠️ سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)
 
 ## $WORX — فلووت منخفض جداً / قاع نظيف
-- السعر 1.27 (بري/أفتر 1.32) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 1.27 (بري/أفتر 1.25) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Health Information Services - قسم 1:12 (2026-08-04) افتتاح 3.0 - اعلى 7.48 - الشورت المتاح: غير متوفر - فلوت 1.39M - عدد الأسهم 1.39M - سبق صعد من 1.07 (2026-10-16) إلى 4.58 (2026-10-20) +328%
 - الأخبار: Biotech Stocks Rally: SLN Soars 125%, WORX Jumps 105%, IRON Gains 41% (Oct 19, 2026)
 - منطقة الطلب 1.07–1.081 | طلبات Limit: 1.08 / 1.08 / 1.08 | الخروج: إغلاق يومي تحت 1.07 | الأهداف 1.28 / 1.397 | منطقة أعمق (غسل) 0.9095–0.963
@@ -150,7 +160,7 @@
 - ⚠️ شمعة ضخ/تصريف قبل 17 يوم (طار إلى 1.91 وأغلق 1.55 بفوليوم 71x)
 
 ## $WOK — صيني عالي التذبذب ⚠️ / طبي — الخبر يحرّكه
-- السعر 1.14 (بري/أفتر 1.124) | سحب سيولة ثم استرداد الدعم
+- السعر 1.14 (بري/أفتر 1.121) | سحب سيولة ثم استرداد الدعم
 - البيانات: صيني - Medical Devices - قسم 1:100 (2026-06-18) افتتاح 5.69 - اعلى 5.74 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 4.42M - سبق صعد من 19.2 (2026-05-11) إلى 733.0 (2026-05-12) +3718%
 - الأخبار: WORK Medical Announces 1-for-100 Reverse Stock Split Effective June 18; Stock Down (Jun 16, 2026) | Pre-Market Movers: TNGX, WOK, GOCO Set The Path (Jun 8, 2026) | Weekly Buzz: Lilly Posts Positive Trial Data, Rigel Licenses PROTAC Drug, BMY Strikes $15.2B Deal (May 15, 2026)
 - منطقة الطلب 1.09–1.101 | طلبات Limit: 1.1 / 1.1 / 1.1 | الخروج: إغلاق يومي تحت 1.01 | الأهداف 1.16 / 1.19 | منطقة أعمق (غسل) 0.9999–1.03
@@ -212,7 +222,7 @@
 ## $WHLR — فلووت منخفض جداً / قاع نظيف
 - السعر 1.24 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - REIT - Retail - قسم 1:4 (2026-11-30) افتتاح 1.57 - اعلى 1.77 - الشورت المتاح: غير متوفر - فلوت 1.67M - عدد الأسهم 2.22M - سبق صعد من 39.6 (2026-09-22) إلى 209.04 (2026-09-23) +428%
-- الأخبار: Wheeler Real Estate Investment Trust, Inc. Announces One-for-Four Reverse Stock Split (Nov 24, 2026) | Wheeler Real Estate Investment Trust, Inc. Enters Into Additional Note Purchase Agreements for $5,306,000 in Promissory Notes (Nov 20, 2026) | Wheeler Real Estate Investment Trust, Inc. to Pay December 31, 2026 Note Interest in Series D Preferred Stock (Nov 19, 2026)
+- الأخبار: Morning Market Movers: JEM, LICN, TDIC, FCUV See Big Swings (Dec 1, 2026) | Wheeler Real Estate Investment Trust, Inc. Announces One-for-Four Reverse Stock Split (Nov 24, 2026) | Wheeler Real Estate Investment Trust, Inc. Enters Into Additional Note Purchase Agreements for $5,306,000 in Promissory Notes (Nov 20, 2026)
 - منطقة الطلب 1.228–1.24 | طلبات Limit: 1.24 / 1.23 / 1.23 | الخروج: إغلاق يومي تحت 1.23 | الأهداف 1.404 / 1.436 | منطقة أعمق (غسل) 1.044–1.105
 - شروط ص86 (يومي): 7/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.74 فوق السعر) (ص66/ص82/ص84/ص86)؛ تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 1.23 مو أعلى من اللي قبله 1.24، والشموع تتقلص (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 370K مقابل متوسط شموع البيع 2190K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)
@@ -261,7 +271,7 @@
 ## $CIIT — صيني عالي التذبذب ⚠️ / فلووت منخفض جداً / قاع نظيف
 - السعر 1.25 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: صيني (هونغ كونغ) - Integrated Freight & Logistics - قسم 1:10 (2026-07-20) افتتاح 3.19 - اعلى 4.09 - الشورت المتاح: غير متوفر - فلوت 0.95M - عدد الأسهم 1.18M - سبق صعد من 10.3 (2026-06-03) إلى 46.5 (2026-06-10) +351%
-- الأخبار: Intel Stock Fell Again in November. History Says What December Usually Brings. (Dec 1, 2026) | Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next. (Dec 1, 2026) | Black Friday 2026 Spending Just Hit a Record High. 3 Stocks to Buy Now to Profit From the Trend. (Dec 1, 2026)
+- الأخبار: NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results (Dec 1, 2026) | Telefônica Brasil S.A. Announces Date of Payment of Interest on Capital Declared in March 2026 (Dec 1, 2026) | COPT Defense Properties Announces President & Chief Executive Officer Stephen E. Budorick to Take a Temporary Medical Leave of Absence, Names Britt A. Snider as Interim President & Chief Executive Officer (Dec 1, 2026)
 - منطقة الطلب 1.12–1.131 | طلبات Limit: 1.13 / 1.13 / 1.13 | الخروج: إغلاق يومي تحت 1.12 | الأهداف 1.262 / 1.35 | منطقة أعمق (غسل) 0.952–1.008
 - شروط ص86 (يومي): 4/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، RSI وصل 23–27، دعم/قاع واضح، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.66 فوق السعر) (ص66/ص82/ص84/ص86)؛ RSI وصل 23–27: أدنى RSI 30 (الحالي 37) (ص65/ص86)؛ دعم/قاع واضح: منطقة 1.12–1.13 لمسها 1 مرات خلال 3 يوم — ما تكوّنت قاعدة بعد (أقل من أسبوع) (ص86)؛ اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)
@@ -339,7 +349,7 @@
 ## $MNDR — بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً
 - السعر 1.38 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: سنغافوري - Health Information Services - قسم 1:6 (2026-06-29) افتتاح 3.0 - اعلى 5.67 - الشورت المتاح: غير متوفر - فلوت 0.98M - عدد الأسهم 1.08M - سبق صعد من 0.76 (2026-10-09) إلى 5.67 (2026-10-12) +646%
-- الأخبار: Intel Stock Fell Again in November. History Says What December Usually Brings. (Dec 1, 2026) | Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next. (Dec 1, 2026) | Black Friday 2026 Spending Just Hit a Record High. 3 Stocks to Buy Now to Profit From the Trend. (Dec 1, 2026)
+- الأخبار: NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results (Dec 1, 2026) | Telefônica Brasil S.A. Announces Date of Payment of Interest on Capital Declared in March 2026 (Dec 1, 2026) | COPT Defense Properties Announces President & Chief Executive Officer Stephen E. Budorick to Take a Temporary Medical Leave of Absence, Names Britt A. Snider as Interim President & Chief Executive Officer (Dec 1, 2026)
 - منطقة الطلب 1.27–1.283 | طلبات Limit: 1.28 / 1.27 / 1.27 | الخروج: إغلاق يومي تحت 0.5 | الأهداف 1.4 / 1.42 | منطقة أعمق (غسل) 1.188–1.224
 - شروط ص86 (يومي): 5/11 — ناقص: RSI وصل 23–27، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، ضغط بيع سابق ثم ضعف الهبوط، ما فيه شموع حمراء طويلة قرب القاع، محفز أو هدف علوي
 - لماذا غير جاهز: RSI وصل 23–27: أدنى RSI 32 (الحالي 61) (ص65/ص86)؛ اختبار الدعم وفشل الكسر: كسر الدعم 1.27 وبقي تحته (ص17: ليس سحب سيولة بل ضعف) (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 0.5 مو أعلى من اللي قبله 0.76، والشموع ما تقلصت (ص12/ص13)؛ ضغط بيع سابق ثم ضعف الهبوط: هبط 76% من أعلى 90 يوم، والبيع ما ضعف بعد (ص85)
@@ -466,7 +476,7 @@
 ## $SSM — فلووت منخفض جداً / قاع نظيف
 - السعر 0.71 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: ألماني - Auto Manufacturers - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 3.58M - عدد الأسهم 3.72M - سبق صعد من 1.05 (2026-09-25) إلى 3.09 (2026-10-02) +194%
-- الأخبار: Intel Stock Fell Again in November. History Says What December Usually Brings. (Dec 1, 2026) | Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next. (Dec 1, 2026) | Black Friday 2026 Spending Just Hit a Record High. 3 Stocks to Buy Now to Profit From the Trend. (Dec 1, 2026)
+- الأخبار: Will Nvidia's Stock Take Off Before the End of 2026? (Dec 1, 2026) | Should You Buy Broadcom Stock Before Dec. 9? The Answer Might Surprise You. (Dec 1, 2026) | NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results (Dec 1, 2026)
 - منطقة الطلب 0.647–0.6535 | طلبات Limit: 0.6534 / 0.6502 / 0.6471 | الخروج: إغلاق يومي تحت 0.647 | الأهداف 0.75 / 0.79 | منطقة أعمق (غسل) 0.55–0.5823
 - شروط ص86 (يومي): 5/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، RSI وصل 23–27، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.8369 فوق السعر) (ص66/ص82/ص84/ص86)؛ RSI وصل 23–27: أدنى RSI 31 (الحالي 35) (ص65/ص86)؛ اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع تتقلص (ص12/ص13)
@@ -524,7 +534,7 @@
 ## $FABC — بعد ارتداد أول — ينتظر Retest
 - السعر 1.5 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Semiconductors - قسم 1:16 (2025-06-26) - الشورت المتاح: غير متوفر - فلوت 6.29M - عدد الأسهم 7.59M - سبق صعد من 1.64 (2026-03-30) إلى 5.06 (2026-04-28) +209%
-- الأخبار: Intel Stock Fell Again in November. History Says What December Usually Brings. (Dec 1, 2026) | Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next. (Dec 1, 2026) | Black Friday 2026 Spending Just Hit a Record High. 3 Stocks to Buy Now to Profit From the Trend. (Dec 1, 2026)
+- الأخبار: Will Nvidia's Stock Take Off Before the End of 2026? (Dec 1, 2026) | Should You Buy Broadcom Stock Before Dec. 9? The Answer Might Surprise You. (Dec 1, 2026) | NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results (Dec 1, 2026)
 - منطقة الطلب 1.43–1.444 | طلبات Limit: 1.44 / 1.44 / 1.43 | الخروج: إغلاق يومي تحت 0.93 | الأهداف 1.511 / 1.57 | منطقة أعمق (غسل) 1.216–1.287
 - شروط ص86 (يومي): 6/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، محفز أو هدف علوي
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.51 فوق السعر) (ص66/ص82/ص84/ص86)؛ اختبار الدعم وفشل الكسر: كسر الدعم 1.43 وبقي تحته (ص17: ليس سحب سيولة بل ضعف) (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 0.93 مو أعلى من اللي قبله 1.43، والشموع ما تقلصت (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: فوليومها 87K مقابل متوسط شموع البيع 144K (ص85/ص86)
@@ -583,7 +593,7 @@
 ## $AEI — بعد ارتداد أول — ينتظر Retest
 - السعر 3.58 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Real Estate - Development - قسم 1:5 (2026-11-23) افتتاح 1.74 - اعلى 3.58 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 7.78M - سبق صعد من 1.64 (2026-11-25) إلى 3.58 (2026-11-30) +118%
-- الأخبار: Alset Inc. Announces 1-for-5 Reverse Stock Split Effective November 23, 2026 (Nov 19, 2026) | Thursday Sector Leaders: Real Estate, Auto Dealerships (Sep 11, 2025) | Alset Inc. Initiates $1 Million Stock Repurchase Program to Enhance Shareholder Value (Jun 23, 2025)
+- الأخبار: Morning Market Movers: JEM, LICN, TDIC, FCUV See Big Swings (Dec 1, 2026) | Alset Inc. Announces 1-for-5 Reverse Stock Split Effective November 23, 2026 (Nov 19, 2026) | Thursday Sector Leaders: Real Estate, Auto Dealerships (Sep 11, 2025)
 - منطقة الطلب 3.25–3.283 | طلبات Limit: 3.28 / 3.26 / 3.25 | الخروج: إغلاق يومي تحت 1.64 | الأهداف 3.715 / 4.8 | منطقة أعمق (غسل) 2.732–2.815
 - شروط ص86 (يومي): 7/11 — ناقص: اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، ضغط بيع سابق ثم ضعف الهبوط، محفز أو هدف علوي
 - لماذا غير جاهز: اختبار الدعم وفشل الكسر: كسر الدعم 3.25 وبقي تحته (ص17: ليس سحب سيولة بل ضعف) (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 1.64 مو أعلى من اللي قبله 3.25، والشموع ما تقلصت (ص12/ص13)؛ ضغط بيع سابق ثم ضعف الهبوط: هبط 61% من أعلى 90 يوم، والبيع ما ضعف بعد (ص85)؛ محفز أو هدف علوي: تحت مقاومة مباشرة 3.71 (+13.8%) والخسارة −50.1% (ص66/ص84/ص88)
@@ -612,7 +622,7 @@
 ## $MEDS — طبي — الخبر يحرّكه / بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً
 - السعر 1.17 | كسر الدعم — ينتظر الاسترداد (سحب سيولة أو فشل)
 - البيانات: أمريكي - Medical Distribution - قسم 1:50 (2026-05-26) افتتاح 3.91 - اعلى 12.31 - الشورت المتاح: غير متوفر - فلوت 4.11M - عدد الأسهم 5.72M - سبق صعد من 0.823 (2026-08-31) إلى 12.31 (2026-09-16) +1396%
-- الأخبار: Healthcare Stocks In Focus: PTHS +34%, KYMR +31%, MEDS +31%, CRVO +26%; CUE Rebounds (Nov 23, 2026) | DataMEDS AI To Acquire Cancer AI Blood Test Assets From Todos Medical Estate; Stock Up In Pre-Market (Nov 20, 2026) | DataMeds' Helomics Secures Humana Medicaid Coverage For ChemoFx Cancer Assay; Stock Up (Oct 12, 2026)
+- الأخبار: Morning Market Movers: JEM, LICN, TDIC, FCUV See Big Swings (Dec 1, 2026) | DataMEDS AI(MEDS)Converts $21.13M Convertible Debt Into Preferred Stock To Strengthen Balance Sheet (Dec 1, 2026) | Healthcare Stocks In Focus: PTHS +34%, KYMR +31%, MEDS +31%, CRVO +26%; CUE Rebounds (Nov 23, 2026)
 - منطقة الطلب 1.255–1.268 | طلبات Limit: 1.26 / 1.26 / 1.26 | الخروج: إغلاق يومي تحت 1.17 | الأهداف 1.48 / 1.556 | منطقة أعمق (غسل) 1.067–1.129
 - شروط ص86 (يومي): 5/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، ضغط بيع سابق ثم ضعف الهبوط
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.18 فوق السعر) (ص66/ص82/ص84/ص86)؛ اختبار الدعم وفشل الكسر: آخر إغلاق تحت الدعم 1.25 (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 1.17 أعلى من اللي قبله 0.493، والشموع ما تقلصت (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 5078K مقابل متوسط شموع البيع 18133K (ص85/ص86)
@@ -662,7 +672,7 @@
 ## $YMT — صيني عالي التذبذب ⚠️
 - السعر 1.07 (بري/أفتر 1.1) | سحب سيولة ثم استرداد الدعم
 - البيانات: صيني - Software - Application - قسم 1:10 (2026-11-16) افتتاح 1.51 - اعلى 1.9 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 2.53M - سبق صعد من 0.14 (2026-11-13) إلى 1.9 (2026-11-16) +1257%
-- الأخبار: EMA Reviews Zoliflodacin As WHO Backs Its Use For Drug-Resistant Gonorrhea (Dec 1, 2026) | Intel Stock Fell Again in November. History Says What December Usually Brings. (Dec 1, 2026) | Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next. (Dec 1, 2026)
+- الأخبار: Will Nvidia's Stock Take Off Before the End of 2026? (Dec 1, 2026) | Should You Buy Broadcom Stock Before Dec. 9? The Answer Might Surprise You. (Dec 1, 2026) | NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results (Dec 1, 2026)
 - منطقة الطلب 1.065–1.076 | طلبات Limit: 1.07 / 1.07 / 1.07 | الخروج: إغلاق يومي تحت 0.97 | الأهداف 1.1 / 1.15 | منطقة أعمق (غسل) 0.9053–0.9585
 - شروط ص86 (يومي): 8/11 — ناقص: فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، محفز أو هدف علوي
 - لماذا غير جاهز: فوليوم يتحسن مع الارتداد: فوليومها 18K مقابل متوسط شموع البيع 595K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)؛ محفز أو هدف علوي: تحت مقاومة مباشرة 1.1 (+2.8%) والخسارة −9.4% (ص66/ص84/ص88)؛ توه مدبل (من 0.14 إلى 1.9) — «فيه خطوره… غير امن الان» (ص59)
@@ -808,7 +818,7 @@
 ## $FRTT — طرح جديد/تاريخ قصير / فلووت منخفض جداً
 - السعر 0.45 | سحب سيولة ثم استرداد الدعم
 - البيانات: كندي - Household & Personal Products - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 4.53M - عدد الأسهم 15.2M - سبق صعد من 0.38 (2026-11-13) إلى 0.93 (2026-11-18) +145%
-- الأخبار: EMA Reviews Zoliflodacin As WHO Backs Its Use For Drug-Resistant Gonorrhea (Dec 1, 2026) | Intel Stock Fell Again in November. History Says What December Usually Brings. (Dec 1, 2026) | Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next. (Dec 1, 2026)
+- الأخبار: Will Nvidia's Stock Take Off Before the End of 2026? (Dec 1, 2026) | Should You Buy Broadcom Stock Before Dec. 9? The Answer Might Surprise You. (Dec 1, 2026) | NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results (Dec 1, 2026)
 - منطقة الطلب 0.43–0.4343 | طلبات Limit: 0.4343 / 0.4322 / 0.4301 | الخروج: إغلاق يومي تحت 0.4 | الأهداف 0.46 / 0.4815 | منطقة أعمق (غسل) 0.396–0.408
 - شروط ص86 (يومي): 7/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، محفز أو هدف علوي
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.4815 فوق السعر) (ص66/ص82/ص84/ص86)؛ فوليوم يتحسن مع الارتداد: فوليومها 67K مقابل متوسط شموع البيع 824K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)؛ محفز أو هدف علوي: تحت مقاومة مباشرة 0.46 (+6.4%) والخسارة −7.5% (ص66/ص84/ص88)
@@ -818,7 +828,7 @@
 ## $SLGB — صيني عالي التذبذب ⚠️ / فلووت منخفض جداً / قاع نظيف
 - السعر 0.141 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: صيني (هونغ كونغ) - Integrated Freight & Logistics - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 5.00M - عدد الأسهم 45.0M - سبق صعد من 0.924 (2025-12-26) إلى 4.22 (2026-01-28) +357%
-- الأخبار: EMA Reviews Zoliflodacin As WHO Backs Its Use For Drug-Resistant Gonorrhea (Dec 1, 2026) | Intel Stock Fell Again in November. History Says What December Usually Brings. (Dec 1, 2026) | Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next. (Dec 1, 2026)
+- الأخبار: Will Nvidia's Stock Take Off Before the End of 2026? (Dec 1, 2026) | Should You Buy Broadcom Stock Before Dec. 9? The Answer Might Surprise You. (Dec 1, 2026) | NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results (Dec 1, 2026)
 - منطقة الطلب 0.13–0.1313 | طلبات Limit: 0.1312 / 0.1306 / 0.13 | الخروج: إغلاق يومي تحت 0.13 | الأهداف 0.149 / 0.167 | منطقة أعمق (غسل) 0.1105–0.117
 - شروط ص86 (يومي): 5/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، RSI وصل 23–27، دعم/قاع واضح، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.1841 فوق السعر) (ص66/ص82/ص84/ص86)؛ RSI وصل 23–27: أدنى RSI 28 (الحالي 35) (ص65/ص86)؛ دعم/قاع واضح: منطقة 0.13–0.1313 لمسها 1 مرات خلال 4 يوم — ما تكوّنت قاعدة بعد (أقل من أسبوع) (ص86)؛ اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)
@@ -858,7 +868,7 @@
 ## $GLXG — صيني عالي التذبذب ⚠️ / بعد ارتداد أول — ينتظر Retest / نموذج W
 - السعر 1.155 | كسر خط العنق (W) والثبات
 - البيانات: صيني (هونغ كونغ) - Staffing & Employment Services - قسم 1:10 (2025-09-08) - الشورت المتاح: غير متوفر - فلوت 5.24M - عدد الأسهم 6.36M - سبق صعد من 0.72 (2026-06-08) إلى 4.79 (2026-06-11) +565%
-- الأخبار: EMA Reviews Zoliflodacin As WHO Backs Its Use For Drug-Resistant Gonorrhea (Dec 1, 2026) | Intel Stock Fell Again in November. History Says What December Usually Brings. (Dec 1, 2026) | Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next. (Dec 1, 2026)
+- الأخبار: Will Nvidia's Stock Take Off Before the End of 2026? (Dec 1, 2026) | Should You Buy Broadcom Stock Before Dec. 9? The Answer Might Surprise You. (Dec 1, 2026) | NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results (Dec 1, 2026)
 - منطقة الطلب 0.9898–1.02 | طلبات Limit: 1.02 / 1 / 0.9898 | الخروج: إغلاق يومي تحت 0.9797 | الأهداف 1.177 / 1.232 | منطقة أعمق (غسل) 0.9504–0.975
 - شروط ص86 (يومي): 8/11 — ناقص: اختبار الدعم وفشل الكسر، شمعة انعكاس عند الدعم، ضغط بيع سابق ثم ضعف الهبوط
 - لماذا غير جاهز: اختبار الدعم وفشل الكسر: ما رجع لاختبار 1.01 بعد أو ما ثبت فوقه (ص86/ص17)؛ شمعة انعكاس عند الدعم: ما فيه شمعة ثبات على إعادة الاختبار (ص82/ص86)؛ ضغط بيع سابق ثم ضعف الهبوط: هبط 50% من أعلى 90 يوم، والبيع ما ضعف بعد (ص85)؛ توه مدبل (من 0.6 إلى 1.2) — «فيه خطوره… غير امن الان» (ص59)

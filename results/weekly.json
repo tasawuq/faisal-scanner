@@ -1,6 +1,157 @@
 {
- "generated_at_et": "2026-12-01T08:02:53.488824-05:00",
+ "generated_at_et": "2026-12-01T09:03:32.432272-05:00",
  "items": [
+  {
+   "ticker": "SCNI",
+   "score": 12.0,
+   "price": 1.814,
+   "ext_price": null,
+   "name": "Scinai Immunotherapeutics Ltd.",
+   "type": [
+    "طبي — الخبر يحرّكه",
+    "بعد ارتداد أول — ينتظر Retest",
+    "فلووت منخفض جداً"
+   ],
+   "setup_ar": "سحب سيولة ثم استرداد الدعم",
+   "status": "WATCH",
+   "data": {
+    "float": 317985,
+    "shares": 657606,
+    "last_split": "عكسي 1:4 (2026-11-19)",
+    "split": {
+     "factor": "1:4",
+     "date": "2026-11-19",
+     "reverse": true,
+     "days": 12,
+     "recent": true,
+     "open_after": 1.4800000190734863,
+     "high_after": 1.8730000257492065
+    },
+    "country_ar": "إسرائيلي",
+    "industry": "Biotechnology",
+    "short_available": null,
+    "runner": {
+     "pct": 1.3076922109544267,
+     "from": 18.200000762939453,
+     "from_date": "2026-04-23",
+     "to": 42.0,
+     "to_date": "2026-04-24",
+     "is_runner": true
+    }
+   },
+   "news": [
+    [
+     "Nov 5, 2026",
+     "Scinai's Nine-Month Revenue Jumps 167% As CDMO Orders Exceed $8 Mln"
+    ],
+    [
+     "Oct 15, 2026",
+     "Scinai Announces $4 Mln Private Placement And Warrant Inducement; Shares Fall 16% In Premarket Trade"
+    ],
+    [
+     "Aug 24, 2026",
+     "Scinai Turns Profit In H1 Amid Shift To CDMO Operations; Stock Down"
+    ]
+   ],
+   "levels": {
+    "demand_low": 1.56,
+    "demand_high": 1.5756,
+    "orders": [
+     1.57,
+     1.56,
+     1.56
+    ],
+    "critical": 1.13,
+    "stop": 1.12,
+    "risk": 0.2835820895522387,
+    "wash_low": 1.326,
+    "wash_high": 1.404,
+    "wash_note": "10–15% تحت الدعم (ص54)",
+    "pivot": 1.559999942779541,
+    "t1": 1.8300000429153442,
+    "t2": 1.8730000257492065
+   },
+   "p86": {
+    "frame": "يومي",
+    "bar_date": "2026-11-30",
+    "met": [
+     "ma",
+     "rsi",
+     "macd",
+     "support",
+     "accum",
+     "volume",
+     "candle",
+     "red"
+    ],
+    "miss": [
+     "retest",
+     "pressure",
+     "target"
+    ],
+    "checks": {
+     "ma": [
+      true,
+      "كان تحت المتوسطات الثلاثة خلال القاعدة، وبدأ يستعيدها: أغلق فوق MA20 1.72"
+     ],
+     "rsi": [
+      true,
+      "أدنى RSI 22 (الحالي 38)"
+     ],
+     "macd": [
+      true,
+      "الهيستوجرام يتحسن"
+     ],
+     "support": [
+      true,
+      "منطقة 1.56–1.58 لمسها 2 مرات خلال 18 يوم"
+     ],
+     "retest": [
+      false,
+      "كسر الدعم 1.56 وبقي تحته (ص17: ليس سحب سيولة بل ضعف)"
+     ],
+     "volume": [
+      true,
+      "فوليومها 38K مقابل متوسط شموع البيع 32K"
+     ],
+     "candle": [
+      true,
+      "مطرقة (Hammer) عند الدعم"
+     ],
+     "accum": [
+      true,
+      "لا ينطبق — سحب سيولة نوع سلوك ثاني غير التجميع (ص9)"
+     ],
+     "pressure": [
+      false,
+      "هبط 88% من أعلى 90 يوم، والبيع ما ضعف بعد"
+     ],
+     "red": [
+      true,
+      "ما فيه"
+     ],
+     "target": [
+      false,
+      "تحت مقاومة مباشرة 1.83 (+17.1%) والخسارة −28.4%"
+     ]
+    }
+   },
+   "not_ready": [
+    "اختبار الدعم وفشل الكسر: كسر الدعم 1.56 وبقي تحته (ص17: ليس سحب سيولة بل ضعف) (ص86/ص17)",
+    "ضغط بيع سابق ثم ضعف الهبوط: هبط 88% من أعلى 90 يوم، والبيع ما ضعف بعد (ص85)",
+    "محفز أو هدف علوي: تحت مقاومة مباشرة 1.83 (+17.1%) والخسارة −28.4% (ص66/ص84/ص88)",
+    "الخسارة من متوسط الطلبات للوقف 28% أكبر من 15% (ص54)"
+   ],
+   "ready_when": "اختبار منطقة 1.56–1.58 وفشل كسرها (أو سحب سيولة تحت 1.13 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.25–1.4، ص54)",
+   "flags": [
+    "سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)"
+   ],
+   "tags": [
+    "تقسيم عكسي حديث 1:4 (2026-11-19) — افتتح بعده 1.48 وأعلى سعر 1.87",
+    "فلووت 0.32M 🔥 (ص8: أقل من 5M قوي وخطر)",
+    "Former Runner: صعد 131% من 18.2 (2026-04-23) إلى 42.0 (2026-04-24)"
+   ]
+  },
   {
    "ticker": "VCIG",
    "score": 12.0,
@@ -152,7 +303,7 @@
    "ticker": "CXAI",
    "score": 11.0,
    "price": 1.4,
-   "ext_price": 1.3001,
+   "ext_price": 1.42,
    "name": "CXApp Inc.",
    "type": [
     "بعد ارتداد أول — ينتظر Retest",
@@ -339,15 +490,15 @@
    "news": [
     [
      "Dec 1, 2026",
-     "Intel Stock Fell Again in November. History Says What December Usually Brings."
+     "NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results"
     ],
     [
      "Dec 1, 2026",
-     "Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next."
+     "Telefônica Brasil S.A. Announces Date of Payment of Interest on Capital Declared in March 2026"
     ],
     [
      "Dec 1, 2026",
-     "Black Friday 2026 Spending Just Hit a Record High. 3 Stocks to Buy Now to Profit From the Trend."
+     "COPT Defense Properties Announces President & Chief Executive Officer Stephen E. Budorick to Take a Temporary Medical Leave of Absence, Names Britt A. Snider as Interim President & Chief Executive Officer"
     ]
    ],
    "levels": {
@@ -1050,7 +1201,7 @@
    "ticker": "WFF",
    "score": 10.0,
    "price": 1.12,
-   "ext_price": 1.15,
+   "ext_price": 1.14,
    "name": "WF Holding Limited",
    "type": [
     "فلووت منخفض جداً",
@@ -1193,7 +1344,7 @@
    "ticker": "RCT",
    "score": 10.0,
    "price": 1.495,
-   "ext_price": 1.536,
+   "ext_price": 1.54,
    "name": "RedCloud Holdings plc",
    "type": [
     "فلووت منخفض جداً",
@@ -1530,15 +1681,15 @@
    "news": [
     [
      "Dec 1, 2026",
-     "Intel Stock Fell Again in November. History Says What December Usually Brings."
+     "NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results"
     ],
     [
      "Dec 1, 2026",
-     "Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next."
+     "Telefônica Brasil S.A. Announces Date of Payment of Interest on Capital Declared in March 2026"
     ],
     [
      "Dec 1, 2026",
-     "Black Friday 2026 Spending Just Hit a Record High. 3 Stocks to Buy Now to Profit From the Trend."
+     "COPT Defense Properties Announces President & Chief Executive Officer Stephen E. Budorick to Take a Temporary Medical Leave of Absence, Names Britt A. Snider as Interim President & Chief Executive Officer"
     ]
    ],
    "levels": {
@@ -2095,7 +2246,7 @@
    "ticker": "WORX",
    "score": 9.5,
    "price": 1.27,
-   "ext_price": 1.32,
+   "ext_price": 1.25,
    "name": "SCWorx Corp.",
    "type": [
     "فلووت منخفض جداً",
@@ -2237,7 +2388,7 @@
    "ticker": "WOK",
    "score": 9.0,
    "price": 1.14,
-   "ext_price": 1.1244,
+   "ext_price": 1.1215,
    "name": "WORK Medical Technology Group LTD",
    "type": [
     "صيني عالي التذبذب ⚠️",
@@ -3170,16 +3321,16 @@
    },
    "news": [
     [
+     "Dec 1, 2026",
+     "Morning Market Movers: JEM, LICN, TDIC, FCUV See Big Swings"
+    ],
+    [
      "Nov 24, 2026",
      "Wheeler Real Estate Investment Trust, Inc. Announces One-for-Four Reverse Stock Split"
     ],
     [
      "Nov 20, 2026",
      "Wheeler Real Estate Investment Trust, Inc. Enters Into Additional Note Purchase Agreements for $5,306,000 in Promissory Notes"
-    ],
-    [
-     "Nov 19, 2026",
-     "Wheeler Real Estate Investment Trust, Inc. to Pay December 31, 2026 Note Interest in Series D Preferred Stock"
     ]
    ],
    "levels": {
@@ -3913,15 +4064,15 @@
    "news": [
     [
      "Dec 1, 2026",
-     "Intel Stock Fell Again in November. History Says What December Usually Brings."
+     "NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results"
     ],
     [
      "Dec 1, 2026",
-     "Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next."
+     "Telefônica Brasil S.A. Announces Date of Payment of Interest on Capital Declared in March 2026"
     ],
     [
      "Dec 1, 2026",
-     "Black Friday 2026 Spending Just Hit a Record High. 3 Stocks to Buy Now to Profit From the Trend."
+     "COPT Defense Properties Announces President & Chief Executive Officer Stephen E. Budorick to Take a Temporary Medical Leave of Absence, Names Britt A. Snider as Interim President & Chief Executive Officer"
     ]
    ],
    "levels": {
@@ -5096,15 +5247,15 @@
    "news": [
     [
      "Dec 1, 2026",
-     "Intel Stock Fell Again in November. History Says What December Usually Brings."
+     "NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results"
     ],
     [
      "Dec 1, 2026",
-     "Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next."
+     "Telefônica Brasil S.A. Announces Date of Payment of Interest on Capital Declared in March 2026"
     ],
     [
      "Dec 1, 2026",
-     "Black Friday 2026 Spending Just Hit a Record High. 3 Stocks to Buy Now to Profit From the Trend."
+     "COPT Defense Properties Announces President & Chief Executive Officer Stephen E. Budorick to Take a Temporary Medical Leave of Absence, Names Britt A. Snider as Interim President & Chief Executive Officer"
     ]
    ],
    "levels": {
@@ -7027,15 +7178,15 @@
    "news": [
     [
      "Dec 1, 2026",
-     "Intel Stock Fell Again in November. History Says What December Usually Brings."
+     "Will Nvidia's Stock Take Off Before the End of 2026?"
     ],
     [
      "Dec 1, 2026",
-     "Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next."
+     "Should You Buy Broadcom Stock Before Dec. 9? The Answer Might Surprise You."
     ],
     [
      "Dec 1, 2026",
-     "Black Friday 2026 Spending Just Hit a Record High. 3 Stocks to Buy Now to Profit From the Trend."
+     "NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results"
     ]
    ],
    "levels": {
@@ -7911,15 +8062,15 @@
    "news": [
     [
      "Dec 1, 2026",
-     "Intel Stock Fell Again in November. History Says What December Usually Brings."
+     "Will Nvidia's Stock Take Off Before the End of 2026?"
     ],
     [
      "Dec 1, 2026",
-     "Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next."
+     "Should You Buy Broadcom Stock Before Dec. 9? The Answer Might Surprise You."
     ],
     [
      "Dec 1, 2026",
-     "Black Friday 2026 Spending Just Hit a Record High. 3 Stocks to Buy Now to Profit From the Trend."
+     "NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results"
     ]
    ],
    "levels": {
@@ -8798,16 +8949,16 @@
    },
    "news": [
     [
+     "Dec 1, 2026",
+     "Morning Market Movers: JEM, LICN, TDIC, FCUV See Big Swings"
+    ],
+    [
      "Nov 19, 2026",
      "Alset Inc. Announces 1-for-5 Reverse Stock Split Effective November 23, 2026"
     ],
     [
      "Sep 11, 2025",
      "Thursday Sector Leaders: Real Estate, Auto Dealerships"
-    ],
-    [
-     "Jun 23, 2025",
-     "Alset Inc. Initiates $1 Million Stock Repurchase Program to Enhance Shareholder Value"
     ]
    ],
    "levels": {
@@ -9240,16 +9391,16 @@
    },
    "news": [
     [
+     "Dec 1, 2026",
+     "Morning Market Movers: JEM, LICN, TDIC, FCUV See Big Swings"
+    ],
+    [
+     "Dec 1, 2026",
+     "DataMEDS AI(MEDS)Converts $21.13M Convertible Debt Into Preferred Stock To Strengthen Balance Sheet"
+    ],
+    [
      "Nov 23, 2026",
      "Healthcare Stocks In Focus: PTHS +34%, KYMR +31%, MEDS +31%, CRVO +26%; CUE Rebounds"
-    ],
-    [
-     "Nov 20, 2026",
-     "DataMEDS AI To Acquire Cancer AI Blood Test Assets From Todos Medical Estate; Stock Up In Pre-Market"
-    ],
-    [
-     "Oct 12, 2026",
-     "DataMeds' Helomics Secures Humana Medicaid Coverage For ChemoFx Cancer Assay; Stock Up"
     ]
    ],
    "levels": {
@@ -9981,15 +10132,15 @@
    "news": [
     [
      "Dec 1, 2026",
-     "EMA Reviews Zoliflodacin As WHO Backs Its Use For Drug-Resistant Gonorrhea"
+     "Will Nvidia's Stock Take Off Before the End of 2026?"
     ],
     [
      "Dec 1, 2026",
-     "Intel Stock Fell Again in November. History Says What December Usually Brings."
+     "Should You Buy Broadcom Stock Before Dec. 9? The Answer Might Surprise You."
     ],
     [
      "Dec 1, 2026",
-     "Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next."
+     "NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results"
     ]
    ],
    "levels": {
@@ -12139,15 +12290,15 @@
    "news": [
     [
      "Dec 1, 2026",
-     "EMA Reviews Zoliflodacin As WHO Backs Its Use For Drug-Resistant Gonorrhea"
+     "Will Nvidia's Stock Take Off Before the End of 2026?"
     ],
     [
      "Dec 1, 2026",
-     "Intel Stock Fell Again in November. History Says What December Usually Brings."
+     "Should You Buy Broadcom Stock Before Dec. 9? The Answer Might Surprise You."
     ],
     [
      "Dec 1, 2026",
-     "Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next."
+     "NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results"
     ]
    ],
    "levels": {
@@ -12285,15 +12436,15 @@
    "news": [
     [
      "Dec 1, 2026",
-     "EMA Reviews Zoliflodacin As WHO Backs Its Use For Drug-Resistant Gonorrhea"
+     "Will Nvidia's Stock Take Off Before the End of 2026?"
     ],
     [
      "Dec 1, 2026",
-     "Intel Stock Fell Again in November. History Says What December Usually Brings."
+     "Should You Buy Broadcom Stock Before Dec. 9? The Answer Might Surprise You."
     ],
     [
      "Dec 1, 2026",
-     "Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next."
+     "NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results"
     ]
    ],
    "levels": {
@@ -12871,15 +13022,15 @@
    "news": [
     [
      "Dec 1, 2026",
-     "EMA Reviews Zoliflodacin As WHO Backs Its Use For Drug-Resistant Gonorrhea"
+     "Will Nvidia's Stock Take Off Before the End of 2026?"
     ],
     [
      "Dec 1, 2026",
-     "Intel Stock Fell Again in November. History Says What December Usually Brings."
+     "Should You Buy Broadcom Stock Before Dec. 9? The Answer Might Surprise You."
     ],
     [
      "Dec 1, 2026",
-     "Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next."
+     "NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results"
     ]
    ],
    "levels": {

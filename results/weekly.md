@@ -1,4 +1,4 @@
-# قائمة الارتكاز (أسلوب فيصل) — 2026-12-02T04:00 نيويورك
+# قائمة الارتكاز (أسلوب فيصل) — 2026-12-02T05:03 نيويورك
 
 كل الأسهم هنا **متابعة فقط — غير جاهزة للدخول** (ص54، ص70). الإشارة الوحيدة: اكتمال شروط ص86 على اليومي أو 4 ساعات، وبعدها طلبات Limit مقسّمة داخل المنطقة.
 
@@ -41,7 +41,7 @@
 - ⚠️ رفض عند MA20 (ص64)، سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)
 
 ## $RCT — فلووت منخفض جداً / نموذج W
-- السعر 1.69 (بري/أفتر 1.71) | نموذج W قيد التكوين
+- السعر 1.69 (بري/أفتر 1.72) | نموذج W قيد التكوين
 - البيانات: بريطاني - Software - Application - قسم 1:100 (2026-11-17) افتتاح 3.03 - اعلى 3.23 - الشورت المتاح: غير متوفر - فلوت 0.23M - عدد الأسهم 1.40M - سبق صعد من 56.2 (2026-04-10) إلى 139.0 (2026-04-13) +147%
 - الأخبار: RedCloud Holdings Consensus Price Target Increased 9,900% to $637.50 (Nov 24, 2026) | RedCloud Holdings Stock Surges 96% After Signing Upto $30 Mln Saudi Licensing Deal (Apr 13, 2026) | RedCloud Signs Up To $30 Mln Saudi Licensing Agreement For RAID Deployment; Shares Surge (Apr 13, 2026)
 - منطقة الطلب 1.44–1.489 | طلبات Limit: 1.48 / 1.46 / 1.45 | الخروج: إغلاق يومي تحت 1.44 | الأهداف 1.72 / 1.74 | منطقة أعمق (غسل) 1.224–1.296
@@ -111,7 +111,7 @@
 - ⚠️ صيني عالي التذبذب — خطر (ص71)، رفض عند MA20 (ص64)
 
 ## $KALA — طبي — الخبر يحرّكه / فلووت منخفض جداً
-- السعر 2.72 | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 2.72 (بري/أفتر 2.85) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Biotechnology - قسم 1:30 (2026-11-16) افتتاح 3.5 - اعلى 3.72 - الشورت المتاح: غير متوفر - فلوت 0.64M - عدد الأسهم 0.64M - سبق صعد من 0.132 (2026-11-13) إلى 3.72 (2026-11-18) +2718%
 - الأخبار: KALA BIO, Inc. Granted Nasdaq Listing Extension Subject to Meeting $1.00 Minimum Bid Price Conditions (Nov 16, 2026) | KALA BIO, Inc. Reports Preliminary Third Quarter 2026 Financial Results (Nov 9, 2026) | KALA BIO, Inc. Stockholders Approve Reverse Stock Split Amendment of Between 1-for-2 and 1-for-300 (Nov 3, 2026)
 - منطقة الطلب 2.531–2.556 | طلبات Limit: 2.55 / 2.54 / 2.54 | الخروج: إغلاق يومي تحت 2.53 | الأهداف 2.81 / 2.96 | منطقة أعمق (غسل) 2.079–2.142
@@ -161,7 +161,7 @@
 - ⚠️ سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)
 
 ## $AMSS — طرح جديد/تاريخ قصير / فلووت منخفض جداً
-- السعر 0.22 | سحب سيولة ثم استرداد الدعم
+- السعر 0.22 (بري/أفتر 0.2198) | سحب سيولة ثم استرداد الدعم
 - البيانات: أمريكي - Beverages - Wineries & Distilleries - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 4.59M - عدد الأسهم 12.2M - سبق صعد من 3.0 (2026-05-26) إلى 7.57 (2026-05-27) +152%
 - الأخبار: AMASS Brands To Launch Cali-Lyte By Calirosa (Dec 1, 2026) | AMASS Brands Q3 Preliminary Net Revenue At $5.3 Million (Oct 6, 2026) | AMASS Brands Shares Surge 85% As Good Twin Brand Tops U.S. Organic Non-Alcoholic Wine Market (May 27, 2026)
 - منطقة الطلب 0.2–0.202 | طلبات Limit: 0.202 / 0.201 / 0.2001 | الخروج: إغلاق يومي تحت 0.18 | الأهداف 0.227 / 0.24 | منطقة أعمق (غسل) 0.1782–0.1836
@@ -171,7 +171,7 @@
 - ⚠️ رفض عند MA20 (ص64)، سعر منخفض جداً — سبريد واسع
 
 ## $ZCMD — صيني عالي التذبذب ⚠️
-- السعر 0.935 | سحب سيولة ثم استرداد الدعم
+- السعر 0.935 (بري/أفتر 0.9351) | سحب سيولة ثم استرداد الدعم
 - البيانات: صيني - Health Information Services - قسم 1:2 (2026-10-02) افتتاح 1.8 - اعلى 1.94 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 4.33M - سبق صعد من 1.61 (2026-06-29) إلى 23.92 (2026-07-22) +1389%
 - الأخبار: Top Biotech Gainers: ZCMD Surges 190%, LABT Advances On Nu-3 Progress, ARWR Hits The Targets (Jul 22, 2026) | Zhongchao Announces 1-for-31 Share Consolidation To Retain Nasdaq Listing; Stock Down (Jun 5, 2026) | Zhongchao Prices $5 Mln Public Offering Of Shares And Warrants; Stock Down (Jun 1, 2026)
 - منطقة الطلب 0.867–0.8757 | طلبات Limit: 0.8756 / 0.8713 / 0.867 | الخروج: إغلاق يومي تحت 0.75 | الأهداف 0.967 / 0.9902 | منطقة أعمق (غسل) 0.7425–0.765
@@ -221,7 +221,7 @@
 - ⚠️ شمعة ضخ/تصريف قبل 9 يوم (طار إلى 4 وأغلق 2.66 بفوليوم 1154x)
 
 ## $HCAI — صيني عالي التذبذب ⚠️ / بعد ارتداد أول — ينتظر Retest / 🚩 علم/اختراق بعد قاعدة
-- السعر 3.36 (بري/أفتر 3.28) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
+- السعر 3.36 (بري/أفتر 3.2) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
 - البيانات: صيني - Building Products & Equipment - قسم 1:20 (2026-10-23) افتتاح 2.8 - اعلى 4.55 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 0.54M - سبق صعد من 81.0 (2026-04-02) إلى 519.8 (2026-05-04) +542%
 - الأخبار: Morning Market Movers: JEM, LICN, TDIC, FCUV See Big Swings (Dec 1, 2026) | Morning Market Movers: HCAI, FATN, ENVB, AKAN See Big Swings (Apr 30, 2026) | Huachen AI Parking Management Technology Holding Co., Ltd Announces Successful Full Exercise of IPO Over-Allotment Option Generating Additional $900,000 in Proceeds (Mar 11, 2025)
 - منطقة الطلب 2.852–2.939 | طلبات Limit: 2.93 / 2.9 / 2.86 | الخروج: إغلاق يومي تحت 2.85 | الأهداف 3.62 / 3.66 | منطقة أعمق (غسل) 2.346–2.417
@@ -231,7 +231,7 @@
 - ⚠️ صيني عالي التذبذب — خطر (ص71)، توه مدبل: من 2.22 إلى 4.55، اختراق وهمي سابق (Bull Trap — ص19، ص57)، فلوت Yahoo 0.05M غير منطقي مقابل عدد الأسهم 0.54M — الفلتر على عدد الأسهم
 
 ## $WOK — صيني عالي التذبذب ⚠️ / طبي — الخبر يحرّكه
-- السعر 1.15 | سحب سيولة ثم استرداد الدعم
+- السعر 1.15 (بري/أفتر 1.202) | سحب سيولة ثم استرداد الدعم
 - البيانات: صيني - Medical Devices - قسم 1:100 (2026-06-18) افتتاح 5.69 - اعلى 5.74 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 4.42M - سبق صعد من 19.2 (2026-05-11) إلى 733.0 (2026-05-12) +3718%
 - الأخبار: WORK Medical Announces 1-for-100 Reverse Stock Split Effective June 18; Stock Down (Jun 16, 2026) | Pre-Market Movers: TNGX, WOK, GOCO Set The Path (Jun 8, 2026) | Weekly Buzz: Lilly Posts Positive Trial Data, Rigel Licenses PROTAC Drug, BMY Strikes $15.2B Deal (May 15, 2026)
 - منطقة الطلب 1.09–1.101 | طلبات Limit: 1.1 / 1.1 / 1.1 | الخروج: إغلاق يومي تحت 1.01 | الأهداف 1.16 / 1.19 | منطقة أعمق (غسل) 0.9999–1.03
@@ -261,7 +261,7 @@
 - ⚠️ شمعة ضخ/تصريف قبل 10 يوم (طار إلى 8.1 وأغلق 4.2 بفوليوم 632x)
 
 ## $AMST — فلووت منخفض جداً
-- السعر 0.488 | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 0.488 (بري/أفتر 0.4882) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Software - Application - قسم 1:12 (2023-02-22) - الشورت المتاح: غير متوفر - فلوت 4.51M - عدد الأسهم 6.55M - سبق صعد من 0.77 (2026-05-12) إلى 2.67 (2026-05-19) +247%
 - الأخبار: Amesite Inc. Announces New NurseMagic® Enterprise Agreement Serving Approximately 2,000 Patients (Nov 17, 2026) | Amesite Inc. Launches NurseMagic™ Enterprise Tier to Enhance Healthcare Documentation for Mid- and Large-Scale Providers (Jul 14, 2025) | $AMST stock is up 47% today. Here's what we see in our data. (May 16, 2025)
 - منطقة الطلب 0.46–0.4646 | طلبات Limit: 0.4646 / 0.4624 / 0.4601 | الخروج: إغلاق يومي تحت 0.432 | الأهداف 0.51 / 0.5203 | منطقة أعمق (غسل) 0.4277–0.4406
@@ -311,7 +311,7 @@
 - ⚠️ شمعة ضخ/تصريف قبل 10 يوم (طار إلى 3.86 وأغلق 2.76 بفوليوم 32x)
 
 ## $AGMH — صيني عالي التذبذب ⚠️ / فلووت منخفض جداً / 🚩 علم/اختراق بعد قاعدة
-- السعر 0.414 | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
+- السعر 0.414 (بري/أفتر 0.3863) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
 - البيانات: صيني (هونغ كونغ) - Computer Hardware - قسم 1:50 (2025-06-03) - الشورت المتاح: غير متوفر - فلوت 3.45M - عدد الأسهم 3.97M - سبق صعد من 0.483 (2026-09-16) إلى 1.42 (2026-10-05) +194%
 - الأخبار: AGM Group Holdings Inc. Shareholders Approve Repurchase of 1,200,000 Class B Shares for US$8,000,000 (Oct 29, 2026) | AGM Group Holdings Inc. Announces Compliance with Nasdaq Bid Price Requirement (Jun 20, 2025) | AGM Group Holdings Inc. Secures Continued Nasdaq Listing with Compliance Conditions (Jun 9, 2025)
 - منطقة الطلب 0.3871–0.399 | طلبات Limit: 0.3989 / 0.393 / 0.3872 | الخروج: إغلاق يومي تحت 0.38 | الأهداف 0.424 / 0.4374 | منطقة أعمق (غسل) 0.3346–0.3448
@@ -321,7 +321,7 @@
 - ⚠️ صيني عالي التذبذب — خطر (ص71)، سعر منخفض جداً — سبريد واسع
 
 ## $MEDS — طبي — الخبر يحرّكه / بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً
-- السعر 1.34 (بري/أفتر 1.22) | سحب سيولة ثم استرداد الدعم
+- السعر 1.34 (بري/أفتر 1.15) | سحب سيولة ثم استرداد الدعم
 - البيانات: أمريكي - Medical Distribution - قسم 1:50 (2026-05-26) افتتاح 3.91 - اعلى 12.31 - الشورت المتاح: غير متوفر - فلوت 4.11M - عدد الأسهم 5.72M - سبق صعد من 0.823 (2026-08-31) إلى 12.31 (2026-09-16) +1396%
 - الأخبار: Morning Market Movers: JEM, LICN, TDIC, FCUV See Big Swings (Dec 1, 2026) | DataMEDS AI(MEDS)Converts $21.13M Convertible Debt Into Preferred Stock To Strengthen Balance Sheet (Dec 1, 2026) | Healthcare Stocks In Focus: PTHS +34%, KYMR +31%, MEDS +31%, CRVO +26%; CUE Rebounds (Nov 23, 2026)
 - منطقة الطلب 1.255–1.268 | طلبات Limit: 1.26 / 1.26 / 1.26 | الخروج: إغلاق يومي تحت 1.14 | الأهداف 1.37 / 1.48 | منطقة أعمق (غسل) 1.067–1.129
@@ -331,7 +331,7 @@
 - ⚠️ توه مدبل: من 0.493 إلى 1.43، سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)
 
 ## $ACXP — طبي — الخبر يحرّكه / نموذج W
-- السعر 1.03 | نموذج W قيد التكوين
+- السعر 1.03 (بري/أفتر 1.074) | نموذج W قيد التكوين
 - البيانات: أمريكي - Biotechnology - قسم 1:20 (2025-08-05) - الشورت المتاح: غير متوفر - فلوت 5.93M - عدد الأسهم 6.06M - سبق صعد من 1.33 (2026-03-06) إلى 7.54 (2026-03-19) +469%
 - الأخبار: Acurx Pharmaceuticals, Inc. Announces Passing of Director Thomas Harrison (Nov 20, 2026) | Acurx Pharma (ACXP) Q3 2026 Earnings Call Transcript (Nov 12, 2026) | Acurx Pharmaceuticals Q3 Loss Widens To $2.6 Mln; Begins Enrollment In PATHFINDER CDI Trial (Nov 12, 2026)
 - منطقة الطلب 0.9–0.9608 | طلبات Limit: 0.9608 / 0.9304 / 0.9 | الخروج: إغلاق يومي تحت 0.9 | الأهداف 1.042 / 1.11 | منطقة أعمق (غسل) 0.765–0.81
@@ -341,7 +341,7 @@
 - ⚠️ سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)
 
 ## $SGRX — فلووت منخفض جداً
-- السعر 2.44 | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 2.44 (بري/أفتر 2.61) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: سنغافوري - Information Technology Services - قسم 1:8 (2026-11-16) افتتاح 2.64 - اعلى 2.85 - الشورت المتاح: غير متوفر - فلوت 0.09M - عدد الأسهم 0.50M - سبق صعد من 0.3 (2026-11-06) إلى 2.85 (2026-11-30) +850%
 - الأخبار: Bit Origin To Implement 1-For-5 Reverse Stock Split To Meet Nasdaq Requirements (Aug 19, 2026) | Bit Origin Ltd Announces Initial Purchase of 40.5 Million DOGE as Part of Digital Asset Treasury Initiative (Jul 21, 2025) | Bit Origin Ltd Becomes First Publicly Listed Company to Establish Dogecoin Treasury Strategy on Major US Exchange (Jul 17, 2025)
 - منطقة الطلب 2.16–2.182 | طلبات Limit: 2.18 / 2.17 / 2.17 | الخروج: إغلاق يومي تحت 2.16 | الأهداف 2.6 / 2.765 | منطقة أعمق (غسل) 1.836–1.944
@@ -351,7 +351,7 @@
 - ⚠️ توه مدبل: من 0.3 إلى 2.77، شمعة ضخ/تصريف قبل 16 يوم (طار إلى 1.03 وأغلق 0.756 بفوليوم 268x)
 
 ## $CJMB — ارتكاز
-- السعر 0.36 | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 0.36 (بري/أفتر 0.33) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Integrated Freight & Logistics - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 7.03M - عدد الأسهم 12.0M - سبق صعد من 0.662 (2026-07-13) إلى 3.92 (2026-07-24) +492%
 - الأخبار: Callan Jmb Posts Wider Loss in Fiscal Q2 (Aug 14, 2025) | Callan JMB Inc. Secures Six-Month Contract Extension with City of Chicago, Increasing Total Funding to $9.1 Million (Jul 17, 2025) | Callan JMB and Revival Health Form Joint Venture to Enhance U.S. Healthcare Logistics and Supply Chain Solutions (May 21, 2025)
 - منطقة الطلب 0.299–0.302 | طلبات Limit: 0.3019 / 0.3004 / 0.299 | الخروج: إغلاق يومي تحت 0.299 | الأهداف 0.365 / 0.3878 | منطقة أعمق (غسل) 0.2584–0.2662
@@ -408,7 +408,7 @@
 - متى يكون جاهزاً: اختبار منطقة 0.44–0.4444 وفشل كسرها (أو سحب سيولة تحت 0.44 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.352–0.396، ص54)
 
 ## $RDGT — صيني عالي التذبذب ⚠️ / فلووت منخفض جداً / 🚩 علم/اختراق بعد قاعدة
-- السعر 0.99 | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
+- السعر 0.99 (بري/أفتر 0.9603) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
 - البيانات: صيني - Pharmaceutical Retailers - قسم 1:150 (2026-04-08) افتتاح 3.04 - اعلى 3.21 - الشورت المتاح: غير متوفر - فلوت 3.61M - عدد الأسهم 0.90M - سبق صعد من 229.5 (2026-03-10) إلى 702.0 (2026-03-23) +206%
 - الأخبار: Ridgetech, Inc. Appoints Lingtao Kong as Chief Executive Officer (Nov 6, 2026) | Top Biotech Gainers: ZYBT Skyrockets, ADVB Drops Planned Offering, STIM Gets New CFO, RDGT On Watch (Jul 20, 2026) | Ridgetech To Implement 1-For-150 Reverse Share Split (Apr 3, 2026)
 - منطقة الطلب 0.8918–0.9191 | طلبات Limit: 0.9191 / 0.9055 / 0.8919 | الخروج: إغلاق يومي تحت 0.85 | الأهداف 1.03 / 1.07 | منطقة أعمق (غسل) 0.8415–0.867

@@ -1,4 +1,4 @@
-# قائمة الارتكاز (أسلوب فيصل) — 2026-12-02T05:03 نيويورك
+# قائمة الارتكاز (أسلوب فيصل) — 2026-12-02T06:03 نيويورك
 
 كل الأسهم هنا **متابعة فقط — غير جاهزة للدخول** (ص54، ص70). الإشارة الوحيدة: اكتمال شروط ص86 على اليومي أو 4 ساعات، وبعدها طلبات Limit مقسّمة داخل المنطقة.
 
@@ -161,7 +161,7 @@
 - ⚠️ سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)
 
 ## $AMSS — طرح جديد/تاريخ قصير / فلووت منخفض جداً
-- السعر 0.22 (بري/أفتر 0.2198) | سحب سيولة ثم استرداد الدعم
+- السعر 0.22 (بري/أفتر 0.2199) | سحب سيولة ثم استرداد الدعم
 - البيانات: أمريكي - Beverages - Wineries & Distilleries - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 4.59M - عدد الأسهم 12.2M - سبق صعد من 3.0 (2026-05-26) إلى 7.57 (2026-05-27) +152%
 - الأخبار: AMASS Brands To Launch Cali-Lyte By Calirosa (Dec 1, 2026) | AMASS Brands Q3 Preliminary Net Revenue At $5.3 Million (Oct 6, 2026) | AMASS Brands Shares Surge 85% As Good Twin Brand Tops U.S. Organic Non-Alcoholic Wine Market (May 27, 2026)
 - منطقة الطلب 0.2–0.202 | طلبات Limit: 0.202 / 0.201 / 0.2001 | الخروج: إغلاق يومي تحت 0.18 | الأهداف 0.227 / 0.24 | منطقة أعمق (غسل) 0.1782–0.1836
@@ -221,7 +221,7 @@
 - ⚠️ شمعة ضخ/تصريف قبل 9 يوم (طار إلى 4 وأغلق 2.66 بفوليوم 1154x)
 
 ## $HCAI — صيني عالي التذبذب ⚠️ / بعد ارتداد أول — ينتظر Retest / 🚩 علم/اختراق بعد قاعدة
-- السعر 3.36 (بري/أفتر 3.2) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
+- السعر 3.36 (بري/أفتر 3.197) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
 - البيانات: صيني - Building Products & Equipment - قسم 1:20 (2026-10-23) افتتاح 2.8 - اعلى 4.55 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 0.54M - سبق صعد من 81.0 (2026-04-02) إلى 519.8 (2026-05-04) +542%
 - الأخبار: Morning Market Movers: JEM, LICN, TDIC, FCUV See Big Swings (Dec 1, 2026) | Morning Market Movers: HCAI, FATN, ENVB, AKAN See Big Swings (Apr 30, 2026) | Huachen AI Parking Management Technology Holding Co., Ltd Announces Successful Full Exercise of IPO Over-Allotment Option Generating Additional $900,000 in Proceeds (Mar 11, 2025)
 - منطقة الطلب 2.852–2.939 | طلبات Limit: 2.93 / 2.9 / 2.86 | الخروج: إغلاق يومي تحت 2.85 | الأهداف 3.62 / 3.66 | منطقة أعمق (غسل) 2.346–2.417
@@ -231,7 +231,7 @@
 - ⚠️ صيني عالي التذبذب — خطر (ص71)، توه مدبل: من 2.22 إلى 4.55، اختراق وهمي سابق (Bull Trap — ص19، ص57)، فلوت Yahoo 0.05M غير منطقي مقابل عدد الأسهم 0.54M — الفلتر على عدد الأسهم
 
 ## $WOK — صيني عالي التذبذب ⚠️ / طبي — الخبر يحرّكه
-- السعر 1.15 (بري/أفتر 1.202) | سحب سيولة ثم استرداد الدعم
+- السعر 1.15 (بري/أفتر 1.191) | سحب سيولة ثم استرداد الدعم
 - البيانات: صيني - Medical Devices - قسم 1:100 (2026-06-18) افتتاح 5.69 - اعلى 5.74 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 4.42M - سبق صعد من 19.2 (2026-05-11) إلى 733.0 (2026-05-12) +3718%
 - الأخبار: WORK Medical Announces 1-for-100 Reverse Stock Split Effective June 18; Stock Down (Jun 16, 2026) | Pre-Market Movers: TNGX, WOK, GOCO Set The Path (Jun 8, 2026) | Weekly Buzz: Lilly Posts Positive Trial Data, Rigel Licenses PROTAC Drug, BMY Strikes $15.2B Deal (May 15, 2026)
 - منطقة الطلب 1.09–1.101 | طلبات Limit: 1.1 / 1.1 / 1.1 | الخروج: إغلاق يومي تحت 1.01 | الأهداف 1.16 / 1.19 | منطقة أعمق (غسل) 0.9999–1.03
@@ -341,7 +341,7 @@
 - ⚠️ سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)
 
 ## $SGRX — فلووت منخفض جداً
-- السعر 2.44 (بري/أفتر 2.61) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 2.44 (بري/أفتر 2.44) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: سنغافوري - Information Technology Services - قسم 1:8 (2026-11-16) افتتاح 2.64 - اعلى 2.85 - الشورت المتاح: غير متوفر - فلوت 0.09M - عدد الأسهم 0.50M - سبق صعد من 0.3 (2026-11-06) إلى 2.85 (2026-11-30) +850%
 - الأخبار: Bit Origin To Implement 1-For-5 Reverse Stock Split To Meet Nasdaq Requirements (Aug 19, 2026) | Bit Origin Ltd Announces Initial Purchase of 40.5 Million DOGE as Part of Digital Asset Treasury Initiative (Jul 21, 2025) | Bit Origin Ltd Becomes First Publicly Listed Company to Establish Dogecoin Treasury Strategy on Major US Exchange (Jul 17, 2025)
 - منطقة الطلب 2.16–2.182 | طلبات Limit: 2.18 / 2.17 / 2.17 | الخروج: إغلاق يومي تحت 2.16 | الأهداف 2.6 / 2.765 | منطقة أعمق (غسل) 1.836–1.944
@@ -351,7 +351,7 @@
 - ⚠️ توه مدبل: من 0.3 إلى 2.77، شمعة ضخ/تصريف قبل 16 يوم (طار إلى 1.03 وأغلق 0.756 بفوليوم 268x)
 
 ## $CJMB — ارتكاز
-- السعر 0.36 (بري/أفتر 0.33) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 0.36 (بري/أفتر 0.34) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Integrated Freight & Logistics - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 7.03M - عدد الأسهم 12.0M - سبق صعد من 0.662 (2026-07-13) إلى 3.92 (2026-07-24) +492%
 - الأخبار: Callan Jmb Posts Wider Loss in Fiscal Q2 (Aug 14, 2025) | Callan JMB Inc. Secures Six-Month Contract Extension with City of Chicago, Increasing Total Funding to $9.1 Million (Jul 17, 2025) | Callan JMB and Revival Health Form Joint Venture to Enhance U.S. Healthcare Logistics and Supply Chain Solutions (May 21, 2025)
 - منطقة الطلب 0.299–0.302 | طلبات Limit: 0.3019 / 0.3004 / 0.299 | الخروج: إغلاق يومي تحت 0.299 | الأهداف 0.365 / 0.3878 | منطقة أعمق (غسل) 0.2584–0.2662

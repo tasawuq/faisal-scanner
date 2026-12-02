@@ -1,14 +1,14 @@
 {
- "generated_at_utc": "2026-12-02T09:00:55.875176+00:00",
- "generated_at_et": "2026-12-02T04:00:55.875176-05:00",
+ "generated_at_utc": "2026-12-02T09:13:46.474940+00:00",
+ "generated_at_et": "2026-12-02T04:13:46.474940-05:00",
  "session": "pre",
  "provider": "yahoo",
  "funnel": {
   "prefiltered": 1329,
-  "with_data": 1328,
+  "with_data": 1329,
   "short_history": 17,
   "price_out": 62,
-  "low_volume": 501,
+  "low_volume": 502,
   "outside_float": 308,
   "nasdaq": 3451,
   "all": 5869,
@@ -426,7 +426,10 @@
     "industry": "Beverages - Wineries & Distilleries",
     "split": {},
     "last_split": null,
-    "short_available": null
+    "short_available": null,
+    "ext_price": 0.2198,
+    "ext_chg": -0.00045475986000000003,
+    "ext_session": "pre"
    },
    "news": []
   },
@@ -639,8 +642,8 @@
     "last_split": "عكسي 1:20 (2026-10-23)",
     "short_available": null,
     "short_pct_float": 0.0476,
-    "ext_price": 3.28,
-    "ext_chg": -0.023809502,
+    "ext_price": 2.88,
+    "ext_chg": -0.14285707,
     "ext_session": "pre"
    },
    "news": []
@@ -1497,7 +1500,10 @@
     },
     "last_split": "عكسي 1:2 (2026-10-02)",
     "short_available": null,
-    "short_pct_float": 0.011
+    "short_pct_float": 0.011,
+    "ext_price": 0.9351,
+    "ext_chg": 0.0,
+    "ext_session": "pre"
    },
    "news": []
   },
@@ -1914,7 +1920,10 @@
     },
     "last_split": "عكسي 1:150 (2026-04-08)",
     "short_available": null,
-    "short_pct_float": 0.060900003
+    "short_pct_float": 0.060900003,
+    "ext_price": 0.99,
+    "ext_chg": 0.050208450465168086,
+    "ext_session": "pre"
    },
    "news": []
   },
@@ -2130,8 +2139,8 @@
     "last_split": "عكسي 1:100 (2026-11-17)",
     "short_available": null,
     "short_pct_float": 0.033299997,
-    "ext_price": 1.71,
-    "ext_chg": 0.011834308,
+    "ext_price": 1.72,
+    "ext_chg": 0.017751461,
     "ext_session": "pre"
    },
    "news": []
@@ -2349,7 +2358,10 @@
     },
     "last_split": "عكسي 1:8 (2026-11-16)",
     "short_available": null,
-    "short_pct_float": 0.0062
+    "short_pct_float": 0.0062,
+    "ext_price": 2.44,
+    "ext_chg": -0.0792452830188679,
+    "ext_session": "pre"
    },
    "news": []
   },
@@ -2988,7 +3000,10 @@
     "split": {},
     "last_split": null,
     "short_available": null,
-    "short_pct_float": 0.1725
+    "short_pct_float": 0.1725,
+    "ext_price": 0.3834,
+    "ext_chg": 0.08765957446808526,
+    "ext_session": "pre"
    },
    "news": []
   },
@@ -3407,7 +3422,10 @@
     },
     "last_split": "عكسي 1:100 (2026-06-18)",
     "short_available": null,
-    "short_pct_float": 0.013300001
+    "short_pct_float": 0.013300001,
+    "ext_price": 1.28,
+    "ext_chg": 0.12280701754385981,
+    "ext_session": "pre"
    },
    "news": []
   },
@@ -3617,7 +3635,10 @@
     },
     "last_split": "عكسي 1:12 (2023-02-22)",
     "short_available": null,
-    "short_pct_float": 0.0029
+    "short_pct_float": 0.0029,
+    "ext_price": 0.447,
+    "ext_chg": -0.1311953352769678,
+    "ext_session": "pre"
    },
    "news": []
   },
@@ -8550,12 +8571,12 @@
  "new_alerts": [],
  "ext_probe": {
   "AAPL": {
-   "volume": 36546.0,
-   "price": null
+   "volume": 37642.0,
+   "price": 352.5065
   },
   "SNDL": {
    "volume": 1023.0,
-   "price": null
+   "price": 1.24
   }
  }
 }

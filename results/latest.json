@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-03T21:00:04.394054+00:00",
- "generated_at_et": "2026-12-03T16:00:04.394054-05:00",
+ "generated_at_utc": "2026-12-03T21:10:04.394202+00:00",
+ "generated_at_et": "2026-12-03T16:10:04.394202-05:00",
  "session": "post",
  "provider": "yahoo",
  "funnel": {
@@ -20,7 +20,7 @@
   "ready": 1,
   "watch": 91,
   "momentum": 0,
-  "ext_quotes": 60,
+  "ext_quotes": 0,
   "ext_movers_5pct": 0
  },
  "ready": [
@@ -1737,10 +1737,7 @@
     },
     "last_split": "عكسي 222:1000 (2026-04-13)",
     "short_available": null,
-    "short_pct_float": 0.0672,
-    "ext_price": 3.06,
-    "ext_chg": -0.0064935005,
-    "ext_session": "post"
+    "short_pct_float": 0.0672
    },
    "news": []
   },
@@ -3482,10 +3479,7 @@
     },
     "last_split": "عكسي 1:20 (2025-11-21)",
     "short_available": null,
-    "short_pct_float": 0.0335,
-    "ext_price": 2.72,
-    "ext_chg": 0.10121456999999999,
-    "ext_session": "post"
+    "short_pct_float": 0.0335
    },
    "news": []
   },
@@ -8932,7 +8926,9 @@
   }
  ],
  "momentum": [],
- "errors": [],
+ "errors": [
+  "yahoo quotes empty in post — nasdaq fallback 0/60"
+ ],
  "ext_debug": [],
  "faisal": [],
  "new_alerts": [],

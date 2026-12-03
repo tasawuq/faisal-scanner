@@ -1,4 +1,4 @@
-# قائمة الارتكاز (أسلوب فيصل) — 2026-12-02T18:04 نيويورك
+# قائمة الارتكاز (أسلوب فيصل) — 2026-12-02T19:05 نيويورك
 
 كل الأسهم هنا **متابعة فقط — غير جاهزة للدخول** (ص54، ص70). الإشارة الوحيدة: اكتمال شروط ص86 على اليومي أو 4 ساعات، وبعدها طلبات Limit مقسّمة داخل المنطقة.
 
@@ -14,7 +14,7 @@
 ## $VCIG — نموذج W
 - السعر 2.98 | نموذج W قيد التكوين
 - البيانات: ماليزي - Consulting Services - قسم 1:18 (2026-11-02) افتتاح 3.39 - اعلى 9.29 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 0.54M - سبق صعد من 191.7 (2026-05-20) إلى 3126.6 (2026-05-29) +1531%
-- الأخبار: VCI Global Limited Announces 1-for-18 Reverse Stock Split Effective November 2, 2026 (Oct 29, 2026) | VCI Global To Acquire V Capital, Launch Bitcoin Fund Via Labuan License; Stock Surges (Jul 16, 2025) | VCI Global Limited Announces Agreement to Acquire V Capital Fund Management Limited (Jul 16, 2025)
+- الأخبار: VCI Global Limited Enters Strategic Partnership Agreement with GeoX Intelligence on November 5, 2026 (Dec 2, 2026) | VCI Global Limited Announces 1-for-18 Reverse Stock Split Effective November 2, 2026 (Oct 29, 2026) | VCI Global To Acquire V Capital, Launch Bitcoin Fund Via Labuan License; Stock Surges (Jul 16, 2025)
 - منطقة الطلب 2.619–2.679 | طلبات Limit: 2.67 / 2.64 / 2.62 | الخروج: إغلاق يومي تحت 2.62 | الأهداف 3.08 / 3.32 | منطقة أعمق (غسل) 2.226–2.357
 - شروط ص86 (يومي): 8/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 3.91 فوق السعر) (ص66/ص82/ص84/ص86)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 224K مقابل متوسط شموع البيع 25K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)؛ نموذج W ما اكتمل: كسر خط العنق 3.29 والثبات (ص25)
@@ -40,7 +40,7 @@
 - متى يكون جاهزاً: اختبار منطقة 1.4–1.45 وفشل كسرها (أو سحب سيولة تحت 1.13 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.12–1.26، ص54)
 
 ## $EHGO — صيني عالي التذبذب ⚠️ / بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً
-- السعر 1.6 (بري/أفتر 1.53) | سحب سيولة ثم استرداد الدعم
+- السعر 1.6 (بري/أفتر 1.55) | سحب سيولة ثم استرداد الدعم
 - البيانات: صيني - Business Equipment & Supplies - قسم 1:5 (2026-10-21) افتتاح 2.7 - اعلى 3.1 - الشورت المتاح: غير متوفر - فلوت 0.34M - عدد الأسهم 1.10M - سبق صعد من 5.9 (2026-06-12) إلى 33.75 (2026-06-22) +472%
 - الأخبار: Eshallgo Inc. Launches New Enterprise-Level AI Initiative to Transform Office Solutions in China (Jul 22, 2025) | Eshallgo Inc Secures $5 Million Through Convertible Debentures (Jan 3, 2025)
 - منطقة الطلب 1.5–1.515 | طلبات Limit: 1.51 / 1.5 / 1.5 | الخروج: إغلاق يومي تحت 1.16 | الأهداف 1.64 / 1.75 | منطقة أعمق (غسل) 1.148–1.183
@@ -210,7 +210,7 @@
 ## $CYAB — فلووت منخفض جداً / قاع نظيف
 - السعر 1.48 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: إسرائيلي - Software - Infrastructure - قسم 1:30 (2026-11-23) افتتاح 1.7 - اعلى 1.83 - الشورت المتاح: غير متوفر - فلوت 0.90M - عدد الأسهم 1.28M - سبق صعد من 2.4 (2026-11-05) إلى 8.1 (2026-11-16) +238%
-- الأخبار: Stocks Pressured by Weakness in Chipmakers and AI Stocks (Dec 2, 2026) | Stocks Finish Higher on Resurgence of the AI Trade (Dec 2, 2026) | Stocks Mixed as Investors Rotate Out of Chipmakers and AI Stocks (Dec 2, 2026)
+- الأخبار: Stocks Settle Mixed on Rotation Out of Tech (Dec 2, 2026) | E-Home Household Service Holdings Limited Announces Passing of Board Member Jianhua Wang (Dec 2, 2026) | Essential Properties Realty Trust, Inc. Enters Into Ninth Amendment to Credit Agreement Adding $500.0 Million Term Loan (Dec 2, 2026)
 - منطقة الطلب 1.25–1.262 | طلبات Limit: 1.26 / 1.25 / 1.25 | الخروج: إغلاق يومي تحت 1.25 | الأهداف 1.53 / 1.57 | منطقة أعمق (غسل) 1.062–1.125
 - شروط ص86 (يومي): 5/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، دعم/قاع واضح، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 2.28 فوق السعر) (ص66/ص82/ص84/ص86)؛ دعم/قاع واضح: منطقة 1.25–1.26 لمسها 1 مرات خلال 4 يوم — ما تكوّنت قاعدة بعد (أقل من أسبوع) (ص86)؛ اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع تتقلص (ص12/ص13)
@@ -267,7 +267,7 @@
 - ⚠️ شمعة ضخ/تصريف قبل 11 يوم (طار إلى 0.79 وأغلق 0.528 بفوليوم 55x)، سعر منخفض جداً — سبريد واسع
 
 ## $AKAN — طبي — الخبر يحرّكه / بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً
-- السعر 3.98 (بري/أفتر 3.42) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 3.98 (بري/أفتر 3.6) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: كندي - Drug Manufacturers - Specialty & Generic - قسم 222:1000 (2026-04-13) افتتاح 2.79 - اعلى 78.9 - الشورت المتاح: غير متوفر - فلوت 0.71M - عدد الأسهم 2.39M - سبق صعد من 2.75 (2026-04-02) إلى 78.9 (2026-05-01) +2771%
 - الأخبار: Healthcare Stocks Rally: AKAN +86%, JAGX +71%, APUS +51%, EMBC +40%, PRLD +30% (Nov 24, 2026) | Healthcare Stocks In Focus - ITOC +17%, EVAX +13%, IMDX +10%; AKAN And EVH See Trading Activity (Nov 20, 2026) | Biotech Stocks On The Rise - AKAN +88%, CUE +49%, ADAG +24%, ANTX +23%, NRXP +10% (Nov 18, 2026)
 - منطقة الطلب 3.6–3.636 | طلبات Limit: 3.63 / 3.62 / 3.6 | الخروج: إغلاق يومي تحت 2.63 | الأهداف 4.215 / 4.36 | منطقة أعمق (غسل) 3.407–3.51
@@ -299,7 +299,7 @@
 ## $SSM — فلووت منخفض جداً / قاع نظيف
 - السعر 0.6703 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: ألماني - Auto Manufacturers - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 3.58M - عدد الأسهم 3.72M - سبق صعد من 1.05 (2026-09-25) إلى 3.09 (2026-10-02) +194%
-- الأخبار: Stocks Pressured by Weakness in Chipmakers and AI Stocks (Dec 2, 2026) | Stocks Finish Higher on Resurgence of the AI Trade (Dec 2, 2026) | Stocks Mixed as Investors Rotate Out of Chipmakers and AI Stocks (Dec 2, 2026)
+- الأخبار: Stocks Settle Mixed on Rotation Out of Tech (Dec 2, 2026) | E-Home Household Service Holdings Limited Announces Passing of Board Member Jianhua Wang (Dec 2, 2026) | Essential Properties Realty Trust, Inc. Enters Into Ninth Amendment to Credit Agreement Adding $500.0 Million Term Loan (Dec 2, 2026)
 - منطقة الطلب 0.647–0.661 | طلبات Limit: 0.661 / 0.654 / 0.6471 | الخروج: إغلاق يومي تحت 0.647 | الأهداف 0.7099 / 0.79 | منطقة أعمق (غسل) 0.55–0.5823
 - شروط ص86 (يومي): 7/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، RSI وصل 23–27، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.8086 فوق السعر) (ص66/ص82/ص84/ص86)؛ RSI وصل 23–27: أدنى RSI 31 (الحالي 33) (ص65/ص86)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 23K مقابل متوسط شموع البيع 123K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)
@@ -327,7 +327,7 @@
 ## $AHMA — فلووت منخفض جداً / قاع نظيف
 - السعر 0.912 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: إماراتي - Travel Services - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 2.14M - عدد الأسهم 11.0M - سبق صعد من 4.74 (2025-12-31) إلى 39.5 (2026-01-22) +733%
-- الأخبار: Stocks Pressured by Weakness in Chipmakers and AI Stocks (Dec 2, 2026) | Zeta Global Holdings Corp. Enters into Agreement to Acquire Tealium Inc. (Dec 2, 2026) | American Outdoor Brands, Inc. Reports Second Quarter Fiscal 2027 Financial Results (Dec 2, 2026)
+- الأخبار: Stocks Settle Mixed on Rotation Out of Tech (Dec 2, 2026) | E-Home Household Service Holdings Limited Announces Passing of Board Member Jianhua Wang (Dec 2, 2026) | Essential Properties Realty Trust, Inc. Enters Into Ninth Amendment to Credit Agreement Adding $500.0 Million Term Loan (Dec 2, 2026)
 - منطقة الطلب 0.79–0.7979 | طلبات Limit: 0.7979 / 0.794 / 0.7901 | الخروج: إغلاق يومي تحت 0.79 | الأهداف 0.9897 / 1 | منطقة أعمق (غسل) 0.7484–0.7711
 - شروط ص86 (يومي): 5/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، RSI وصل 23–27، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.01 فوق السعر) (ص66/ص82/ص84/ص86)؛ RSI وصل 23–27: أدنى RSI 30 (الحالي 42) (ص65/ص86)؛ اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع تتقلص (ص12/ص13)
@@ -366,7 +366,7 @@
 ## $GYGY — طرح جديد/تاريخ قصير / بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً
 - السعر 0.3002 | سحب سيولة ثم استرداد الدعم
 - البيانات: أمريكي - Software - Infrastructure - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 4.41M - عدد الأسهم 14.4M - سبق صعد من 1.7 (2026-08-18) إلى 4.09 (2026-08-20) +141%
-- الأخبار: Stocks Pressured by Weakness in Chipmakers and AI Stocks (Dec 2, 2026) | Zeta Global Holdings Corp. Enters into Agreement to Acquire Tealium Inc. (Dec 2, 2026) | American Outdoor Brands, Inc. Reports Second Quarter Fiscal 2027 Financial Results (Dec 2, 2026)
+- الأخبار: Stocks Settle Mixed on Rotation Out of Tech (Dec 2, 2026) | E-Home Household Service Holdings Limited Announces Passing of Board Member Jianhua Wang (Dec 2, 2026) | Essential Properties Realty Trust, Inc. Enters Into Ninth Amendment to Credit Agreement Adding $500.0 Million Term Loan (Dec 2, 2026)
 - منطقة الطلب 0.3–0.31 | طلبات Limit: 0.31 / 0.3051 / 0.3001 | الخروج: إغلاق يومي تحت 0.23 | الأهداف 0.321 / 0.3387 | منطقة أعمق (غسل) 0.2277–0.2346
 - شروط ص86 (يومي): 6/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، اختبار الدعم وفشل الكسر، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، محفز أو هدف علوي
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.321 فوق السعر) (ص66/ص82/ص84/ص86)؛ اختبار الدعم وفشل الكسر: كسر الدعم 0.3 وبقي تحته (ص17: ليس سحب سيولة بل ضعف) (ص86/ص17)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 198K مقابل متوسط شموع البيع 431K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)
@@ -441,7 +441,7 @@
 - ⚠️ شمعة ضخ/تصريف قبل 13 يوم (طار إلى 6.5 وأغلق 5.29 بفوليوم 2295x)، اختراق وهمي سابق (Bull Trap — ص19، ص57)، سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)
 
 ## $NRSN — طبي — الخبر يحرّكه / فلووت منخفض جداً
-- السعر 1.12 (بري/أفتر 1.12) | سحب سيولة ثم استرداد الدعم
+- السعر 1.12 (بري/أفتر 1.1) | سحب سيولة ثم استرداد الدعم
 - البيانات: إسرائيلي - Biotechnology - قسم 1:20 (2026-09-14) افتتاح 6.8 - اعلى 7.5 - الشورت المتاح: غير متوفر - فلوت 1.19M - عدد الأسهم 2.49M - سبق صعد من 1.05 (2026-11-24) إلى 2.88 (2026-11-25) +174%
 - الأخبار: NeuroSense Therapeutics Ltd. Enters into Amendment No. 1 to Extend Warrant Expiration Date (Dec 1, 2026) | NeuroSense Therapeutics Ltd. Receives Nasdaq Hearings Panel Extension for Continued Listing (Nov 30, 2026) | NeuroSense (NRSN) Soars 104% On Phase 2b Success For PrimeC In ALS Using NeuraLight Biomarkers (Nov 25, 2026)
 - منطقة الطلب 1.1–1.111 | طلبات Limit: 1.11 / 1.11 / 1.11 | الخروج: إغلاق يومي تحت 1.05 | الأهداف 1.26 / 1.28 | منطقة أعمق (غسل) 1.04–1.071
@@ -588,7 +588,7 @@
 - ⚠️ صيني عالي التذبذب — خطر (ص71)، رفض عند MA20 (ص64)، اختراق وهمي سابق (Bull Trap — ص19، ص57)
 
 ## $EDSA — طبي — الخبر يحرّكه / نموذج W
-- السعر 2.47 (بري/أفتر 2.461) | كسر خط العنق (W) والثبات
+- السعر 2.47 (بري/أفتر 2.44) | كسر خط العنق (W) والثبات
 - البيانات: كندي - Biotechnology - قسم 1:7 (2023-10-11) - الشورت المتاح: غير متوفر - فلوت 5.04M - عدد الأسهم 13.5M - سبق صعد من 0.72 (2026-02-20) إلى 9.37 (2026-03-20) +1201%
 - الأخبار: Edesa Biotech, Inc. Announces EU Orphan Designation for Paridiprubart (Nov 17, 2026) | Edesa Receives EU Orphan Drug Designation For ARDS Therapy Paridiprubart (Nov 17, 2026) | Healthcare Stocks Rally: EDSA And DCTH Jump 30%, VIR And IMVT Also Gain (Nov 9, 2026)
 - منطقة الطلب 2.372–2.444 | طلبات Limit: 2.44 / 2.41 / 2.38 | الخروج: إغلاق يومي تحت 2.35 | الأهداف 2.49 / 2.786 | منطقة أعمق (غسل) 1.921–1.979
@@ -789,7 +789,7 @@
 ## $ACET — طبي — الخبر يحرّكه / قاع نظيف
 - السعر 2.23 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Biotechnology - قسم 1:16 (2025-12-30) افتتاح 7.97 - اعلى 9.97 - الشورت المتاح: غير متوفر - فلوت 7.18M - عدد الأسهم 9.36M
-- الأخبار: Wednesday's ETF with Unusual Volume: FEMR (Dec 2, 2026) | Stocks Pressured by Weakness in Chipmakers and AI Stocks (Dec 2, 2026) | Stocks Finish Higher on Resurgence of the AI Trade (Dec 2, 2026)
+- الأخبار: Stocks Settle Mixed on Rotation Out of Tech (Dec 2, 2026) | Stocks Pressured by Weakness in Chipmakers and AI Stocks (Dec 2, 2026) | Susquehanna Upgrades Genpact to Positive from Neutral (Dec 2, 2026)
 - منطقة الطلب 2.01–2.03 | طلبات Limit: 2.03 / 2.02 / 2.01 | الخروج: إغلاق يومي تحت 2.01 | الأهداف 2.34 / 2.428 | منطقة أعمق (غسل) 1.708–1.809
 - شروط ص86 (يومي): 5/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، دعم/قاع واضح، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 2.61 فوق السعر) (ص66/ص82/ص84/ص86)؛ دعم/قاع واضح: منطقة 2.01–2.03 لمسها 1 مرات خلال 4 يوم — ما تكوّنت قاعدة بعد (أقل من أسبوع) (ص86)؛ اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع تتقلص (ص12/ص13)
@@ -819,7 +819,7 @@
 ## $CABR — طبي — الخبر يحرّكه / بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً
 - السعر 0.67 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Drug Manufacturers - Specialty & Generic - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 3.48M - عدد الأسهم 11.5M
-- الأخبار: Stocks Pressured by Weakness in Chipmakers and AI Stocks (Dec 2, 2026) | Zeta Global Holdings Corp. Enters into Agreement to Acquire Tealium Inc. (Dec 2, 2026) | American Outdoor Brands, Inc. Reports Second Quarter Fiscal 2027 Financial Results (Dec 2, 2026)
+- الأخبار: Stocks Settle Mixed on Rotation Out of Tech (Dec 2, 2026) | Stocks Pressured by Weakness in Chipmakers and AI Stocks (Dec 2, 2026) | Susquehanna Upgrades Genpact to Positive from Neutral (Dec 2, 2026)
 - منطقة الطلب 0.6–0.612 | طلبات Limit: 0.6119 / 0.606 / 0.6001 | الخروج: إغلاق يومي تحت 0.49 | الأهداف 0.706 / 0.7306 | منطقة أعمق (غسل) 0.51–0.54
 - شروط ص86 (يومي): 5/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، RSI وصل 23–27، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، شمعة انعكاس عند الدعم، محفز أو هدف علوي
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.7306 فوق السعر) (ص66/ص82/ص84/ص86)؛ RSI وصل 23–27: أدنى RSI 31 (الحالي 42) (ص65/ص86)؛ اختبار الدعم وفشل الكسر: كسر الدعم 0.6 وبقي تحته (ص17: ليس سحب سيولة بل ضعف) (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 0.49 مو أعلى من اللي قبله 0.612، والشموع تتقلص (ص12/ص13)
@@ -849,7 +849,7 @@
 ## $GLXG — صيني عالي التذبذب ⚠️ / بعد ارتداد أول — ينتظر Retest
 - السعر 1.01 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: صيني (هونغ كونغ) - Staffing & Employment Services - قسم 1:10 (2025-09-08) - الشورت المتاح: غير متوفر - فلوت 5.24M - عدد الأسهم 6.36M - سبق صعد من 0.72 (2026-06-08) إلى 4.79 (2026-06-11) +565%
-- الأخبار: Wednesday's ETF with Unusual Volume: FEMR (Dec 2, 2026) | Stocks Pressured by Weakness in Chipmakers and AI Stocks (Dec 2, 2026) | Stocks Finish Higher on Resurgence of the AI Trade (Dec 2, 2026)
+- الأخبار: Stocks Settle Mixed on Rotation Out of Tech (Dec 2, 2026) | Stocks Pressured by Weakness in Chipmakers and AI Stocks (Dec 2, 2026) | Susquehanna Upgrades Genpact to Positive from Neutral (Dec 2, 2026)
 - منطقة الطلب 0.902–0.93 | طلبات Limit: 0.93 / 0.916 / 0.9021 | الخروج: إغلاق يومي تحت 0.9003 | الأهداف 1.02 / 1.09 | منطقة أعمق (غسل) 0.8217–0.8466
 - شروط ص86 (يومي): 8/11 — ناقص: تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 0.9003 أعلى من اللي قبله 0.531، والشموع ما تقلصت (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 136K مقابل متوسط شموع البيع 2062K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)؛ توه مدبل (من 0.6 إلى 1.2) — «فيه خطوره… غير امن الان» (ص59)

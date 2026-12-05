@@ -1,4 +1,4 @@
-# قائمة الارتكاز (أسلوب فيصل) — 2026-12-04T18:41 نيويورك
+# قائمة الارتكاز (أسلوب فيصل) — 2026-12-04T19:41 نيويورك
 
 كل الأسهم هنا **متابعة فقط — غير جاهزة للدخول** (ص54، ص70). الإشارة الوحيدة: اكتمال شروط ص86 على اليومي أو 4 ساعات، وبعدها طلبات Limit مقسّمة داخل المنطقة.
 
@@ -32,7 +32,7 @@
 - متى يكون جاهزاً: اختبار منطقة 2.21–2.23 وفشل كسرها (أو سحب سيولة تحت 2.21 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.77–1.99، ص54)
 
 ## $MYSZ — فلووت منخفض جداً / 🚩 علم/اختراق بعد قاعدة
-- السعر 0.8074 (بري/أفتر 0.7803) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
+- السعر 0.8074 (بري/أفتر 0.7957) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
 - البيانات: إسرائيلي - Apparel Retail - قسم 1:8 (2026-08-13) افتتاح 3.34 - اعلى 4.28 - الشورت المتاح: غير متوفر - فلوت 1.06M - عدد الأسهم 1.31M
 - الأخبار: My Size, Inc. Regains Compliance With Nasdaq Minimum Stockholders’ Equity Requirement (Nov 23, 2026) | My Size, Inc. Reports Nine-Month 2026 Revenue of $7.32 million (Nov 20, 2026) | My Size, Inc. Announces Departure of Chief Growth Officer Borja Cembrero Saralegui Effective October 31, 2026 (Oct 26, 2026)
 - منطقة الطلب 0.7007–0.7221 | طلبات Limit: 0.7221 / 0.7114 / 0.7007 | الخروج: إغلاق يومي تحت 0.65 | الأهداف 0.817 / 0.85 | منطقة أعمق (غسل) 0.6435–0.663
@@ -62,7 +62,7 @@
 ## $NWGL — بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً / 🚩 علم/اختراق بعد قاعدة
 - السعر 2.5 (بري/أفتر 2.5) | 🚩 اختراق مقاومة قريبة بعد قاعدة — بانتظار إعادة الاختبار
 - البيانات: Macau - Lumber & Wood Production - قسم 1:80 (2026-11-06) افتتاح 2.21 - اعلى 8.32 - الشورت المتاح: غير متوفر - فلوت 0.09M - عدد الأسهم 0.56M - سبق صعد من 27.76 (2026-08-18) إلى 158.4 (2026-09-15) +471%
-- الأخبار: Stocks Retreat on Concerns Over Profitability of the AI Trade (Dec 4, 2026) | Fathom Holdings Inc. Discloses Debt Default, Nasdaq Delisting Notice, and Executive Departure (Dec 4, 2026) | SI-BONE, Inc. Enters New Supply Agreement with rms Company and Appoints Ray Baker, M.D. to Board (Dec 4, 2026)
+- الأخبار: Grand Canyon Education, Inc. Announces Conclusion of Investigation and Reinstatement of Chief Financial Officer (Dec 4, 2026) | First Guaranty Bancshares, Inc. declares quarterly cash dividend of $0.01 per share (Dec 4, 2026) | Stocks End Sharply Lower on Tech Worries and Weak US Payrolls (Dec 4, 2026)
 - منطقة الطلب 2.254–2.323 | طلبات Limit: 2.32 / 2.29 / 2.26 | الخروج: إغلاق يومي تحت 2.23 | الأهداف 2.64 / 3.04 | منطقة أعمق (غسل) 1.792–1.846
 - شروط ص86 (يومي): 8/11 — ناقص: اختبار الدعم وفشل الكسر، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: اختبار الدعم وفشل الكسر: ما رجع لاختبار 2.3 بعد أو ما ثبت فوقه (ص86/ص17)؛ فوليوم يتحسن مع الارتداد: الاختراق بدون فوليوم (ص19) (ص85/ص86)؛ شمعة انعكاس عند الدعم: ما فيه شمعة ثبات على إعادة الاختبار (ص82/ص86)؛ مرور وقت كافٍ بعد شمعة الضخ/التصريف (ص10، ص20)
@@ -212,7 +212,7 @@
 ## $CIIT — صيني عالي التذبذب ⚠️ / فلووت منخفض جداً / قاع نظيف
 - السعر 1.16 | سحب سيولة ثم استرداد الدعم
 - البيانات: صيني (هونغ كونغ) - Integrated Freight & Logistics - قسم 1:10 (2026-07-20) افتتاح 3.19 - اعلى 4.09 - الشورت المتاح: غير متوفر - فلوت 0.95M - عدد الأسهم 1.18M - سبق صعد من 10.3 (2026-06-03) إلى 46.5 (2026-06-10) +351%
-- الأخبار: Stocks Retreat on Concerns Over Profitability of the AI Trade (Dec 4, 2026) | Fathom Holdings Inc. Discloses Debt Default, Nasdaq Delisting Notice, and Executive Departure (Dec 4, 2026) | SI-BONE, Inc. Enters New Supply Agreement with rms Company and Appoints Ray Baker, M.D. to Board (Dec 4, 2026)
+- الأخبار: Grand Canyon Education, Inc. Announces Conclusion of Investigation and Reinstatement of Chief Financial Officer (Dec 4, 2026) | First Guaranty Bancshares, Inc. declares quarterly cash dividend of $0.01 per share (Dec 4, 2026) | Stocks End Sharply Lower on Tech Worries and Weak US Payrolls (Dec 4, 2026)
 - منطقة الطلب 1.12–1.131 | طلبات Limit: 1.13 / 1.13 / 1.13 | الخروج: إغلاق يومي تحت 1.01 | الأهداف 1.228 / 1.35 | منطقة أعمق (غسل) 0.952–1.008
 - شروط ص86 (يومي): 5/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، RSI وصل 23–27، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، ما فيه شموع حمراء طويلة قرب القاع، محفز أو هدف علوي
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.61 فوق السعر) (ص66/ص82/ص84/ص86)؛ RSI وصل 23–27: أدنى RSI 30 (الحالي 38) (ص65/ص86)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 52K مقابل متوسط شموع البيع 25K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)
@@ -220,7 +220,7 @@
 - ⚠️ صيني عالي التذبذب — خطر (ص71)
 
 ## $LGCL — صيني عالي التذبذب ⚠️ / فلووت منخفض جداً / قاع نظيف
-- السعر 1.18 (بري/أفتر 1.16) | ارتداد مؤكد من الدعم
+- السعر 1.18 (بري/أفتر 1.118) | ارتداد مؤكد من الدعم
 - البيانات: صيني - Software - Application - قسم 1:125 (2026-09-01) افتتاح 3.61 - اعلى 5.11 - الشورت المتاح: غير متوفر - فلوت 0.33M - عدد الأسهم 1.30M - سبق صعد من 81.25 (2026-06-29) إلى 306.25 (2026-06-30) +277%
 - الأخبار: Lucas GC Limited Bottom Line Falls In H1 (Oct 31, 2025) | Lucas GC Limited Regains Compliance with Nasdaq Minimum Bid Price Requirement (Jul 22, 2025) | Lucas GC Limited Completes $6.43 Million Follow-On Offering of Ordinary Shares (Jun 23, 2025)
 - منطقة الطلب 1.07–1.1 | طلبات Limit: 1.1 / 1.09 / 1.08 | الخروج: إغلاق يومي تحت 1.07 | الأهداف 1.24 / 1.34 | منطقة أعمق (غسل) 0.9095–0.963
@@ -242,7 +242,7 @@
 ## $MNDR — بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً
 - السعر 0.872 | سحب سيولة ثم استرداد الدعم
 - البيانات: سنغافوري - Health Information Services - قسم 1:6 (2026-06-29) افتتاح 3.0 - اعلى 5.67 - الشورت المتاح: غير متوفر - فلوت 0.98M - عدد الأسهم 1.08M - سبق صعد من 0.76 (2026-10-09) إلى 5.67 (2026-10-12) +646%
-- الأخبار: Stocks Retreat on Concerns Over Profitability of the AI Trade (Dec 4, 2026) | Fathom Holdings Inc. Discloses Debt Default, Nasdaq Delisting Notice, and Executive Departure (Dec 4, 2026) | SI-BONE, Inc. Enters New Supply Agreement with rms Company and Appoints Ray Baker, M.D. to Board (Dec 4, 2026)
+- الأخبار: Grand Canyon Education, Inc. Announces Conclusion of Investigation and Reinstatement of Chief Financial Officer (Dec 4, 2026) | First Guaranty Bancshares, Inc. declares quarterly cash dividend of $0.01 per share (Dec 4, 2026) | Stocks End Sharply Lower on Tech Worries and Weak US Payrolls (Dec 4, 2026)
 - منطقة الطلب 0.86–0.87 | طلبات Limit: 0.87 / 0.865 / 0.8601 | الخروج: إغلاق يومي تحت 0.85 | الأهداف 0.9395 / 0.98 | منطقة أعمق (غسل) 0.7524–0.7752
 - شروط ص86 (يومي): 7/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، RSI وصل 23–27، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.9432 فوق السعر) (ص66/ص82/ص84/ص86)؛ RSI وصل 23–27: أدنى RSI 32 (الحالي 47) (ص65/ص86)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 202K مقابل متوسط شموع البيع 1009K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)
@@ -278,7 +278,7 @@
 - متى يكون جاهزاً: اختبار منطقة 0.605–0.6111 وفشل كسرها (أو سحب سيولة تحت 0.605 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.484–0.5445، ص54)
 
 ## $USGO — بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً
-- السعر 4.73 (بري/أفتر 4.83) | سحب سيولة ثم استرداد الدعم
+- السعر 4.73 (بري/أفتر 4.012) | سحب سيولة ثم استرداد الدعم
 - البيانات: كندي - Other Industrial Metals & Mining - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 3.93M - عدد الأسهم 14.5M - سبق صعد من 8.64 (2025-12-31) إلى 17.98 (2026-01-26) +108%
 - الأخبار: US GoldMining Stock Getting Very Oversold (Nov 24, 2026) | Tuesday Sector Laggards: Precious Metals, Metals & Mining Stocks (Nov 10, 2026) | U.S. GoldMining Inc. Enters Securities Purchase Agreement for $1,999,998.70 Registered Direct Offering (Nov 10, 2026)
 - منطقة الطلب 4.35–4.394 | طلبات Limit: 4.39 / 4.37 / 4.35 | الخروج: إغلاق يومي تحت 3.3 | الأهداف 4.84 / 5.258 | منطقة أعمق (غسل) 3.267–3.366
@@ -308,7 +308,7 @@
 ## $AHMA — فلووت منخفض جداً / قاع نظيف
 - السعر 0.81 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: إماراتي - Travel Services - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 2.14M - عدد الأسهم 11.0M - سبق صعد من 4.74 (2025-12-31) إلى 39.5 (2026-01-22) +733%
-- الأخبار: Stocks Retreat on Concerns Over Profitability of the AI Trade (Dec 4, 2026) | Fathom Holdings Inc. Discloses Debt Default, Nasdaq Delisting Notice, and Executive Departure (Dec 4, 2026) | SI-BONE, Inc. Enters New Supply Agreement with rms Company and Appoints Ray Baker, M.D. to Board (Dec 4, 2026)
+- الأخبار: Grand Canyon Education, Inc. Announces Conclusion of Investigation and Reinstatement of Chief Financial Officer (Dec 4, 2026) | First Guaranty Bancshares, Inc. declares quarterly cash dividend of $0.01 per share (Dec 4, 2026) | Stocks End Sharply Lower on Tech Worries and Weak US Payrolls (Dec 4, 2026)
 - منطقة الطلب 0.79–0.7979 | طلبات Limit: 0.7979 / 0.794 / 0.7901 | الخروج: إغلاق يومي تحت 0.79 | الأهداف 0.8787 / 0.988 | منطقة أعمق (غسل) 0.7484–0.7711
 - شروط ص86 (يومي): 6/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، RSI وصل 23–27، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.988 فوق السعر) (ص66/ص82/ص84/ص86)؛ RSI وصل 23–27: أدنى RSI 30 (الحالي 37) (ص65/ص86)؛ تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 0.79 مو أعلى من اللي قبله 0.79، والشموع ما تقلصت (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 42K مقابل متوسط شموع البيع 79K (ص85/ص86)
@@ -374,7 +374,7 @@
 - ⚠️ صيني عالي التذبذب — خطر (ص71)، سعر منخفض جداً — سبريد واسع
 
 ## $CJMB — ارتكاز
-- السعر 0.3409 (بري/أفتر 0.322) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 0.3409 (بري/أفتر 0.3245) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Integrated Freight & Logistics - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 7.03M - عدد الأسهم 12.0M - سبق صعد من 0.662 (2026-07-13) إلى 3.92 (2026-07-24) +492%
 - الأخبار: Callan Jmb Posts Wider Loss in Fiscal Q2 (Aug 14, 2025) | Callan JMB Inc. Secures Six-Month Contract Extension with City of Chicago, Increasing Total Funding to $9.1 Million (Jul 17, 2025) | Callan JMB and Revival Health Form Joint Venture to Enhance U.S. Healthcare Logistics and Supply Chain Solutions (May 21, 2025)
 - منطقة الطلب 0.299–0.305 | طلبات Limit: 0.305 / 0.302 / 0.299 | الخروج: إغلاق يومي تحت 0.299 | الأهداف 0.358 / 0.3664 | منطقة أعمق (غسل) 0.2584–0.2662
@@ -404,7 +404,7 @@
 - ⚠️ شمعة ضخ/تصريف قبل 16 يوم (طار إلى 4.4 وأغلق 3 بفوليوم 147x)
 
 ## $MEDS — طبي — الخبر يحرّكه / بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً
-- السعر 1.29 (بري/أفتر 1.23) | سحب سيولة ثم استرداد الدعم
+- السعر 1.29 (بري/أفتر 1.24) | سحب سيولة ثم استرداد الدعم
 - البيانات: أمريكي - Medical Distribution - قسم 1:50 (2026-05-26) افتتاح 3.91 - اعلى 12.31 - الشورت المتاح: غير متوفر - فلوت 4.23M - عدد الأسهم 5.72M - سبق صعد من 0.823 (2026-08-31) إلى 12.31 (2026-09-16) +1396%
 - الأخبار: Morning Market Movers: JEM, LICN, TDIC, FCUV See Big Swings (Dec 1, 2026) | DataMEDS AI(MEDS)Converts $21.13M Convertible Debt Into Preferred Stock To Strengthen Balance Sheet (Dec 1, 2026) | Healthcare Stocks In Focus: PTHS +34%, KYMR +31%, MEDS +31%, CRVO +26%; CUE Rebounds (Nov 23, 2026)
 - منطقة الطلب 1.255–1.268 | طلبات Limit: 1.26 / 1.26 / 1.26 | الخروج: إغلاق يومي تحت 1.13 | الأهداف 1.32 / 1.381 | منطقة أعمق (غسل) 1.067–1.129
@@ -494,7 +494,7 @@
 - ⚠️ شمعة ضخ/تصريف قبل 11 يوم (طار إلى 8.65 وأغلق 6.9 بفوليوم 177x)
 
 ## $MTEK — فلووت منخفض جداً
-- السعر 0.282 (بري/أفتر 0.2801) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 0.282 (بري/أفتر 0.2774) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: إسرائيلي - Electronic Components - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 4.10M - عدد الأسهم 10.6M
 - الأخبار: Maris-Tech Ltd. Enters into Securities Purchase Agreement for Up to $6,000,000 in Unsecured Convertible Promissory Notes (Dec 4, 2026) | Maris-Tech’s Jupiter Edge Computing Solutions Selected for Unmanned Surface Vehicle Integration (Dec 1, 2026) | Maris-Tech Announces Completion of Initial Milestones Valued at Approximately US$633,000, Under Previously Announced US$10 Million Order for Airborne Video Systems (Nov 24, 2026)
 - منطقة الطلب 0.251–0.2535 | طلبات Limit: 0.2535 / 0.2522 / 0.251 | الخروج: إغلاق يومي تحت 0.251 | الأهداف 0.291 / 0.3021 | منطقة أعمق (غسل) 0.2376–0.2448
@@ -594,7 +594,7 @@
 ## $GIXI — طرح جديد/تاريخ قصير / فلووت منخفض جداً / 🚩 علم/اختراق بعد قاعدة
 - السعر 3.55 (بري/أفتر 3.33) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
 - البيانات: إسرائيلي - Software - Infrastructure - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 0.62M - عدد الأسهم 2.49M - سبق صعد من 3.56 (2026-10-08) إلى 8.34 (2026-10-12) +134%
-- الأخبار: Stocks Retreat on Concerns Over Profitability of the AI Trade (Dec 4, 2026) | Fathom Holdings Inc. Discloses Debt Default, Nasdaq Delisting Notice, and Executive Departure (Dec 4, 2026) | SI-BONE, Inc. Enters New Supply Agreement with rms Company and Appoints Ray Baker, M.D. to Board (Dec 4, 2026)
+- الأخبار: Grand Canyon Education, Inc. Announces Conclusion of Investigation and Reinstatement of Chief Financial Officer (Dec 4, 2026) | First Guaranty Bancshares, Inc. declares quarterly cash dividend of $0.01 per share (Dec 4, 2026) | Stocks End Sharply Lower on Tech Worries and Weak US Payrolls (Dec 4, 2026)
 - منطقة الطلب 3.156–3.252 | طلبات Limit: 3.25 / 3.2 / 3.16 | الخروج: إغلاق يومي تحت 3.08 | الأهداف 3.79 / 4.04 | منطقة أعمق (غسل) 2.812–2.897
 - شروط ص86 (يومي): 10/11 — ناقص: فوليوم يتحسن مع الارتداد
 - لماذا غير جاهز: فوليوم يتحسن مع الارتداد: الاختراق بذيل علوي طويل وإغلاق ضعيف — علامة اختراق وهمي (ص19) (ص85/ص86)؛ توه مدبل (من 2.84 إلى 5.95) — «فيه خطوره… غير امن الان» (ص59)؛ شمعة ضخ/تصريف حديثة — سلوك قروبات الوهم (ص10، ص20)؛ مرور وقت كافٍ بعد شمعة الضخ/التصريف (ص10، ص20)
@@ -612,7 +612,7 @@
 - ⚠️ سعر منخفض جداً — سبريد واسع
 
 ## $RKDA — ارتكاز
-- السعر 0.1714 (بري/أفتر 0.175) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 0.1714 (بري/أفتر 0.1735) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Packaged Foods - قسم 1:40 (2023-03-01) - الشورت المتاح: غير متوفر - فلوت 5.59M - عدد الأسهم 6.07M - سبق صعد من 0.111 (2026-10-19) إلى 0.288 (2026-11-11) +159%
 - الأخبار: Arcadia Unveils Approx. $4 Mln Private Placement; Stock Down (Jun 12, 2026) | Arcadia Biosciences Receives Termination Notice From Roosevelt Resources (Dec 26, 2025) | Arcadia Biosciences Sales Up 11 Percent (Aug 14, 2025)
 - منطقة الطلب 0.156–0.1576 | طلبات Limit: 0.1575 / 0.1568 / 0.1561 | الخروج: إغلاق يومي تحت 0.156 | الأهداف 0.1757 / 0.1837 | منطقة أعمق (غسل) 0.1307–0.1346
@@ -634,7 +634,7 @@
 ## $AXG — صيني عالي التذبذب ⚠️ / قاع نظيف
 - السعر 0.6799 | ارتداد مؤكد من الدعم
 - البيانات: صيني (هونغ كونغ) - Capital Markets - قسم 1:200 (2026-10-29) افتتاح 5.36 - اعلى 5.36 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 3.06M
-- الأخبار: Stocks Retreat on Concerns Over Profitability of the AI Trade (Dec 4, 2026) | Fathom Holdings Inc. Discloses Debt Default, Nasdaq Delisting Notice, and Executive Departure (Dec 4, 2026) | SI-BONE, Inc. Enters New Supply Agreement with rms Company and Appoints Ray Baker, M.D. to Board (Dec 4, 2026)
+- الأخبار: Grand Canyon Education, Inc. Announces Conclusion of Investigation and Reinstatement of Chief Financial Officer (Dec 4, 2026) | First Guaranty Bancshares, Inc. declares quarterly cash dividend of $0.01 per share (Dec 4, 2026) | Stocks End Sharply Lower on Tech Worries and Weak US Payrolls (Dec 4, 2026)
 - منطقة الطلب 0.652–0.6585 | طلبات Limit: 0.6585 / 0.6553 / 0.6521 | الخروج: إغلاق يومي تحت 0.65 | الأهداف 0.7305 / 0.8839 | منطقة أعمق (غسل) 0.5542–0.5868
 - شروط ص86 (يومي): 7/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.8839 فوق السعر) (ص66/ص82/ص84/ص86)؛ تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 0.65 مو أعلى من اللي قبله 0.652، والشموع ما تقلصت (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 168K مقابل متوسط شموع البيع 416K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)
@@ -664,7 +664,7 @@
 ## $FCHL — بعد ارتداد أول — ينتظر Retest
 - السعر 1.27 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: سنغافوري - Education & Training Services - قسم 1:30 (2026-05-04) افتتاح 2.4 - اعلى 3.65 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 0.01M - سبق صعد من 0.006 (2026-12-02) إلى 1.75 (2026-12-03) +29067%
-- الأخبار: Stocks Retreat on Concerns Over Profitability of the AI Trade (Dec 4, 2026) | Fathom Holdings Inc. Discloses Debt Default, Nasdaq Delisting Notice, and Executive Departure (Dec 4, 2026) | SI-BONE, Inc. Enters New Supply Agreement with rms Company and Appoints Ray Baker, M.D. to Board (Dec 4, 2026)
+- الأخبار: Grand Canyon Education, Inc. Announces Conclusion of Investigation and Reinstatement of Chief Financial Officer (Dec 4, 2026) | First Guaranty Bancshares, Inc. declares quarterly cash dividend of $0.01 per share (Dec 4, 2026) | Stocks End Sharply Lower on Tech Worries and Weak US Payrolls (Dec 4, 2026)
 - منطقة الطلب 1.11–1.121 | طلبات Limit: 1.12 / 1.12 / 1.12 | الخروج: إغلاق يومي تحت 0.006 | الأهداف 1.32 / 1.37 | منطقة أعمق (غسل) 1.049–1.081
 - شروط ص86 (يومي): 6/11 — ناقص: اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، ضغط بيع سابق ثم ضعف الهبوط، محفز أو هدف علوي
 - لماذا غير جاهز: اختبار الدعم وفشل الكسر: كسر الدعم 1.11 وبقي تحته (ص17: ليس سحب سيولة بل ضعف) (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع تتقلص (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 1664K مقابل متوسط شموع البيع 470444K (ص85/ص86)؛ ضغط بيع سابق ثم ضعف الهبوط: هبط 27% من أعلى 90 يوم، والبيع ما ضعف بعد (ص85)
@@ -694,7 +694,7 @@
 ## $SSM — فلووت منخفض جداً / قاع نظيف
 - السعر 0.631 | كسر الدعم — ينتظر الاسترداد (سحب سيولة أو فشل)
 - البيانات: ألماني - Auto Manufacturers - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 3.58M - عدد الأسهم 3.72M - سبق صعد من 1.05 (2026-09-25) إلى 3.09 (2026-10-02) +194%
-- الأخبار: Stocks Retreat on Concerns Over Profitability of the AI Trade (Dec 4, 2026) | Fathom Holdings Inc. Discloses Debt Default, Nasdaq Delisting Notice, and Executive Departure (Dec 4, 2026) | SI-BONE, Inc. Enters New Supply Agreement with rms Company and Appoints Ray Baker, M.D. to Board (Dec 4, 2026)
+- الأخبار: Grand Canyon Education, Inc. Announces Conclusion of Investigation and Reinstatement of Chief Financial Officer (Dec 4, 2026) | First Guaranty Bancshares, Inc. declares quarterly cash dividend of $0.01 per share (Dec 4, 2026) | Stocks End Sharply Lower on Tech Worries and Weak US Payrolls (Dec 4, 2026)
 - منطقة الطلب 0.647–0.661 | طلبات Limit: 0.661 / 0.654 / 0.6471 | الخروج: إغلاق يومي تحت 0.6161 | الأهداف 0.689 / 0.779 | منطقة أعمق (غسل) 0.55–0.5823
 - شروط ص86 (يومي): 4/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، RSI وصل 23–27، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، محفز أو هدف علوي
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.779 فوق السعر) (ص66/ص82/ص84/ص86)؛ RSI وصل 23–27: أدنى RSI 31 (الحالي 31) (ص65/ص86)؛ اختبار الدعم وفشل الكسر: آخر إغلاق تحت الدعم 0.647 (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 0.6161 مو أعلى من اللي قبله 0.661، والشموع تتقلص (ص12/ص13)
@@ -752,7 +752,7 @@
 ## $DFNS — قاع نظيف
 - السعر 1.17 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Aerospace & Defense - قسم 1:125 (2026-07-20) افتتاح 5.15 - اعلى 91.0 - الشورت المتاح: غير متوفر - فلوت 5.12M - عدد الأسهم 5.66M - سبق صعد من 3.7 (2026-07-24) إلى 91.0 (2026-07-30) +2359%
-- الأخبار: Stocks Retreat on Concerns Over Profitability of the AI Trade (Dec 4, 2026) | Fathom Holdings Inc. Discloses Debt Default, Nasdaq Delisting Notice, and Executive Departure (Dec 4, 2026) | SI-BONE, Inc. Enters New Supply Agreement with rms Company and Appoints Ray Baker, M.D. to Board (Dec 4, 2026)
+- الأخبار: Grand Canyon Education, Inc. Announces Conclusion of Investigation and Reinstatement of Chief Financial Officer (Dec 4, 2026) | First Guaranty Bancshares, Inc. declares quarterly cash dividend of $0.01 per share (Dec 4, 2026) | Stocks End Sharply Lower on Tech Worries and Weak US Payrolls (Dec 4, 2026)
 - منطقة الطلب 1.1–1.111 | طلبات Limit: 1.11 / 1.11 / 1.11 | الخروج: إغلاق يومي تحت 1.1 | الأهداف 1.3 / 1.475 | منطقة أعمق (غسل) 0.935–0.99
 - شروط ص86 (يومي): 5/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، ضغط بيع سابق ثم ضعف الهبوط
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.57 فوق السعر) (ص66/ص82/ص84/ص86)؛ اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع ما تقلصت (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 16514K مقابل متوسط شموع البيع 368K (ص85/ص86)
@@ -762,7 +762,7 @@
 ## $ACET — طبي — الخبر يحرّكه / قاع نظيف
 - السعر 2.06 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Biotechnology - قسم 1:16 (2025-12-30) افتتاح 7.97 - اعلى 9.97 - الشورت المتاح: غير متوفر - فلوت 7.18M - عدد الأسهم 9.36M
-- الأخبار: Stocks Retreat on Concerns Over Profitability of the AI Trade (Dec 4, 2026) | Fathom Holdings Inc. Discloses Debt Default, Nasdaq Delisting Notice, and Executive Departure (Dec 4, 2026) | SI-BONE, Inc. Enters New Supply Agreement with rms Company and Appoints Ray Baker, M.D. to Board (Dec 4, 2026)
+- الأخبار: Grand Canyon Education, Inc. Announces Conclusion of Investigation and Reinstatement of Chief Financial Officer (Dec 4, 2026) | First Guaranty Bancshares, Inc. declares quarterly cash dividend of $0.01 per share (Dec 4, 2026) | Stocks End Sharply Lower on Tech Worries and Weak US Payrolls (Dec 4, 2026)
 - منطقة الطلب 2.01–2.03 | طلبات Limit: 2.03 / 2.02 / 2.01 | الخروج: إغلاق يومي تحت 2.01 | الأهداف 2.27 / 2.428 | منطقة أعمق (غسل) 1.708–1.809
 - شروط ص86 (يومي): 8/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 2.52 فوق السعر) (ص66/ص82/ص84/ص86)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 219K مقابل متوسط شموع البيع 362K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)
@@ -799,7 +799,7 @@
 - متى يكون جاهزاً: اختبار منطقة 1.11–1.12 وفشل كسرها (أو سحب سيولة تحت 1.01 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.884–0.9945، ص54)
 
 ## $MRM — بعد ارتداد أول — ينتظر Retest
-- السعر 0.3336 (بري/أفتر 0.3301) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 0.3336 (بري/أفتر 0.35) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: ياباني - Personal Services - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 5.69M - عدد الأسهم 7.90M - سبق صعد من 0.221 (2026-11-19) إلى 0.488 (2026-11-25) +121%
 - الأخبار: MEDIROM Healthcare Technologies Inc. subsidiary enters business collaboration agreement with Photosynth Inc. (Dec 1, 2026) | MEDIROM Healthcare Technologies Inc. Regains Compliance with Nasdaq Periodic Filing Requirement (Nov 23, 2026) | MEDIROM Appeals Nasdaq Delisting Notice, Files FY25 Overdue Annual Report (Nov 20, 2026)
 - منطقة الطلب 0.33–0.3333 | طلبات Limit: 0.3333 / 0.3317 / 0.3301 | الخروج: إغلاق يومي تحت 0.33 | الأهداف 0.37 / 0.3983 | منطقة أعمق (غسل) 0.2524–0.2601

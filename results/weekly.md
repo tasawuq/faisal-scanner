@@ -1,9 +1,9 @@
-# قائمة الارتكاز (أسلوب فيصل) — 2026-12-07T18:46 نيويورك
+# قائمة الارتكاز (أسلوب فيصل) — 2026-12-07T19:46 نيويورك
 
 كل الأسهم هنا **متابعة فقط — غير جاهزة للدخول** (ص54، ص70). الإشارة الوحيدة: اكتمال شروط ص86 على اليومي أو 4 ساعات، وبعدها طلبات Limit مقسّمة داخل المنطقة.
 
 ## $AUUD — فلووت منخفض جداً / قاع نظيف
-- السعر 2.28 (بري/أفتر 2.3) | سحب سيولة ثم استرداد الدعم
+- السعر 2.28 (بري/أفتر 2.18) | سحب سيولة ثم استرداد الدعم
 - البيانات: أمريكي - Software - Application - قسم 71:1000 (2026-11-23) افتتاح 2.33 - اعلى 2.89 - الشورت المتاح: غير متوفر - فلوت 0.46M - عدد الأسهم 0.50M - سبق صعد من 46.62 (2026-04-09) إلى 142.25 (2026-04-23) +205%
 - الأخبار: Auddia Inc. Files Thramann Holdings Financials and Pro Forma Information for Pending Merger (Nov 27, 2026) | Auddia Inc. Enters into Warrant Exchange Agreements to Exchange Existing Warrants for Common Stock (Nov 6, 2026) | Auddia Inc. Amends Bridge Notes to Increase Interim Funding for Merger Target Companies (Oct 22, 2026)
 - منطقة الطلب 2.21–2.232 | طلبات Limit: 2.23 / 2.22 / 2.22 | الخروج: إغلاق يومي تحت 2.14 | الأهداف 2.41 / 2.89 | منطقة أعمق (غسل) 1.879–1.989
@@ -73,7 +73,7 @@
 ## $CSAI — فلووت منخفض جداً / قاع نظيف
 - السعر 0.3789 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Software - Infrastructure - قسم 1:30 (2026-07-31) افتتاح 5.92 - اعلى 7.44 - الشورت المتاح: غير متوفر - فلوت 1.21M - عدد الأسهم 1.21M - سبق صعد من 3.53 (2026-08-03) إلى 7.44 (2026-08-10) +111%
-- الأخبار: Stocks Fall as Nvidia Turmoil Pressures the AI Trade (Dec 7, 2026) | Capital One Financial Corporation Announces Presentation Schedule for Goldman Sachs 2026 U.S. Financial Services Conference (Dec 7, 2026) | Etsy, Inc. Announces Board Leadership Update (Dec 7, 2026)
+- الأخبار: Stocks Settle Sharply Lower as Tech Weakness Weighs (Dec 7, 2026) | Professional Diversity Network, Inc. Reports Director Departure (Dec 7, 2026) | Regis Corporation Issued a Letter to Shareholders Highlighting Strategic Priorities and Capital Structure Initiatives (Dec 7, 2026)
 - منطقة الطلب 0.35–0.3535 | طلبات Limit: 0.3534 / 0.3517 / 0.35 | الخروج: إغلاق يومي تحت 0.35 | الأهداف 0.4107 / 0.475 | منطقة أعمق (غسل) 0.2975–0.315
 - شروط ص86 (يومي): 6/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.8364 فوق السعر) (ص66/ص82/ص84/ص86)؛ اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع تتقلص (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 103K مقابل متوسط شموع البيع 167K (ص85/ص86)
@@ -121,7 +121,7 @@
 - ⚠️ سعر منخفض جداً — سبريد واسع
 
 ## $PMN — طبي — الخبر يحرّكه / فلووت منخفض جداً / 🚩 علم/اختراق بعد قاعدة
-- السعر 3.88 (بري/أفتر 3.88) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
+- السعر 3.88 (بري/أفتر 3.84) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
 - البيانات: كندي - Biotechnology - قسم 1:25 (2025-11-28) - الشورت المتاح: غير متوفر - فلوت 3.91M - عدد الأسهم 9.00M - سبق صعد من 6.62 (2025-12-31) إلى 19.85 (2026-01-30) +200%
 - الأخبار: ProMIS Licenses TXP1 From Ossianix To Deliver Alzheimer's & Parkinson's Therapies To Brain (Nov 17, 2026) | ProMIS (PMN) Q3 2026 Earnings Call Transcript (Nov 13, 2026) | ProMIS Neurosciences, Inc. Updates Corporate Presentation, Projects Cash Runway Through 2027 (Nov 13, 2026)
 - منطقة الطلب 3.381–3.485 | طلبات Limit: 3.48 / 3.44 / 3.39 | الخروج: إغلاق يومي تحت 3.38 | الأهداف 3.95 / 4.09 | منطقة أعمق (غسل) 2.96–3.05
@@ -160,7 +160,7 @@
 ## $CYAB — فلووت منخفض جداً / قاع نظيف
 - السعر 1.31 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: إسرائيلي - Software - Infrastructure - قسم 1:30 (2026-11-23) افتتاح 1.7 - اعلى 2.39 - الشورت المتاح: غير متوفر - فلوت 0.90M - عدد الأسهم 1.28M - سبق صعد من 2.4 (2026-11-05) إلى 8.1 (2026-11-16) +238%
-- الأخبار: Stocks Fall as Nvidia Turmoil Pressures the AI Trade (Dec 7, 2026) | Capital One Financial Corporation Announces Presentation Schedule for Goldman Sachs 2026 U.S. Financial Services Conference (Dec 7, 2026) | Etsy, Inc. Announces Board Leadership Update (Dec 7, 2026)
+- الأخبار: Stocks Settle Sharply Lower as Tech Weakness Weighs (Dec 7, 2026) | Professional Diversity Network, Inc. Reports Director Departure (Dec 7, 2026) | Regis Corporation Issued a Letter to Shareholders Highlighting Strategic Priorities and Capital Structure Initiatives (Dec 7, 2026)
 - منطقة الطلب 1.25–1.262 | طلبات Limit: 1.26 / 1.25 / 1.25 | الخروج: إغلاق يومي تحت 1.25 | الأهداف 1.46 / 1.57 | منطقة أعمق (غسل) 1.062–1.125
 - شروط ص86 (يومي): 6/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 2.11 فوق السعر) (ص66/ص82/ص84/ص86)؛ اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع تتقلص (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 125K مقابل متوسط شموع البيع 184K (ص85/ص86)
@@ -170,7 +170,7 @@
 ## $RIME — فلووت منخفض جداً / قاع نظيف
 - السعر 0.4069 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Consumer Electronics - قسم 1:10 (2026-11-23) افتتاح 0.47 - اعلى 0.56 - الشورت المتاح: غير متوفر - فلوت 3.24M - عدد الأسهم 4.08M - سبق صعد من 7.6 (2026-01-21) إلى 45.8 (2026-02-17) +503%
-- الأخبار: ALGORHYTHM HOLDINGS, INC. Form 8-K/A (Nov 30, 2026) | Algorhythm Holdings, Inc. Enters into Exchange Agreement and Issues Secured Promissory Note (Nov 25, 2026) | Algorhythm Holdings, Inc. Announces 1-for-10 Reverse Stock Split Effective November 23, 2026 (Nov 20, 2026)
+- الأخبار: Algorhythm Holdings, Inc. Appoints George Barr to Board of Directors (Dec 7, 2026) | ALGORHYTHM HOLDINGS, INC. Form 8-K/A (Nov 30, 2026) | Algorhythm Holdings, Inc. Enters into Exchange Agreement and Issues Secured Promissory Note (Nov 25, 2026)
 - منطقة الطلب 0.37–0.3737 | طلبات Limit: 0.3737 / 0.3719 / 0.3701 | الخروج: إغلاق يومي تحت 0.37 | الأهداف 0.46 / 0.52 | منطقة أعمق (غسل) 0.3145–0.333
 - شروط ص86 (يومي): 6/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.6488 فوق السعر) (ص66/ص82/ص84/ص86)؛ اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع تتقلص (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 113K مقابل متوسط شموع البيع 203K (ص85/ص86)
@@ -239,7 +239,7 @@
 ## $MNDR — بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً
 - السعر 0.8707 | سحب سيولة ثم استرداد الدعم
 - البيانات: سنغافوري - Health Information Services - قسم 1:6 (2026-06-29) افتتاح 3.0 - اعلى 5.67 - الشورت المتاح: غير متوفر - فلوت 0.98M - عدد الأسهم 1.08M - سبق صعد من 0.76 (2026-10-09) إلى 5.67 (2026-10-12) +646%
-- الأخبار: Stocks Fall as Nvidia Turmoil Pressures the AI Trade (Dec 7, 2026) | Capital One Financial Corporation Announces Presentation Schedule for Goldman Sachs 2026 U.S. Financial Services Conference (Dec 7, 2026) | Etsy, Inc. Announces Board Leadership Update (Dec 7, 2026)
+- الأخبار: Stocks Settle Sharply Lower as Tech Weakness Weighs (Dec 7, 2026) | Option Care Health, Inc. Reports Update on Merger Antitrust Waiting Period and Supplemental Disclosures (Dec 7, 2026) | IDACORP, Inc. Enters Into Credit Facility Extension and Amendment (Dec 7, 2026)
 - منطقة الطلب 0.86–0.87 | طلبات Limit: 0.87 / 0.865 / 0.8601 | الخروج: إغلاق يومي تحت 0.85 | الأهداف 0.9285 / 0.9392 | منطقة أعمق (غسل) 0.7524–0.7752
 - شروط ص86 (يومي): 7/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، RSI وصل 23–27، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.9393 فوق السعر) (ص66/ص82/ص84/ص86)؛ RSI وصل 23–27: أدنى RSI 33 (الحالي 47) (ص65/ص86)؛ فوليوم يتحسن مع الارتداد: فوليومها 101K مقابل متوسط شموع البيع 1036K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)
@@ -266,9 +266,9 @@
 - متى يكون جاهزاً: اختبار منطقة 0.524–0.5292 وفشل كسرها (أو سحب سيولة تحت 0.477 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.4192–0.4716، ص54)
 
 ## $FCHL — بعد ارتداد أول — ينتظر Retest
-- السعر 1.1 (بري/أفتر 1.081) | ارتداد مؤكد من الدعم
+- السعر 1.1 (بري/أفتر 1.067) | ارتداد مؤكد من الدعم
 - البيانات: سنغافوري - Education & Training Services - قسم 1:30 (2026-05-04) افتتاح 2.4 - اعلى 3.65 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 0.01M - سبق صعد من 0.006 (2026-12-02) إلى 1.75 (2026-12-03) +29067%
-- الأخبار: Philip Morris International Inc. Extends $2.0 billion and €1.5 billion Revolving Credit Facilities (Dec 7, 2026) | Lantern Pharma Inc. Reports Results from 2026 Annual Meeting of Stockholders (Dec 7, 2026) | C.H. Robinson Worldwide, Inc. Completes Public Offering of Senior Notes (Dec 7, 2026)
+- الأخبار: Stocks Settle Sharply Lower as Tech Weakness Weighs (Dec 7, 2026) | Option Care Health, Inc. Reports Update on Merger Antitrust Waiting Period and Supplemental Disclosures (Dec 7, 2026) | IDACORP, Inc. Enters Into Credit Facility Extension and Amendment (Dec 7, 2026)
 - منطقة الطلب 1–1.01 | طلبات Limit: 1.01 / 1 / 1 | الخروج: إغلاق يومي تحت 1 | الأهداف 1.11 / 1.16 | منطقة أعمق (غسل) 0.9405–0.969
 - شروط ص86 (يومي): 10/11 — ناقص: فوليوم يتحسن مع الارتداد
 - لماذا غير جاهز: فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 419K مقابل متوسط شموع البيع 455808K (ص85/ص86)؛ توه مدبل (من 0.006 إلى 1.75) — «فيه خطوره… غير امن الان» (ص59)
@@ -316,7 +316,7 @@
 - ⚠️ اختراق وهمي سابق (Bull Trap — ص19، ص57)
 
 ## $MEDS — طبي — الخبر يحرّكه / فلووت منخفض جداً
-- السعر 1.23 (بري/أفتر 1.241) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 1.23 (بري/أفتر 1.24) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Medical Distribution - قسم 1:50 (2026-05-26) افتتاح 3.91 - اعلى 12.31 - الشورت المتاح: غير متوفر - فلوت 4.23M - عدد الأسهم 5.72M - سبق صعد من 0.823 (2026-08-31) إلى 12.31 (2026-09-16) +1396%
 - الأخبار: Morning Market Movers: JEM, LICN, TDIC, FCUV See Big Swings (Dec 1, 2026) | DataMEDS AI(MEDS)Converts $21.13M Convertible Debt Into Preferred Stock To Strengthen Balance Sheet (Dec 1, 2026) | Healthcare Stocks In Focus: PTHS +34%, KYMR +31%, MEDS +31%, CRVO +26%; CUE Rebounds (Nov 23, 2026)
 - منطقة الطلب 1.13–1.141 | طلبات Limit: 1.14 / 1.14 / 1.13 | الخروج: إغلاق يومي تحت 1.13 | الأهداف 1.27 / 1.348 | منطقة أعمق (غسل) 0.8415–0.867
@@ -387,7 +387,7 @@
 ## $DFNS — قاع نظيف
 - السعر 1.18 | ارتداد مؤكد من الدعم
 - البيانات: أمريكي - Aerospace & Defense - قسم 1:125 (2026-07-20) افتتاح 5.15 - اعلى 91.0 - الشورت المتاح: غير متوفر - فلوت 5.12M - عدد الأسهم 5.66M - سبق صعد من 3.7 (2026-07-24) إلى 91.0 (2026-07-30) +2359%
-- الأخبار: Philip Morris International Inc. Extends $2.0 billion and €1.5 billion Revolving Credit Facilities (Dec 7, 2026) | Lantern Pharma Inc. Reports Results from 2026 Annual Meeting of Stockholders (Dec 7, 2026) | C.H. Robinson Worldwide, Inc. Completes Public Offering of Senior Notes (Dec 7, 2026)
+- الأخبار: Stocks Settle Sharply Lower as Tech Weakness Weighs (Dec 7, 2026) | Option Care Health, Inc. Reports Update on Merger Antitrust Waiting Period and Supplemental Disclosures (Dec 7, 2026) | IDACORP, Inc. Enters Into Credit Facility Extension and Amendment (Dec 7, 2026)
 - منطقة الطلب 1.1–1.111 | طلبات Limit: 1.11 / 1.11 / 1.11 | الخروج: إغلاق يومي تحت 1.1 | الأهداف 1.22 / 1.3 | منطقة أعمق (غسل) 0.935–0.99
 - شروط ص86 (يومي): 8/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.53 فوق السعر) (ص66/ص82/ص84/ص86)؛ تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 1.1 مو أعلى من اللي قبله 1.1، والشموع ما تقلصت (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: فوليومها 1912K مقابل متوسط شموع البيع 3581K (ص85/ص86)؛ مرور وقت كافٍ بعد شمعة الضخ/التصريف (ص10، ص20)
@@ -437,7 +437,7 @@
 ## $GYGY — طرح جديد/تاريخ قصير / فلووت منخفض جداً / قاع نظيف
 - السعر 0.2561 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Software - Infrastructure - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 4.41M - عدد الأسهم 14.4M - سبق صعد من 1.7 (2026-08-18) إلى 4.09 (2026-08-20) +141%
-- الأخبار: Philip Morris International Inc. Extends $2.0 billion and €1.5 billion Revolving Credit Facilities (Dec 7, 2026) | Lantern Pharma Inc. Reports Results from 2026 Annual Meeting of Stockholders (Dec 7, 2026) | C.H. Robinson Worldwide, Inc. Completes Public Offering of Senior Notes (Dec 7, 2026)
+- الأخبار: Stocks Settle Sharply Lower as Tech Weakness Weighs (Dec 7, 2026) | Option Care Health, Inc. Reports Update on Merger Antitrust Waiting Period and Supplemental Disclosures (Dec 7, 2026) | IDACORP, Inc. Enters Into Credit Facility Extension and Amendment (Dec 7, 2026)
 - منطقة الطلب 0.23–0.2323 | طلبات Limit: 0.2323 / 0.2312 / 0.2301 | الخروج: إغلاق يومي تحت 0.23 | الأهداف 0.2807 / 0.3 | منطقة أعمق (غسل) 0.1955–0.207
 - شروط ص86 (يومي): 6/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.3093 فوق السعر) (ص66/ص82/ص84/ص86)؛ اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع تتقلص (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 151K مقابل متوسط شموع البيع 366K (ص85/ص86)
@@ -467,7 +467,7 @@
 ## $RCON — صيني عالي التذبذب ⚠️ / فلووت منخفض جداً
 - السعر 0.951 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: صيني - Oil & Gas Equipment & Services - قسم 1:200 (2026-08-18) افتتاح 4.25 - اعلى 6.42 - الشورت المتاح: غير متوفر - فلوت 0.93M - عدد الأسهم 0.35M
-- الأخبار: Recon Technology, Ltd. Announces Annual General Meeting of Shareholders to be Held on December 4, 2026 (Oct 29, 2026)
+- الأخبار: Recon Technology, Ltd. Reports Voting Results from Annual General Meeting (Dec 7, 2026) | Recon Technology, Ltd. Announces Annual General Meeting of Shareholders to be Held on December 4, 2026 (Oct 29, 2026)
 - منطقة الطلب 0.9–0.909 | طلبات Limit: 0.9089 / 0.9044 / 0.9 | الخروج: إغلاق يومي تحت 0.85 | الأهداف 0.9595 / 0.99 | منطقة أعمق (غسل) 0.8415–0.867
 - شروط ص86 (يومي): 8/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.9595 فوق السعر) (ص66/ص82/ص84/ص86)؛ فوليوم يتحسن مع الارتداد: فوليومها 6K مقابل متوسط شموع البيع 29K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)؛ مرور وقت كافٍ بعد شمعة الضخ/التصريف (ص10، ص20)
@@ -524,9 +524,9 @@
 - ⚠️ توه مدبل: من 0.64 إلى 1.32
 
 ## $GIXI — طرح جديد/تاريخ قصير / فلووت منخفض جداً / 🚩 علم/اختراق بعد قاعدة
-- السعر 3.57 (بري/أفتر 3.316) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
+- السعر 3.57 (بري/أفتر 3.545) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
 - البيانات: إسرائيلي - Software - Infrastructure - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 0.62M - عدد الأسهم 2.49M - سبق صعد من 3.56 (2026-10-08) إلى 8.34 (2026-10-12) +134%
-- الأخبار: Philip Morris International Inc. Extends $2.0 billion and €1.5 billion Revolving Credit Facilities (Dec 7, 2026) | Lantern Pharma Inc. Reports Results from 2026 Annual Meeting of Stockholders (Dec 7, 2026) | C.H. Robinson Worldwide, Inc. Completes Public Offering of Senior Notes (Dec 7, 2026)
+- الأخبار: Stocks Settle Sharply Lower as Tech Weakness Weighs (Dec 7, 2026) | Option Care Health, Inc. Reports Update on Merger Antitrust Waiting Period and Supplemental Disclosures (Dec 7, 2026) | IDACORP, Inc. Enters Into Credit Facility Extension and Amendment (Dec 7, 2026)
 - منطقة الطلب 3.156–3.252 | طلبات Limit: 3.25 / 3.2 / 3.16 | الخروج: إغلاق يومي تحت 3.08 | الأهداف 3.764 / 4.04 | منطقة أعمق (غسل) 2.812–2.897
 - شروط ص86 (يومي): 10/11 — ناقص: فوليوم يتحسن مع الارتداد
 - لماذا غير جاهز: فوليوم يتحسن مع الارتداد: الاختراق بذيل علوي طويل وإغلاق ضعيف — علامة اختراق وهمي (ص19) (ص85/ص86)؛ توه مدبل (من 2.84 إلى 5.95) — «فيه خطوره… غير امن الان» (ص59)؛ شمعة ضخ/تصريف حديثة — سلوك قروبات الوهم (ص10، ص20)؛ مرور وقت كافٍ بعد شمعة الضخ/التصريف (ص10، ص20)
@@ -536,7 +536,7 @@
 ## $ACET — طبي — الخبر يحرّكه / قاع نظيف
 - السعر 2.23 (بري/أفتر 2.22) | سحب سيولة ثم استرداد الدعم
 - البيانات: أمريكي - Biotechnology - قسم 1:16 (2025-12-30) افتتاح 7.97 - اعلى 9.97 - الشورت المتاح: غير متوفر - فلوت 7.18M - عدد الأسهم 9.36M
-- الأخبار: Philip Morris International Inc. Extends $2.0 billion and €1.5 billion Revolving Credit Facilities (Dec 7, 2026) | Lantern Pharma Inc. Reports Results from 2026 Annual Meeting of Stockholders (Dec 7, 2026) | C.H. Robinson Worldwide, Inc. Completes Public Offering of Senior Notes (Dec 7, 2026)
+- الأخبار: Stocks Settle Sharply Lower as Tech Weakness Weighs (Dec 7, 2026) | Option Care Health, Inc. Reports Update on Merger Antitrust Waiting Period and Supplemental Disclosures (Dec 7, 2026) | IDACORP, Inc. Enters Into Credit Facility Extension and Amendment (Dec 7, 2026)
 - منطقة الطلب 2.01–2.03 | طلبات Limit: 2.03 / 2.02 / 2.01 | الخروج: إغلاق يومي تحت 1.91 | الأهداف 2.27 / 2.428 | منطقة أعمق (غسل) 1.708–1.809
 - شروط ص86 (يومي): 10/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 2.48 فوق السعر) (ص66/ص82/ص84/ص86)
@@ -544,7 +544,7 @@
 - ⚠️ سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)
 
 ## $EDSA — طبي — الخبر يحرّكه / فلووت منخفض جداً / 🚩 علم/اختراق بعد قاعدة
-- السعر 2.49 (بري/أفتر 2.47) | 🚩 اختراق مقاومة قريبة بعد قاعدة — بانتظار إعادة الاختبار
+- السعر 2.49 (بري/أفتر 2.49) | 🚩 اختراق مقاومة قريبة بعد قاعدة — بانتظار إعادة الاختبار
 - البيانات: كندي - Biotechnology - قسم 1:7 (2023-10-11) - الشورت المتاح: غير متوفر - فلوت 4.93M - عدد الأسهم 13.5M - سبق صعد من 0.72 (2026-02-20) إلى 9.37 (2026-03-20) +1201%
 - الأخبار: Edesa Biotech, Inc. Announces EU Orphan Designation for Paridiprubart (Nov 17, 2026) | Edesa Receives EU Orphan Drug Designation For ARDS Therapy Paridiprubart (Nov 17, 2026) | Healthcare Stocks Rally: EDSA And DCTH Jump 30%, VIR And IMVT Also Gain (Nov 9, 2026)
 - منطقة الطلب 2.381–2.454 | طلبات Limit: 2.45 / 2.42 / 2.39 | الخروج: إغلاق يومي تحت 2.38 | الأهداف 2.58 / 2.697 | منطقة أعمق (غسل) 1.921–1.979
@@ -554,7 +554,7 @@
 - ⚠️ شمعة ضخ/تصريف قبل 19 يوم (طار إلى 3.93 وأغلق 2.49 بفوليوم 1645x)، سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)
 
 ## $RKDA — ارتكاز
-- السعر 0.1636 (بري/أفتر 0.1636) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 0.1636 (بري/أفتر 0.175) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Packaged Foods - قسم 1:40 (2023-03-01) - الشورت المتاح: غير متوفر - فلوت 5.59M - عدد الأسهم 6.07M - سبق صعد من 0.111 (2026-10-19) إلى 0.288 (2026-11-11) +159%
 - الأخبار: Arcadia Unveils Approx. $4 Mln Private Placement; Stock Down (Jun 12, 2026) | Arcadia Biosciences Receives Termination Notice From Roosevelt Resources (Dec 26, 2025) | Arcadia Biosciences Sales Up 11 Percent (Aug 14, 2025)
 - منطقة الطلب 0.156–0.1576 | طلبات Limit: 0.1575 / 0.1568 / 0.1561 | الخروج: إغلاق يومي تحت 0.156 | الأهداف 0.17 / 0.1757 | منطقة أعمق (غسل) 0.1307–0.1346
@@ -633,7 +633,7 @@
 - متى يكون جاهزاً: اختبار منطقة 4.35–4.39 وفشل كسرها (أو سحب سيولة تحت 3.3 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (3.48–3.91، ص54)
 
 ## $SVRE — فلووت منخفض جداً
-- السعر 0.91 (بري/أفتر 0.8918) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 0.91 (بري/أفتر 0.8915) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: إسرائيلي - Scientific & Technical Instruments - قسم 1:4 (2026-02-25) افتتاح 2.57 - اعلى 6.3 - الشورت المتاح: غير متوفر - فلوت 0.61M - عدد الأسهم 2.50M - سبق صعد من 0.38 (2026-11-17) إلى 1.59 (2026-11-25) +318%
 - الأخبار: Weekly Buzz: RDNT, COGT Win FDA Nod; SNY Buys INSM; GSK, DWTX Hit Goals; RCUS Halts Phase 3 Trial (Nov 27, 2026) | SaverOne Signs Preliminary Deal To Acquire Pain Treatment Developer Drew Therapeutics; Shares Rise (Nov 25, 2026) | SaverOne 2014 Ltd. Secures 14th Patent for Innovative Mobile Device Detection Technology in Vehicles (Jun 18, 2025)
 - منطقة الطلب 0.818–0.8262 | طلبات Limit: 0.8261 / 0.8221 / 0.8181 | الخروج: إغلاق يومي تحت 0.818 | الأهداف 0.9397 / 0.994 | منطقة أعمق (غسل) 0.6953–0.7362
@@ -715,7 +715,7 @@
 ## $YMT — صيني عالي التذبذب ⚠️
 - السعر 1.2 (بري/أفتر 1.23) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: صيني - Software - Application - قسم 1:10 (2026-11-16) افتتاح 1.51 - اعلى 1.9 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 2.53M - سبق صعد من 0.14 (2026-11-13) إلى 1.9 (2026-11-16) +1257%
-- الأخبار: Philip Morris International Inc. Extends $2.0 billion and €1.5 billion Revolving Credit Facilities (Dec 7, 2026) | Lantern Pharma Inc. Reports Results from 2026 Annual Meeting of Stockholders (Dec 7, 2026) | C.H. Robinson Worldwide, Inc. Completes Public Offering of Senior Notes (Dec 7, 2026)
+- الأخبار: Stocks Settle Sharply Lower as Tech Weakness Weighs (Dec 7, 2026) | Option Care Health, Inc. Reports Update on Merger Antitrust Waiting Period and Supplemental Disclosures (Dec 7, 2026) | IDACORP, Inc. Enters Into Credit Facility Extension and Amendment (Dec 7, 2026)
 - منطقة الطلب 1.065–1.076 | طلبات Limit: 1.07 / 1.07 / 1.07 | الخروج: إغلاق يومي تحت 0.97 | الأهداف 1.26 / 1.423 | منطقة أعمق (غسل) 0.9603–0.9894
 - شروط ص86 (يومي): 9/11 — ناقص: فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 14K مقابل متوسط شموع البيع 30K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)؛ توه مدبل (من 0.14 إلى 1.32) — «فيه خطوره… غير امن الان» (ص59)؛ مرور وقت كافٍ بعد شمعة الضخ/التصريف (ص10، ص20)
@@ -765,7 +765,7 @@
 ## $MKDW — بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً
 - السعر 1.51 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: تايواني - Auto Parts - قسم 1:20 (2026-11-18) افتتاح 1.7 - اعلى 2.25 - الشورت المتاح: غير متوفر - فلوت 1.66M - عدد الأسهم 1.82M - سبق صعد من 0.075 (2026-11-16) إلى 2.25 (2026-12-02) +2900%
-- الأخبار: Philip Morris International Inc. Extends $2.0 billion and €1.5 billion Revolving Credit Facilities (Dec 7, 2026) | Lantern Pharma Inc. Reports Results from 2026 Annual Meeting of Stockholders (Dec 7, 2026) | C.H. Robinson Worldwide, Inc. Completes Public Offering of Senior Notes (Dec 7, 2026)
+- الأخبار: Stocks Settle Sharply Lower as Tech Weakness Weighs (Dec 7, 2026) | Option Care Health, Inc. Reports Update on Merger Antitrust Waiting Period and Supplemental Disclosures (Dec 7, 2026) | IDACORP, Inc. Enters Into Credit Facility Extension and Amendment (Dec 7, 2026)
 - منطقة الطلب 1.36–1.374 | طلبات Limit: 1.37 / 1.37 / 1.37 | الخروج: إغلاق يومي تحت 0.075 | الأهداف 1.52 / 1.67 | منطقة أعمق (غسل) 1.128–1.162
 - شروط ص86 (يومي): 6/11 — ناقص: اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، محفز أو هدف علوي
 - لماذا غير جاهز: اختبار الدعم وفشل الكسر: كسر الدعم 1.36 وبقي تحته (ص17: ليس سحب سيولة بل ضعف) (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع تتقلص (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 32K مقابل متوسط شموع البيع 90K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)

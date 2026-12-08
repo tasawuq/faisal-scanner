@@ -1,4 +1,4 @@
-# قائمة الارتكاز (أسلوب فيصل) — 2026-12-08T06:05 نيويورك
+# قائمة الارتكاز (أسلوب فيصل) — 2026-12-08T07:05 نيويورك
 
 كل الأسهم هنا **متابعة فقط — غير جاهزة للدخول** (ص54، ص70). الإشارة الوحيدة: اكتمال شروط ص86 على اليومي أو 4 ساعات، وبعدها طلبات Limit مقسّمة داخل المنطقة.
 
@@ -93,7 +93,7 @@
 ## $CSAI — فلووت منخفض جداً / قاع نظيف
 - السعر 0.379 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Software - Infrastructure - قسم 1:30 (2026-07-31) افتتاح 5.92 - اعلى 7.44 - الشورت المتاح: غير متوفر - فلوت 1.21M - عدد الأسهم 1.21M - سبق صعد من 3.53 (2026-08-03) إلى 7.44 (2026-08-10) +111%
-- الأخبار: AbbVie Phase 3 AQUIPTA Trial Meets Primary, Secondary Endpoints In Menstrual Migraine (Dec 8, 2026) | The Best 3 Subscription Stocks to Buy and Hold Through 2030 (Dec 8, 2026) | Anthropic Is Public Now. Here's the 1 Stock With a Big Stake in It Worth Buying Before 2027. (Dec 8, 2026)
+- الأخبار: FibroBiologics, Inc. Received Additional Nasdaq Staff Determination Regarding Bid-Price Rule Deficiency (Dec 8, 2026) | Nabors Industries Ltd. Enters Waiver Regarding Partial Redemption of Notes (Dec 8, 2026) | EPAM Announces Principal Founder Arkadiy Dobkin to Step Down from the Board After more than 33 Years with the Company Chandra McMahon to become Board Chair on January 1, 2027 (Dec 8, 2026)
 - منطقة الطلب 0.35–0.3535 | طلبات Limit: 0.3534 / 0.3517 / 0.35 | الخروج: إغلاق يومي تحت 0.35 | الأهداف 0.411 / 0.475 | منطقة أعمق (غسل) 0.2975–0.315
 - شروط ص86 (يومي): 6/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.8365 فوق السعر) (ص66/ص82/ص84/ص86)؛ اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع تتقلص (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 104K مقابل متوسط شموع البيع 167K (ص85/ص86)
@@ -180,7 +180,7 @@
 ## $CYAB — فلووت منخفض جداً / قاع نظيف
 - السعر 1.31 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: إسرائيلي - Software - Infrastructure - قسم 1:30 (2026-11-23) افتتاح 1.7 - اعلى 2.39 - الشورت المتاح: غير متوفر - فلوت 0.90M - عدد الأسهم 1.28M - سبق صعد من 2.4 (2026-11-05) إلى 8.1 (2026-11-16) +238%
-- الأخبار: AbbVie Phase 3 AQUIPTA Trial Meets Primary, Secondary Endpoints In Menstrual Migraine (Dec 8, 2026) | The Best 3 Subscription Stocks to Buy and Hold Through 2030 (Dec 8, 2026) | Anthropic Is Public Now. Here's the 1 Stock With a Big Stake in It Worth Buying Before 2027. (Dec 8, 2026)
+- الأخبار: FibroBiologics, Inc. Received Additional Nasdaq Staff Determination Regarding Bid-Price Rule Deficiency (Dec 8, 2026) | Nabors Industries Ltd. Enters Waiver Regarding Partial Redemption of Notes (Dec 8, 2026) | EPAM Announces Principal Founder Arkadiy Dobkin to Step Down from the Board After more than 33 Years with the Company Chandra McMahon to become Board Chair on January 1, 2027 (Dec 8, 2026)
 - منطقة الطلب 1.25–1.262 | طلبات Limit: 1.26 / 1.25 / 1.25 | الخروج: إغلاق يومي تحت 1.25 | الأهداف 1.46 / 1.57 | منطقة أعمق (غسل) 1.062–1.125
 - شروط ص86 (يومي): 6/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 2.11 فوق السعر) (ص66/ص82/ص84/ص86)؛ اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع تتقلص (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 125K مقابل متوسط شموع البيع 187K (ص85/ص86)
@@ -259,7 +259,7 @@
 ## $MNDR — بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً
 - السعر 0.871 | سحب سيولة ثم استرداد الدعم
 - البيانات: سنغافوري - Health Information Services - قسم 1:6 (2026-06-29) افتتاح 3.0 - اعلى 5.67 - الشورت المتاح: غير متوفر - فلوت 0.98M - عدد الأسهم 1.08M - سبق صعد من 0.76 (2026-10-09) إلى 5.67 (2026-10-12) +646%
-- الأخبار: AbbVie Phase 3 AQUIPTA Trial Meets Primary, Secondary Endpoints In Menstrual Migraine (Dec 8, 2026) | The Best 3 Subscription Stocks to Buy and Hold Through 2030 (Dec 8, 2026) | Anthropic Is Public Now. Here's the 1 Stock With a Big Stake in It Worth Buying Before 2027. (Dec 8, 2026)
+- الأخبار: FibroBiologics, Inc. Received Additional Nasdaq Staff Determination Regarding Bid-Price Rule Deficiency (Dec 8, 2026) | Nabors Industries Ltd. Enters Waiver Regarding Partial Redemption of Notes (Dec 8, 2026) | EPAM Announces Principal Founder Arkadiy Dobkin to Step Down from the Board After more than 33 Years with the Company Chandra McMahon to become Board Chair on January 1, 2027 (Dec 8, 2026)
 - منطقة الطلب 0.86–0.87 | طلبات Limit: 0.87 / 0.865 / 0.8601 | الخروج: إغلاق يومي تحت 0.85 | الأهداف 0.929 / 0.9392 | منطقة أعمق (غسل) 0.7524–0.7752
 - شروط ص86 (يومي): 7/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، RSI وصل 23–27، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.9393 فوق السعر) (ص66/ص82/ص84/ص86)؛ RSI وصل 23–27: أدنى RSI 33 (الحالي 47) (ص65/ص86)؛ فوليوم يتحسن مع الارتداد: فوليومها 101K مقابل متوسط شموع البيع 1036K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)
@@ -286,9 +286,9 @@
 - متى يكون جاهزاً: اختبار منطقة 0.524–0.5292 وفشل كسرها (أو سحب سيولة تحت 0.477 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.4192–0.4716، ص54)
 
 ## $FCHL — بعد ارتداد أول — ينتظر Retest
-- السعر 1.1 (بري/أفتر 1.08) | ارتداد مؤكد من الدعم
+- السعر 1.1 (بري/أفتر 1.07) | ارتداد مؤكد من الدعم
 - البيانات: سنغافوري - Education & Training Services - قسم 1:30 (2026-05-04) افتتاح 2.4 - اعلى 3.65 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 0.01M - سبق صعد من 0.006 (2026-12-02) إلى 1.75 (2026-12-03) +29067%
-- الأخبار: AbbVie Phase 3 AQUIPTA Trial Meets Primary, Secondary Endpoints In Menstrual Migraine (Dec 8, 2026) | The Best 3 Subscription Stocks to Buy and Hold Through 2030 (Dec 8, 2026) | Anthropic Is Public Now. Here's the 1 Stock With a Big Stake in It Worth Buying Before 2027. (Dec 8, 2026)
+- الأخبار: FibroBiologics, Inc. Received Additional Nasdaq Staff Determination Regarding Bid-Price Rule Deficiency (Dec 8, 2026) | Nabors Industries Ltd. Enters Waiver Regarding Partial Redemption of Notes (Dec 8, 2026) | EPAM Announces Principal Founder Arkadiy Dobkin to Step Down from the Board After more than 33 Years with the Company Chandra McMahon to become Board Chair on January 1, 2027 (Dec 8, 2026)
 - منطقة الطلب 1–1.01 | طلبات Limit: 1.01 / 1 / 1 | الخروج: إغلاق يومي تحت 1 | الأهداف 1.11 / 1.16 | منطقة أعمق (غسل) 0.9405–0.969
 - شروط ص86 (يومي): 10/11 — ناقص: فوليوم يتحسن مع الارتداد
 - لماذا غير جاهز: فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 429K مقابل متوسط شموع البيع 455819K (ص85/ص86)؛ توه مدبل (من 0.006 إلى 1.75) — «فيه خطوره… غير امن الان» (ص59)
@@ -336,7 +336,7 @@
 - ⚠️ اختراق وهمي سابق (Bull Trap — ص19، ص57)
 
 ## $MEDS — طبي — الخبر يحرّكه / فلووت منخفض جداً
-- السعر 1.23 (بري/أفتر 1.26) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 1.23 (بري/أفتر 1.228) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Medical Distribution - قسم 1:50 (2026-05-26) افتتاح 3.91 - اعلى 12.31 - الشورت المتاح: غير متوفر - فلوت 4.23M - عدد الأسهم 5.72M - سبق صعد من 0.823 (2026-08-31) إلى 12.31 (2026-09-16) +1396%
 - الأخبار: Morning Market Movers: JEM, LICN, TDIC, FCUV See Big Swings (Dec 1, 2026) | DataMEDS AI(MEDS)Converts $21.13M Convertible Debt Into Preferred Stock To Strengthen Balance Sheet (Dec 1, 2026) | Healthcare Stocks In Focus: PTHS +34%, KYMR +31%, MEDS +31%, CRVO +26%; CUE Rebounds (Nov 23, 2026)
 - منطقة الطلب 1.13–1.141 | طلبات Limit: 1.14 / 1.14 / 1.13 | الخروج: إغلاق يومي تحت 1.13 | الأهداف 1.27 / 1.348 | منطقة أعمق (غسل) 0.8415–0.867
@@ -385,7 +385,7 @@
 - ⚠️ سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)
 
 ## $TRT — ارتكاز
-- السعر 4.44 | سحب سيولة ثم استرداد الدعم
+- السعر 4.44 (بري/أفتر 4.44) | سحب سيولة ثم استرداد الدعم
 - البيانات: أمريكي - Semiconductor Equipment & Materials - تقسيم عادي 2:1 (2026-01-05) افتتاح 6.32 - اعلى 21.38 - الشورت المتاح: غير متوفر - فلوت 7.72M - عدد الأسهم 10.3M - سبق صعد من 5.35 (2026-03-30) إلى 19.1 (2026-04-24) +257%
 - الأخبار: TRT vs. DAIO: Which Semiconductor Equipment Stock Is a Better Buy Now? (Dec 1, 2026) | TRT Stock Dips Post Q1 Earnings Despite Revenue Growth and AI Boom (Nov 19, 2026) | Trio-Tech International Reports First Quarter of Fiscal 2027 Revenue of $19.9 million (Nov 13, 2026)
 - منطقة الطلب 4.39–4.434 | طلبات Limit: 4.43 / 4.41 / 4.39 | الخروج: إغلاق يومي تحت 4.32 | الأهداف 4.54 / 4.777 | منطقة أعمق (غسل) 3.782–3.896
@@ -407,7 +407,7 @@
 ## $DFNS — قاع نظيف
 - السعر 1.18 | ارتداد مؤكد من الدعم
 - البيانات: أمريكي - Aerospace & Defense - قسم 1:125 (2026-07-20) افتتاح 5.15 - اعلى 91.0 - الشورت المتاح: غير متوفر - فلوت 5.12M - عدد الأسهم 5.66M - سبق صعد من 3.7 (2026-07-24) إلى 91.0 (2026-07-30) +2359%
-- الأخبار: AbbVie Phase 3 AQUIPTA Trial Meets Primary, Secondary Endpoints In Menstrual Migraine (Dec 8, 2026) | The Best 3 Subscription Stocks to Buy and Hold Through 2030 (Dec 8, 2026) | Anthropic Is Public Now. Here's the 1 Stock With a Big Stake in It Worth Buying Before 2027. (Dec 8, 2026)
+- الأخبار: FibroBiologics, Inc. Received Additional Nasdaq Staff Determination Regarding Bid-Price Rule Deficiency (Dec 8, 2026) | Nabors Industries Ltd. Enters Waiver Regarding Partial Redemption of Notes (Dec 8, 2026) | EPAM Announces Principal Founder Arkadiy Dobkin to Step Down from the Board After more than 33 Years with the Company Chandra McMahon to become Board Chair on January 1, 2027 (Dec 8, 2026)
 - منطقة الطلب 1.1–1.111 | طلبات Limit: 1.11 / 1.11 / 1.11 | الخروج: إغلاق يومي تحت 1.1 | الأهداف 1.22 / 1.3 | منطقة أعمق (غسل) 0.935–0.99
 - شروط ص86 (يومي): 8/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.53 فوق السعر) (ص66/ص82/ص84/ص86)؛ تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 1.1 مو أعلى من اللي قبله 1.1، والشموع ما تقلصت (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: فوليومها 1941K مقابل متوسط شموع البيع 3633K (ص85/ص86)؛ مرور وقت كافٍ بعد شمعة الضخ/التصريف (ص10، ص20)
@@ -457,7 +457,7 @@
 ## $GYGY — طرح جديد/تاريخ قصير / فلووت منخفض جداً / قاع نظيف
 - السعر 0.26 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Software - Infrastructure - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 4.41M - عدد الأسهم 14.4M - سبق صعد من 1.7 (2026-08-18) إلى 4.09 (2026-08-20) +141%
-- الأخبار: AbbVie Phase 3 AQUIPTA Trial Meets Primary, Secondary Endpoints In Menstrual Migraine (Dec 8, 2026) | The Best 3 Subscription Stocks to Buy and Hold Through 2030 (Dec 8, 2026) | Anthropic Is Public Now. Here's the 1 Stock With a Big Stake in It Worth Buying Before 2027. (Dec 8, 2026)
+- الأخبار: FibroBiologics, Inc. Received Additional Nasdaq Staff Determination Regarding Bid-Price Rule Deficiency (Dec 8, 2026) | Nabors Industries Ltd. Enters Waiver Regarding Partial Redemption of Notes (Dec 8, 2026) | EPAM Announces Principal Founder Arkadiy Dobkin to Step Down from the Board After more than 33 Years with the Company Chandra McMahon to become Board Chair on January 1, 2027 (Dec 8, 2026)
 - منطقة الطلب 0.23–0.2323 | طلبات Limit: 0.2323 / 0.2312 / 0.2301 | الخروج: إغلاق يومي تحت 0.23 | الأهداف 0.28 / 0.3 | منطقة أعمق (غسل) 0.1955–0.207
 - شروط ص86 (يومي): 6/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.3095 فوق السعر) (ص66/ص82/ص84/ص86)؛ اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع تتقلص (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 152K مقابل متوسط شموع البيع 366K (ص85/ص86)
@@ -554,9 +554,9 @@
 - ⚠️ توه مدبل: من 0.64 إلى 1.32
 
 ## $GIXI — طرح جديد/تاريخ قصير / فلووت منخفض جداً / 🚩 علم/اختراق بعد قاعدة
-- السعر 3.57 (بري/أفتر 3.43) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
+- السعر 3.57 (بري/أفتر 3.36) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
 - البيانات: إسرائيلي - Software - Infrastructure - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 0.62M - عدد الأسهم 2.49M - سبق صعد من 3.56 (2026-10-08) إلى 8.34 (2026-10-12) +134%
-- الأخبار: AbbVie Phase 3 AQUIPTA Trial Meets Primary, Secondary Endpoints In Menstrual Migraine (Dec 8, 2026) | The Best 3 Subscription Stocks to Buy and Hold Through 2030 (Dec 8, 2026) | Anthropic Is Public Now. Here's the 1 Stock With a Big Stake in It Worth Buying Before 2027. (Dec 8, 2026)
+- الأخبار: Anthropic Just Pulled Off the Largest IPO in History. Here's What Happened to Investors Who Bought the Previous 3. (Dec 8, 2026) | FibroBiologics, Inc. Received Additional Nasdaq Staff Determination Regarding Bid-Price Rule Deficiency (Dec 8, 2026) | Nabors Industries Ltd. Enters Waiver Regarding Partial Redemption of Notes (Dec 8, 2026)
 - منطقة الطلب 3.156–3.252 | طلبات Limit: 3.25 / 3.2 / 3.16 | الخروج: إغلاق يومي تحت 3.08 | الأهداف 3.764 / 4.04 | منطقة أعمق (غسل) 2.812–2.897
 - شروط ص86 (يومي): 10/11 — ناقص: فوليوم يتحسن مع الارتداد
 - لماذا غير جاهز: فوليوم يتحسن مع الارتداد: الاختراق بذيل علوي طويل وإغلاق ضعيف — علامة اختراق وهمي (ص19) (ص85/ص86)؛ توه مدبل (من 2.84 إلى 5.95) — «فيه خطوره… غير امن الان» (ص59)؛ شمعة ضخ/تصريف حديثة — سلوك قروبات الوهم (ص10، ص20)؛ مرور وقت كافٍ بعد شمعة الضخ/التصريف (ص10، ص20)
@@ -566,7 +566,7 @@
 ## $ACET — طبي — الخبر يحرّكه / قاع نظيف
 - السعر 2.23 | سحب سيولة ثم استرداد الدعم
 - البيانات: أمريكي - Biotechnology - قسم 1:16 (2025-12-30) افتتاح 7.97 - اعلى 9.97 - الشورت المتاح: غير متوفر - فلوت 7.18M - عدد الأسهم 9.36M
-- الأخبار: AbbVie Phase 3 AQUIPTA Trial Meets Primary, Secondary Endpoints In Menstrual Migraine (Dec 8, 2026) | The Best 3 Subscription Stocks to Buy and Hold Through 2030 (Dec 8, 2026) | Anthropic Is Public Now. Here's the 1 Stock With a Big Stake in It Worth Buying Before 2027. (Dec 8, 2026)
+- الأخبار: FibroBiologics, Inc. Received Additional Nasdaq Staff Determination Regarding Bid-Price Rule Deficiency (Dec 8, 2026) | Nabors Industries Ltd. Enters Waiver Regarding Partial Redemption of Notes (Dec 8, 2026) | EPAM Announces Principal Founder Arkadiy Dobkin to Step Down from the Board After more than 33 Years with the Company Chandra McMahon to become Board Chair on January 1, 2027 (Dec 8, 2026)
 - منطقة الطلب 2.01–2.03 | طلبات Limit: 2.03 / 2.02 / 2.01 | الخروج: إغلاق يومي تحت 1.9 | الأهداف 2.27 / 2.428 | منطقة أعمق (غسل) 1.708–1.809
 - شروط ص86 (يومي): 10/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 2.48 فوق السعر) (ص66/ص82/ص84/ص86)
@@ -574,7 +574,7 @@
 - ⚠️ سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)
 
 ## $EDSA — طبي — الخبر يحرّكه / فلووت منخفض جداً / 🚩 علم/اختراق بعد قاعدة
-- السعر 2.49 (بري/أفتر 2.511) | 🚩 اختراق مقاومة قريبة بعد قاعدة — بانتظار إعادة الاختبار
+- السعر 2.49 (بري/أفتر 2.51) | 🚩 اختراق مقاومة قريبة بعد قاعدة — بانتظار إعادة الاختبار
 - البيانات: كندي - Biotechnology - قسم 1:7 (2023-10-11) - الشورت المتاح: غير متوفر - فلوت 4.93M - عدد الأسهم 13.5M - سبق صعد من 0.72 (2026-02-20) إلى 9.37 (2026-03-20) +1201%
 - الأخبار: Edesa Biotech, Inc. Announces EU Orphan Designation for Paridiprubart (Nov 17, 2026) | Edesa Receives EU Orphan Drug Designation For ARDS Therapy Paridiprubart (Nov 17, 2026) | Healthcare Stocks Rally: EDSA And DCTH Jump 30%, VIR And IMVT Also Gain (Nov 9, 2026)
 - منطقة الطلب 2.381–2.454 | طلبات Limit: 2.45 / 2.42 / 2.39 | الخروج: إغلاق يومي تحت 2.38 | الأهداف 2.58 / 2.697 | منطقة أعمق (غسل) 1.921–1.979
@@ -753,9 +753,9 @@
 - ⚠️ سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)، سعر منخفض جداً — سبريد واسع
 
 ## $YMT — صيني عالي التذبذب ⚠️
-- السعر 1.2 (بري/أفتر 1.32) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 1.2 (بري/أفتر 1.25) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: صيني - Software - Application - قسم 1:10 (2026-11-16) افتتاح 1.51 - اعلى 1.9 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 2.53M - سبق صعد من 0.14 (2026-11-13) إلى 1.9 (2026-11-16) +1257%
-- الأخبار: AbbVie Phase 3 AQUIPTA Trial Meets Primary, Secondary Endpoints In Menstrual Migraine (Dec 8, 2026) | The Best 3 Subscription Stocks to Buy and Hold Through 2030 (Dec 8, 2026) | Anthropic Is Public Now. Here's the 1 Stock With a Big Stake in It Worth Buying Before 2027. (Dec 8, 2026)
+- الأخبار: Anthropic Joins the Nasdaq-100 on Dec. 21. Here’s What Happened When SpaceX Did the Same Thing. (Dec 8, 2026) | Salesforce Just Unveiled Its Financial Strategy to Beat the "SaaSpocalypse" in the Age of AI Agents. Will It Work? (Dec 8, 2026) | Anthropic Just Pulled Off the Largest IPO in History. Here's What Happened to Investors Who Bought the Previous 3. (Dec 8, 2026)
 - منطقة الطلب 1.065–1.076 | طلبات Limit: 1.07 / 1.07 / 1.07 | الخروج: إغلاق يومي تحت 0.97 | الأهداف 1.26 / 1.423 | منطقة أعمق (غسل) 0.9603–0.9894
 - شروط ص86 (يومي): 9/11 — ناقص: فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 14K مقابل متوسط شموع البيع 30K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)؛ توه مدبل (من 0.14 إلى 1.32) — «فيه خطوره… غير امن الان» (ص59)؛ مرور وقت كافٍ بعد شمعة الضخ/التصريف (ص10، ص20)
@@ -805,7 +805,7 @@
 ## $MKDW — بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً
 - السعر 1.51 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: تايواني - Auto Parts - قسم 1:20 (2026-11-18) افتتاح 1.7 - اعلى 2.25 - الشورت المتاح: غير متوفر - فلوت 1.66M - عدد الأسهم 1.82M - سبق صعد من 0.075 (2026-11-16) إلى 2.25 (2026-12-02) +2900%
-- الأخبار: AbbVie Phase 3 AQUIPTA Trial Meets Primary, Secondary Endpoints In Menstrual Migraine (Dec 8, 2026) | The Best 3 Subscription Stocks to Buy and Hold Through 2030 (Dec 8, 2026) | Anthropic Is Public Now. Here's the 1 Stock With a Big Stake in It Worth Buying Before 2027. (Dec 8, 2026)
+- الأخبار: Anthropic Joins the Nasdaq-100 on Dec. 21. Here’s What Happened When SpaceX Did the Same Thing. (Dec 8, 2026) | Salesforce Just Unveiled Its Financial Strategy to Beat the "SaaSpocalypse" in the Age of AI Agents. Will It Work? (Dec 8, 2026) | Anthropic Just Pulled Off the Largest IPO in History. Here's What Happened to Investors Who Bought the Previous 3. (Dec 8, 2026)
 - منطقة الطلب 1.36–1.374 | طلبات Limit: 1.37 / 1.37 / 1.37 | الخروج: إغلاق يومي تحت 0.075 | الأهداف 1.52 / 1.67 | منطقة أعمق (غسل) 1.128–1.162
 - شروط ص86 (يومي): 6/11 — ناقص: اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، محفز أو هدف علوي
 - لماذا غير جاهز: اختبار الدعم وفشل الكسر: كسر الدعم 1.36 وبقي تحته (ص17: ليس سحب سيولة بل ضعف) (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع تتقلص (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 33K مقابل متوسط شموع البيع 90K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)

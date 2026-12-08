@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-08T09:00:15.658851+00:00",
- "generated_at_et": "2026-12-08T04:00:15.658851-05:00",
+ "generated_at_utc": "2026-12-08T09:15:13.985792+00:00",
+ "generated_at_et": "2026-12-08T04:15:13.985792-05:00",
  "session": "pre",
  "provider": "yahoo",
  "funnel": {
   "prefiltered": 1327,
-  "with_data": 1326,
+  "with_data": 1327,
   "short_history": 11,
   "price_out": 54,
   "low_volume": 504,
-  "outside_float": 302,
+  "outside_float": 301,
   "nasdaq": 3425,
   "all": 5838,
   "h4_bars": 0
  },
  "counts": {
   "universe": 5838,
-  "analyzed": 757,
+  "analyzed": 758,
   "ready": 0,
-  "watch": 98,
+  "watch": 99,
   "momentum": 0,
   "ext_quotes": 60,
   "ext_movers_5pct": 0
@@ -233,7 +233,10 @@
      "high_after": 4.699999809265137
     },
     "last_split": "عكسي 1:24 (2026-11-16)",
-    "short_available": null
+    "short_available": null,
+    "ext_price": 4.08,
+    "ext_chg": 0.012406947890818865,
+    "ext_session": "pre"
    },
    "news": []
   },
@@ -445,7 +448,10 @@
     },
     "last_split": "عكسي 1:30 (2026-05-04)",
     "short_available": null,
-    "short_pct_float": 0.0583
+    "short_pct_float": 0.0583,
+    "ext_price": 1.11,
+    "ext_chg": 0.0090909004,
+    "ext_session": "pre"
    },
    "news": [
     {
@@ -658,7 +664,10 @@
     "industry": "Software - Infrastructure",
     "split": {},
     "last_split": null,
-    "short_available": null
+    "short_available": null,
+    "ext_price": 3.4652,
+    "ext_chg": -0.029355738,
+    "ext_session": "pre"
    },
    "news": []
   },
@@ -862,7 +871,10 @@
     },
     "last_split": "عكسي 1:25 (2025-11-28)",
     "short_available": null,
-    "short_pct_float": 0.033800002
+    "short_pct_float": 0.033800002,
+    "ext_price": 3.99,
+    "ext_chg": 0.028350487,
+    "ext_session": "pre"
    },
    "news": []
   },
@@ -1077,8 +1089,8 @@
     "last_split": "عكسي 1:50 (2026-05-26)",
     "short_available": null,
     "short_pct_float": 0.11399999,
-    "ext_price": 1.2398,
-    "ext_chg": 0.0079674447,
+    "ext_price": 1.2397,
+    "ext_chg": 0.007886131,
     "ext_session": "pre"
    },
    "news": []
@@ -1501,7 +1513,10 @@
     },
     "last_split": "عكسي 1:4 (2026-02-25)",
     "short_available": null,
-    "short_pct_float": 0.0139999995
+    "short_pct_float": 0.0139999995,
+    "ext_price": 0.8806,
+    "ext_chg": -0.03453568687643893,
+    "ext_session": "pre"
    },
    "news": []
   },
@@ -1939,7 +1954,10 @@
     },
     "last_split": "عكسي 57:1000 (2026-12-07)",
     "short_available": null,
-    "short_pct_float": 0.0188
+    "short_pct_float": 0.0188,
+    "ext_price": 3.36,
+    "ext_chg": -0.017543912,
+    "ext_session": "pre"
    },
    "news": []
   },
@@ -2788,7 +2806,10 @@
     },
     "last_split": "عكسي 1:7 (2023-10-11)",
     "short_available": null,
-    "short_pct_float": 0.0348
+    "short_pct_float": 0.0348,
+    "ext_price": 2.47,
+    "ext_chg": -0.057251908396946494,
+    "ext_session": "pre"
    },
    "news": []
   },
@@ -2868,10 +2889,12 @@
    "waiting_for": [
     "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.01 فوق السعر) (ص66/ص82/ص84/ص86)",
     "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 34K مقابل متوسط شموع البيع 87K (ص85/ص86)",
-    "شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)"
+    "شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)",
+    "السعر في البري 0.924 تحت الوقف — الدعم مكسور حالياً"
    ],
    "flags": [
-    "سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)"
+    "سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)",
+    "نزل في البري تحت الوقف (0.924)"
    ],
    "tags": [
     "Former Runner: صعد 469% من 1.33 (2026-03-06) إلى 7.54 (2026-03-19)",
@@ -2901,7 +2924,9 @@
     "last_close": 0.9700000286102295,
     "last_date": "2026-12-07",
     "neck": null,
-    "static_wait": [],
+    "static_wait": [
+     "السعر في البري 0.924 تحت الوقف — الدعم مكسور حالياً"
+    ],
     "p86": {
      "checks": {
       "ma": [
@@ -2998,7 +3023,10 @@
     },
     "last_split": "عكسي 1:20 (2025-08-05)",
     "short_available": null,
-    "short_pct_float": 0.0307
+    "short_pct_float": 0.0307,
+    "ext_price": 0.9239,
+    "ext_chg": -0.06516240008094698,
+    "ext_session": "pre"
    },
    "news": []
   },
@@ -3208,7 +3236,10 @@
     },
     "last_split": "عكسي 71:1000 (2026-11-23)",
     "short_available": null,
-    "short_pct_float": 0.0943
+    "short_pct_float": 0.0943,
+    "ext_price": 2.28,
+    "ext_chg": -0.017241379310344862,
+    "ext_session": "pre"
    },
    "news": []
   },
@@ -8567,8 +8598,8 @@
  "new_alerts": [],
  "ext_probe": {
   "AAPL": {
-   "volume": 30891.0,
-   "price": 348.3
+   "volume": 31229.0,
+   "price": 348.7
   },
   "SNDL": {
    "volume": 1.0,

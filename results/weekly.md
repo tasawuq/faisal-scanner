@@ -1,9 +1,9 @@
-# قائمة الارتكاز (أسلوب فيصل) — 2026-12-08T08:05 نيويورك
+# قائمة الارتكاز (أسلوب فيصل) — 2026-12-08T09:05 نيويورك
 
 كل الأسهم هنا **متابعة فقط — غير جاهزة للدخول** (ص54، ص70). الإشارة الوحيدة: اكتمال شروط ص86 على اليومي أو 4 ساعات، وبعدها طلبات Limit مقسّمة داخل المنطقة.
 
 ## $AUUD — فلووت منخفض جداً / قاع نظيف
-- السعر 2.28 (بري/أفتر 2.28) | سحب سيولة ثم استرداد الدعم
+- السعر 2.28 (بري/أفتر 2.171) | سحب سيولة ثم استرداد الدعم
 - البيانات: أمريكي - Software - Application - قسم 71:1000 (2026-11-23) افتتاح 2.33 - اعلى 2.89 - الشورت المتاح: غير متوفر - فلوت 0.46M - عدد الأسهم 0.50M - سبق صعد من 46.62 (2026-04-09) إلى 142.25 (2026-04-23) +205%
 - الأخبار: Auddia Inc. Files Thramann Holdings Financials and Pro Forma Information for Pending Merger (Nov 27, 2026) | Auddia Inc. Enters into Warrant Exchange Agreements to Exchange Existing Warrants for Common Stock (Nov 6, 2026) | Auddia Inc. Amends Bridge Notes to Increase Interim Funding for Merger Target Companies (Oct 22, 2026)
 - منطقة الطلب 2.21–2.232 | طلبات Limit: 2.23 / 2.22 / 2.22 | الخروج: إغلاق يومي تحت 2.14 | الأهداف 2.41 / 2.89 | منطقة أعمق (غسل) 1.879–1.989
@@ -208,7 +208,7 @@
 - ⚠️ صيني عالي التذبذب — خطر (ص71)
 
 ## $AMST — فلووت منخفض جداً
-- السعر 0.52 (بري/أفتر 0.5041) | ارتداد مؤكد من الدعم
+- السعر 0.52 (بري/أفتر 0.5196) | ارتداد مؤكد من الدعم
 - البيانات: أمريكي - Software - Application - قسم 1:12 (2023-02-22) - الشورت المتاح: غير متوفر - فلوت 4.51M - عدد الأسهم 6.55M - سبق صعد من 0.77 (2026-05-12) إلى 2.67 (2026-05-19) +247%
 - الأخبار: Amesite Inc. Announces New NurseMagic® Enterprise Agreement Serving Approximately 2,000 Patients (Nov 17, 2026) | Amesite Inc. Launches NurseMagic™ Enterprise Tier to Enhance Healthcare Documentation for Mid- and Large-Scale Providers (Jul 14, 2025) | $AMST stock is up 47% today. Here's what we see in our data. (May 16, 2025)
 - منطقة الطلب 0.45–0.46 | طلبات Limit: 0.46 / 0.455 / 0.45 | الخروج: إغلاق يومي تحت 0.432 | الأهداف 0.5268 / 0.57 | منطقة أعمق (غسل) 0.4277–0.4406
@@ -276,7 +276,7 @@
 - متى يكون جاهزاً: اختبار منطقة 0.524–0.5292 وفشل كسرها (أو سحب سيولة تحت 0.477 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.4192–0.4716، ص54)
 
 ## $FCHL — بعد ارتداد أول — ينتظر Retest
-- السعر 1.1 (بري/أفتر 1.056) | ارتداد مؤكد من الدعم
+- السعر 1.1 (بري/أفتر 1.081) | ارتداد مؤكد من الدعم
 - البيانات: سنغافوري - Education & Training Services - قسم 1:30 (2026-05-04) افتتاح 2.4 - اعلى 3.65 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 0.01M - سبق صعد من 0.006 (2026-12-02) إلى 1.75 (2026-12-03) +29067%
 - الأخبار: FibroBiologics, Inc. Received Additional Nasdaq Staff Determination Regarding Bid-Price Rule Deficiency (Dec 8, 2026) | Nabors Industries Ltd. Enters Waiver Regarding Partial Redemption of Notes (Dec 8, 2026) | EPAM Announces Principal Founder Arkadiy Dobkin to Step Down from the Board After more than 33 Years with the Company Chandra McMahon to become Board Chair on January 1, 2027 (Dec 8, 2026)
 - منطقة الطلب 1–1.01 | طلبات Limit: 1.01 / 1 / 1 | الخروج: إغلاق يومي تحت 1 | الأهداف 1.11 / 1.16 | منطقة أعمق (غسل) 0.9405–0.969
@@ -326,7 +326,7 @@
 - ⚠️ اختراق وهمي سابق (Bull Trap — ص19، ص57)
 
 ## $MEDS — طبي — الخبر يحرّكه / فلووت منخفض جداً
-- السعر 1.23 (بري/أفتر 1.25) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 1.23 (بري/أفتر 1.22) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Medical Distribution - قسم 1:50 (2026-05-26) افتتاح 3.91 - اعلى 12.31 - الشورت المتاح: غير متوفر - فلوت 4.23M - عدد الأسهم 5.72M - سبق صعد من 0.823 (2026-08-31) إلى 12.31 (2026-09-16) +1396%
 - الأخبار: Morning Market Movers: JEM, LICN, TDIC, FCUV See Big Swings (Dec 1, 2026) | DataMEDS AI(MEDS)Converts $21.13M Convertible Debt Into Preferred Stock To Strengthen Balance Sheet (Dec 1, 2026) | Healthcare Stocks In Focus: PTHS +34%, KYMR +31%, MEDS +31%, CRVO +26%; CUE Rebounds (Nov 23, 2026)
 - منطقة الطلب 1.13–1.141 | طلبات Limit: 1.14 / 1.14 / 1.13 | الخروج: إغلاق يومي تحت 1.13 | الأهداف 1.27 / 1.348 | منطقة أعمق (غسل) 0.8415–0.867
@@ -385,7 +385,7 @@
 - ⚠️ رفض عند MA20 (ص64)
 
 ## $ACXP — طبي — الخبر يحرّكه
-- السعر 0.97 (بري/أفتر 1.01) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 0.97 (بري/أفتر 1) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Biotechnology - قسم 1:20 (2025-08-05) - الشورت المتاح: غير متوفر - فلوت 5.93M - عدد الأسهم 6.06M - سبق صعد من 1.33 (2026-03-06) إلى 7.54 (2026-03-19) +469%
 - الأخبار: Acurx Pharmaceuticals, Inc. Announces Passing of Director Thomas Harrison (Nov 20, 2026) | Acurx Pharma (ACXP) Q3 2026 Earnings Call Transcript (Nov 12, 2026) | Acurx Pharmaceuticals Q3 Loss Widens To $2.6 Mln; Begins Enrollment In PATHFINDER CDI Trial (Nov 12, 2026)
 - منطقة الطلب 0.942–0.9514 | طلبات Limit: 0.9514 / 0.9467 / 0.942 | الخروج: إغلاق يومي تحت 0.942 | الأهداف 0.992 / 1.011 | منطقة أعمق (غسل) 0.891–0.918
@@ -544,7 +544,7 @@
 - ⚠️ توه مدبل: من 0.64 إلى 1.32
 
 ## $GIXI — طرح جديد/تاريخ قصير / فلووت منخفض جداً / 🚩 علم/اختراق بعد قاعدة
-- السعر 3.57 (بري/أفتر 3.66) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
+- السعر 3.57 (بري/أفتر 3.5) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
 - البيانات: إسرائيلي - Software - Infrastructure - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 0.62M - عدد الأسهم 2.49M - سبق صعد من 3.56 (2026-10-08) إلى 8.34 (2026-10-12) +134%
 - الأخبار: Anthropic Just Pulled Off the Largest IPO in History. Here's What Happened to Investors Who Bought the Previous 3. (Dec 8, 2026) | FibroBiologics, Inc. Received Additional Nasdaq Staff Determination Regarding Bid-Price Rule Deficiency (Dec 8, 2026) | Nabors Industries Ltd. Enters Waiver Regarding Partial Redemption of Notes (Dec 8, 2026)
 - منطقة الطلب 3.156–3.252 | طلبات Limit: 3.25 / 3.2 / 3.16 | الخروج: إغلاق يومي تحت 3.08 | الأهداف 3.764 / 4.04 | منطقة أعمق (غسل) 2.812–2.897
@@ -554,7 +554,7 @@
 - ⚠️ توه مدبل: من 2.84 إلى 5.95، شمعة ضخ/تصريف حديثة (سلوك قروبات وهم)، شمعة ضخ/تصريف قبل 2 يوم (طار إلى 5.95 وأغلق 4.1 بفوليوم 783x)
 
 ## $ACET — طبي — الخبر يحرّكه / قاع نظيف
-- السعر 2.23 (بري/أفتر 2.22) | سحب سيولة ثم استرداد الدعم
+- السعر 2.23 (بري/أفتر 2.2) | سحب سيولة ثم استرداد الدعم
 - البيانات: أمريكي - Biotechnology - قسم 1:16 (2025-12-30) افتتاح 7.97 - اعلى 9.97 - الشورت المتاح: غير متوفر - فلوت 7.18M - عدد الأسهم 9.36M
 - الأخبار: FibroBiologics, Inc. Received Additional Nasdaq Staff Determination Regarding Bid-Price Rule Deficiency (Dec 8, 2026) | Nabors Industries Ltd. Enters Waiver Regarding Partial Redemption of Notes (Dec 8, 2026) | EPAM Announces Principal Founder Arkadiy Dobkin to Step Down from the Board After more than 33 Years with the Company Chandra McMahon to become Board Chair on January 1, 2027 (Dec 8, 2026)
 - منطقة الطلب 2.01–2.03 | طلبات Limit: 2.03 / 2.02 / 2.01 | الخروج: إغلاق يومي تحت 1.9 | الأهداف 2.27 / 2.428 | منطقة أعمق (غسل) 1.708–1.809
@@ -564,7 +564,7 @@
 - ⚠️ سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)
 
 ## $EDSA — طبي — الخبر يحرّكه / فلووت منخفض جداً / 🚩 علم/اختراق بعد قاعدة
-- السعر 2.49 (بري/أفتر 2.52) | 🚩 اختراق مقاومة قريبة بعد قاعدة — بانتظار إعادة الاختبار
+- السعر 2.49 (بري/أفتر 2.5) | 🚩 اختراق مقاومة قريبة بعد قاعدة — بانتظار إعادة الاختبار
 - البيانات: كندي - Biotechnology - قسم 1:7 (2023-10-11) - الشورت المتاح: غير متوفر - فلوت 4.93M - عدد الأسهم 13.5M - سبق صعد من 0.72 (2026-02-20) إلى 9.37 (2026-03-20) +1201%
 - الأخبار: Edesa Biotech, Inc. Announces EU Orphan Designation for Paridiprubart (Nov 17, 2026) | Edesa Receives EU Orphan Drug Designation For ARDS Therapy Paridiprubart (Nov 17, 2026) | Healthcare Stocks Rally: EDSA And DCTH Jump 30%, VIR And IMVT Also Gain (Nov 9, 2026)
 - منطقة الطلب 2.381–2.454 | طلبات Limit: 2.45 / 2.42 / 2.39 | الخروج: إغلاق يومي تحت 2.38 | الأهداف 2.58 / 2.697 | منطقة أعمق (غسل) 1.921–1.979
@@ -663,7 +663,7 @@
 - متى يكون جاهزاً: اختبار منطقة 4.35–4.39 وفشل كسرها (أو سحب سيولة تحت 3.3 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (3.48–3.91، ص54)
 
 ## $SVRE — فلووت منخفض جداً
-- السعر 0.91 (بري/أفتر 0.93) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 0.91 (بري/أفتر 0.8899) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: إسرائيلي - Scientific & Technical Instruments - قسم 1:4 (2026-02-25) افتتاح 2.57 - اعلى 6.3 - الشورت المتاح: غير متوفر - فلوت 0.61M - عدد الأسهم 2.50M - سبق صعد من 0.38 (2026-11-17) إلى 1.59 (2026-11-25) +318%
 - الأخبار: Weekly Buzz: RDNT, COGT Win FDA Nod; SNY Buys INSM; GSK, DWTX Hit Goals; RCUS Halts Phase 3 Trial (Nov 27, 2026) | SaverOne Signs Preliminary Deal To Acquire Pain Treatment Developer Drew Therapeutics; Shares Rise (Nov 25, 2026) | SaverOne 2014 Ltd. Secures 14th Patent for Innovative Mobile Device Detection Technology in Vehicles (Jun 18, 2025)
 - منطقة الطلب 0.818–0.8262 | طلبات Limit: 0.8261 / 0.8221 / 0.8181 | الخروج: إغلاق يومي تحت 0.818 | الأهداف 0.94 / 0.994 | منطقة أعمق (غسل) 0.6953–0.7362
@@ -743,7 +743,7 @@
 - ⚠️ سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)، سعر منخفض جداً — سبريد واسع
 
 ## $YMT — صيني عالي التذبذب ⚠️
-- السعر 1.2 (بري/أفتر 1.291) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 1.2 (بري/أفتر 1.25) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: صيني - Software - Application - قسم 1:10 (2026-11-16) افتتاح 1.51 - اعلى 1.9 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 2.53M - سبق صعد من 0.14 (2026-11-13) إلى 1.9 (2026-11-16) +1257%
 - الأخبار: Anthropic Joins the Nasdaq-100 on Dec. 21. Here’s What Happened When SpaceX Did the Same Thing. (Dec 8, 2026) | Salesforce Just Unveiled Its Financial Strategy to Beat the "SaaSpocalypse" in the Age of AI Agents. Will It Work? (Dec 8, 2026) | Anthropic Just Pulled Off the Largest IPO in History. Here's What Happened to Investors Who Bought the Previous 3. (Dec 8, 2026)
 - منطقة الطلب 1.065–1.076 | طلبات Limit: 1.07 / 1.07 / 1.07 | الخروج: إغلاق يومي تحت 0.97 | الأهداف 1.26 / 1.423 | منطقة أعمق (غسل) 0.9603–0.9894

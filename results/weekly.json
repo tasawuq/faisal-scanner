@@ -1,5 +1,5 @@
 {
- "generated_at_et": "2026-12-09T17:05:57.506392-05:00",
+ "generated_at_et": "2026-12-09T18:06:34.151611-05:00",
  "items": [
   {
    "ticker": "CISS",
@@ -114,7 +114,7 @@
      ],
      "candle": [
       true,
-      "رفض كسر (نزل تحت الدعم وأغلق فوقه) عند الدعم"
+      "ذيل سفلي طويل (رفض كسر) عند الدعم"
      ],
      "accum": [
       true,
@@ -304,7 +304,7 @@
    "ticker": "CSAI",
    "score": 11.5,
    "price": 0.3795,
-   "ext_price": 0.3795,
+   "ext_price": 0.38,
    "name": "Cloudastructure Inc.",
    "type": [
     "فلووت منخفض جداً",
@@ -340,15 +340,15 @@
    "news": [
     [
      "Dec 9, 2026",
-     "Stocks Mixed as FOMC Decision Awaited"
+     "Stocks Slip on Unanimous Fed Rate Hike"
+    ],
+    [
+     "Dec 9, 2026",
+     "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger?"
     ],
     [
      "Dec 9, 2026",
      "Stocks Higher as FOMC Decision Awaited"
-    ],
-    [
-     "Dec 9, 2026",
-     "Starbucks Stock Just Hit a 20-Month High. Is Wall Street Getting Ahead of Itself?"
     ]
    ],
    "levels": {
@@ -593,157 +593,6 @@
     "فلووت 4.57M 🔥 (ص8: أقل من 5M قوي وخطر)",
     "Former Runner: صعد 149% من 616.0 (2025-12-31) إلى 1536.0 (2026-01-26)",
     "قيعان أعلى"
-   ]
-  },
-  {
-   "ticker": "ELAB",
-   "score": 11.0,
-   "price": 1.09,
-   "ext_price": null,
-   "name": "PMGC Holdings Inc.",
-   "type": [
-    "طبي — الخبر يحرّكه",
-    "فلووت منخفض جداً",
-    "قاع نظيف"
-   ],
-   "setup_ar": "سحب سيولة ثم استرداد الدعم",
-   "status": "WATCH",
-   "data": {
-    "float": 1168935,
-    "shares": 1168935,
-    "last_split": "عكسي 1:10 (2026-08-21)",
-    "split": {
-     "factor": "1:10",
-     "date": "2026-08-21",
-     "reverse": true,
-     "days": 110,
-     "recent": true,
-     "open_after": 6.599999904632568,
-     "high_after": 7.289999961853027
-    },
-    "country_ar": "أمريكي",
-    "industry": "Biotechnology",
-    "short_available": null,
-    "runner": {
-     "pct": 7.6419749016479255,
-     "from": 16.200000762939453,
-     "from_date": "2026-03-27",
-     "to": 140.0,
-     "to_date": "2026-04-01",
-     "is_runner": true
-    }
-   },
-   "news": [
-    [
-     "Apr 9, 2026",
-     "PMGC Holdings Stock Gains 33% After Subsidiary Announces LTA With Tier 1 Firm"
-    ],
-    [
-     "Apr 8, 2026",
-     "PMGC Holdings Shares Jump 29% On Fully Using $20 Mln Equity Facility"
-    ],
-    [
-     "Apr 8, 2026",
-     "PMGC Holdings Fully Utilizes $20 Mln Equity Facility With Streeterville To Boost Growth; Stock Up"
-    ]
-   ],
-   "levels": {
-    "demand_low": 1.08,
-    "demand_high": 1.0908,
-    "orders": [
-     1.09,
-     1.09,
-     1.09
-    ],
-    "critical": 1.07,
-    "stop": 1.06,
-    "risk": 0.027522935779816536,
-    "wash_low": 0.918,
-    "wash_high": 0.972,
-    "wash_note": "10–15% تحت الدعم (ص54)",
-    "pivot": 1.0800000429153442,
-    "t1": 1.2300000190734863,
-    "t2": 1.2999999523162842
-   },
-   "p86": {
-    "frame": "يومي",
-    "bar_date": "2026-12-09",
-    "met": [
-     "rsi",
-     "macd",
-     "support",
-     "retest",
-     "accum",
-     "pressure",
-     "red",
-     "target"
-    ],
-    "miss": [
-     "ma",
-     "volume",
-     "candle"
-    ],
-    "checks": {
-     "ma": [
-      false,
-      "كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.31 فوق السعر)"
-     ],
-     "rsi": [
-      true,
-      "أدنى RSI 14 (الحالي 24)"
-     ],
-     "macd": [
-      true,
-      "الخط فوق الإشارة"
-     ],
-     "support": [
-      true,
-      "منطقة 1.08–1.09 لمسها 2 مرات خلال 9 يوم"
-     ],
-     "retest": [
-      true,
-      "سحب سيولة تحت الدعم ثم استرداده (الاختبار 2)"
-     ],
-     "volume": [
-      false,
-      "آخر شمعة حمراء — فوليومها 70K مقابل متوسط شموع البيع 58K"
-     ],
-     "candle": [
-      false,
-      "آخر شمعة يومية مو انعكاس"
-     ],
-     "accum": [
-      true,
-      "لا ينطبق — سحب سيولة نوع سلوك ثاني غير التجميع (ص9)"
-     ],
-     "pressure": [
-      true,
-      "هبط 89% من أعلى 90 يوم، والبيع ضعف"
-     ],
-     "red": [
-      true,
-      "ما فيه"
-     ],
-     "target": [
-      true,
-      "هدف 1.23 (+12.8%) أكبر من الخسارة −2.8%"
-     ]
-    }
-   },
-   "not_ready": [
-    "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.31 فوق السعر) (ص66/ص82/ص84/ص86)",
-    "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 70K مقابل متوسط شموع البيع 58K (ص85/ص86)",
-    "شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)"
-   ],
-   "ready_when": "اختبار منطقة 1.08–1.09 وفشل كسرها (أو سحب سيولة تحت 1.07 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.864–0.972، ص54)",
-   "flags": [
-    "سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)"
-   ],
-   "tags": [
-    "تقسيم عكسي حديث 1:10 (2026-08-21) — افتتح بعده 6.6 وأعلى سعر 7.29",
-    "فلووت 1.17M 🔥 (ص8: أقل من 5M قوي وخطر)",
-    "Former Runner: صعد 764% من 16.2 (2026-03-27) إلى 140.0 (2026-04-01)",
-    "فوليوم البيع يضعف"
    ]
   },
   {
@@ -1050,7 +899,7 @@
    "ticker": "LABT",
    "score": 10.5,
    "price": 3.28,
-   "ext_price": 3.19,
+   "ext_price": 3.23,
    "name": "Lakewood-Amedex Biotherapeutics, Inc.",
    "type": [
     "طبي — الخبر يحرّكه",
@@ -1194,6 +1043,158 @@
     "تقسيم عكسي حديث 57:1000 (2026-12-07) — افتتح بعده 2.98 وأعلى سعر 3.79",
     "فلووت 0.42M 🔥 (ص8: أقل من 5M قوي وخطر)",
     "Former Runner: صعد 465% من 2.98 (2026-11-02) إلى 16.84 (2026-11-05)"
+   ]
+  },
+  {
+   "ticker": "ELAB",
+   "score": 10.5,
+   "price": 1.09,
+   "ext_price": null,
+   "name": "PMGC Holdings Inc.",
+   "type": [
+    "طبي — الخبر يحرّكه",
+    "فلووت منخفض جداً",
+    "قاع نظيف"
+   ],
+   "setup_ar": "ارتكاز عند الدعم — بانتظار التأكيد",
+   "status": "WATCH",
+   "data": {
+    "float": 1168935,
+    "shares": 1168935,
+    "last_split": "عكسي 1:10 (2026-08-21)",
+    "split": {
+     "factor": "1:10",
+     "date": "2026-08-21",
+     "reverse": true,
+     "days": 110,
+     "recent": true,
+     "open_after": 6.599999904632568,
+     "high_after": 7.289999961853027
+    },
+    "country_ar": "أمريكي",
+    "industry": "Biotechnology",
+    "short_available": null,
+    "runner": {
+     "pct": 7.6419749016479255,
+     "from": 16.200000762939453,
+     "from_date": "2026-03-27",
+     "to": 140.0,
+     "to_date": "2026-04-01",
+     "is_runner": true
+    }
+   },
+   "news": [
+    [
+     "Apr 9, 2026",
+     "PMGC Holdings Stock Gains 33% After Subsidiary Announces LTA With Tier 1 Firm"
+    ],
+    [
+     "Apr 8, 2026",
+     "PMGC Holdings Shares Jump 29% On Fully Using $20 Mln Equity Facility"
+    ],
+    [
+     "Apr 8, 2026",
+     "PMGC Holdings Fully Utilizes $20 Mln Equity Facility With Streeterville To Boost Growth; Stock Up"
+    ]
+   ],
+   "levels": {
+    "demand_low": 1.08,
+    "demand_high": 1.0908,
+    "orders": [
+     1.09,
+     1.09,
+     1.09
+    ],
+    "critical": 1.08,
+    "stop": 1.07,
+    "risk": 0.018348623853211024,
+    "wash_low": 0.918,
+    "wash_high": 0.972,
+    "wash_note": "10–15% تحت الدعم (ص54)",
+    "pivot": 1.0800000429153442,
+    "t1": 1.2300000190734863,
+    "t2": 1.2999999523162842
+   },
+   "p86": {
+    "frame": "يومي",
+    "bar_date": "2026-12-09",
+    "met": [
+     "rsi",
+     "macd",
+     "support",
+     "retest",
+     "pressure",
+     "red",
+     "target"
+    ],
+    "miss": [
+     "ma",
+     "accum",
+     "volume",
+     "candle"
+    ],
+    "checks": {
+     "ma": [
+      false,
+      "كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.31 فوق السعر)"
+     ],
+     "rsi": [
+      true,
+      "أدنى RSI 14 (الحالي 24)"
+     ],
+     "macd": [
+      true,
+      "الخط فوق الإشارة"
+     ],
+     "support": [
+      true,
+      "منطقة 1.08–1.09 لمسها 2 مرات خلال 9 يوم"
+     ],
+     "retest": [
+      true,
+      "رجع للدعم وما انكسر (الاختبار 2)"
+     ],
+     "volume": [
+      false,
+      "آخر شمعة حمراء — فوليومها 70K مقابل متوسط شموع البيع 58K"
+     ],
+     "candle": [
+      false,
+      "آخر شمعة يومية مو انعكاس"
+     ],
+     "accum": [
+      false,
+      "قاع الاختبار الأخير 1.08 أعلى من اللي قبله 1.08، والشموع ما تقلصت"
+     ],
+     "pressure": [
+      true,
+      "هبط 89% من أعلى 90 يوم، والبيع ضعف"
+     ],
+     "red": [
+      true,
+      "ما فيه"
+     ],
+     "target": [
+      true,
+      "هدف 1.23 (+12.8%) أكبر من الخسارة −1.8%"
+     ]
+    }
+   },
+   "not_ready": [
+    "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.31 فوق السعر) (ص66/ص82/ص84/ص86)",
+    "تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 1.08 أعلى من اللي قبله 1.08، والشموع ما تقلصت (ص12/ص13)",
+    "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 70K مقابل متوسط شموع البيع 58K (ص85/ص86)",
+    "شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)"
+   ],
+   "ready_when": "اختبار منطقة 1.08–1.09 وفشل كسرها (أو سحب سيولة تحت 1.08 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.864–0.972، ص54)",
+   "flags": [
+    "سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)"
+   ],
+   "tags": [
+    "تقسيم عكسي حديث 1:10 (2026-08-21) — افتتح بعده 6.6 وأعلى سعر 7.29",
+    "فلووت 1.17M 🔥 (ص8: أقل من 5M قوي وخطر)",
+    "Former Runner: صعد 764% من 16.2 (2026-03-27) إلى 140.0 (2026-04-01)",
+    "فوليوم البيع يضعف"
    ]
   },
   {
@@ -2437,15 +2438,15 @@
    "news": [
     [
      "Dec 9, 2026",
+     "SciSparc Ltd. Subsidiary NeuroThera Labs Granted Canadian Patent for Novel Approach to Traumatic Brain Injury Using Cannabinoid-Based Compositions"
+    ],
+    [
+     "Dec 9, 2026",
      "SciSparc (SPRC) Unit NeuroThera Secures Canadian Patent For THC-Based Traumatic Brain Injury Therapy"
     ],
     [
      "Dec 3, 2026",
      "SciSparc Ltd. Announces Withdrawal of Proposal No. 7 from Annual General Meeting Agenda"
-    ],
-    [
-     "Dec 2, 2026",
-     "SciSparc Ltd. Subsidiary NeuroThera Labs Granted Canadian Patent No. 3,134,885"
     ]
    ],
    "levels": {
@@ -2742,11 +2743,11 @@
     ],
     [
      "Dec 9, 2026",
-     "Stocks Higher as FOMC Decision Awaited"
+     "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger?"
     ],
     [
      "Dec 9, 2026",
-     "Google Launches Gemini Agent With Expanded AI"
+     "Stocks Higher as FOMC Decision Awaited"
     ]
    ],
    "levels": {
@@ -3887,10 +3888,158 @@
    ]
   },
   {
+   "ticker": "YFOR",
+   "score": 8.0,
+   "price": 0.9087,
+   "ext_price": null,
+   "name": "YYForce Inc.",
+   "type": [
+    "قاع نظيف"
+   ],
+   "setup_ar": "ارتكاز عند الدعم — بانتظار التأكيد",
+   "status": "WATCH",
+   "data": {
+    "float": null,
+    "shares": 1508881,
+    "last_split": "عكسي 1:50 (2026-11-19)",
+    "split": {
+     "factor": "1:50",
+     "date": "2026-11-19",
+     "reverse": true,
+     "days": 20,
+     "recent": true,
+     "open_after": 0.9900000095367432,
+     "high_after": 1.3600000143051147
+    },
+    "country_ar": "سنغافوري",
+    "industry": "Specialty Business Services",
+    "short_available": null,
+    "runner": {
+     "pct": 0.98005698005698,
+     "from": 1053.0,
+     "from_date": "2026-05-04",
+     "to": 2085.0,
+     "to_date": "2026-05-06",
+     "is_runner": false
+    }
+   },
+   "news": [
+    [
+     "Dec 1, 2026",
+     "YYForce Appoints Dr. Robin Leow As Its Group COO"
+    ],
+    [
+     "Dec 26, 2025",
+     "YY Group Posts Loss In H1; Revenues Up 33.7%"
+    ],
+    [
+     "Oct 1, 2025",
+     "YY Group Holding Enters Into MOU With Obita"
+    ]
+   ],
+   "levels": {
+    "demand_low": 0.856,
+    "demand_high": 0.8646,
+    "orders": [
+     0.8645,
+     0.8603,
+     0.8561
+    ],
+    "critical": 0.856,
+    "stop": 0.8559,
+    "risk": 0.005114494943624399,
+    "wash_low": 0.7276,
+    "wash_high": 0.7704,
+    "wash_note": "10–15% تحت الدعم (ص54)",
+    "pivot": 0.8560000061988831,
+    "t1": 0.9298999905586243,
+    "t2": 0.9919999837875366
+   },
+   "p86": {
+    "frame": "يومي",
+    "bar_date": "2026-12-09",
+    "met": [
+     "rsi",
+     "macd",
+     "support",
+     "pressure",
+     "red",
+     "target"
+    ],
+    "miss": [
+     "ma",
+     "retest",
+     "accum",
+     "volume",
+     "candle"
+    ],
+    "checks": {
+     "ma": [
+      false,
+      "كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.25 فوق السعر)"
+     ],
+     "rsi": [
+      true,
+      "أدنى RSI 19 (الحالي 20)"
+     ],
+     "macd": [
+      true,
+      "الخط فوق الإشارة"
+     ],
+     "support": [
+      true,
+      "منطقة 0.856–0.8646 لمسها 1 مرات خلال 13 يوم"
+     ],
+     "retest": [
+      false,
+      "ما صار اختبار ثاني للدعم بعد القاع الأول"
+     ],
+     "volume": [
+      false,
+      "فوليومها 849K مقابل متوسط شموع البيع 10989K"
+     ],
+     "candle": [
+      false,
+      "آخر شمعة بعيدة عن منطقة الدعم"
+     ],
+     "accum": [
+      false,
+      "ما فيه قاعين للمقارنة بعد، والشموع تتقلص"
+     ],
+     "pressure": [
+      true,
+      "هبط 99% من أعلى 90 يوم، والبيع ضعف"
+     ],
+     "red": [
+      true,
+      "ما فيه"
+     ],
+     "target": [
+      true,
+      "هدف 0.9299 (+8.1%) أكبر من الخسارة −0.5%"
+     ]
+    }
+   },
+   "not_ready": [
+    "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.25 فوق السعر) (ص66/ص82/ص84/ص86)",
+    "اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)",
+    "تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع تتقلص (ص12/ص13)",
+    "فوليوم يتحسن مع الارتداد: فوليومها 849K مقابل متوسط شموع البيع 10989K (ص85/ص86)"
+   ],
+   "ready_when": "اختبار منطقة 0.856–0.8646 وفشل كسرها (أو سحب سيولة تحت 0.856 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.6848–0.7704، ص54)",
+   "flags": [],
+   "tags": [
+    "تقسيم عكسي حديث 1:50 (2026-11-19) — افتتح بعده 0.99 وأعلى سعر 1.36",
+    "فلووت 1.51M 🔥 (ص8: أقل من 5M قوي وخطر)",
+    "قيعان أعلى",
+    "فوليوم البيع يضعف"
+   ]
+  },
+  {
    "ticker": "TRT",
    "score": 7.5,
    "price": 4.46,
-   "ext_price": 4.46,
+   "ext_price": 4.54,
    "name": "Trio-Tech International",
    "type": [
     "ارتكاز"
@@ -4662,15 +4811,15 @@
    "news": [
     [
      "Dec 9, 2026",
-     "Stocks Mixed as FOMC Decision Awaited"
+     "Stocks Slip on Unanimous Fed Rate Hike"
+    ],
+    [
+     "Dec 9, 2026",
+     "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger?"
     ],
     [
      "Dec 9, 2026",
      "Stocks Higher as FOMC Decision Awaited"
-    ],
-    [
-     "Dec 9, 2026",
-     "Starbucks Stock Just Hit a 20-Month High. Is Wall Street Getting Ahead of Itself?"
     ]
    ],
    "levels": {
@@ -6179,7 +6328,7 @@
     "wash_note": "10–15% تحت الدعم (ص54)",
     "pivot": 0.4180000126361847,
     "t1": 0.5080000162124634,
-    "t2": 0.5440000295639038
+    "t2": 0.5299999713897705
    },
    "p86": {
     "frame": "يومي",
@@ -6301,15 +6450,15 @@
    "news": [
     [
      "Dec 9, 2026",
-     "Stocks Mixed as FOMC Decision Awaited"
+     "Streamex Corp. Furnishes Investor Presentation"
     ],
     [
      "Dec 9, 2026",
-     "Stocks Higher as FOMC Decision Awaited"
+     "Stocks Slip on Unanimous Fed Rate Hike"
     ],
     [
      "Dec 9, 2026",
-     "Starbucks Stock Just Hit a 20-Month High. Is Wall Street Getting Ahead of Itself?"
+     "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger?"
     ]
    ],
    "levels": {
@@ -7324,15 +7473,15 @@
    "news": [
     [
      "Dec 9, 2026",
-     "lululemon: 3 Key Takeaways for Long-Term Investors"
+     "Streamex Corp. Furnishes Investor Presentation"
     ],
     [
      "Dec 9, 2026",
-     "Micron's Expanded Buyback Can Start on Dec. 9. Here's What I Think of the Stock Now."
+     "Stocks Slip on Unanimous Fed Rate Hike"
     ],
     [
      "Dec 9, 2026",
-     "Trump Wants to Catch China on Rare-Earth Elements in 10 Months. 1 Stock That Wins if He Does."
+     "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger?"
     ]
    ],
    "levels": {
@@ -8068,15 +8217,15 @@
    "news": [
     [
      "Dec 9, 2026",
-     "Stocks Slip on Unanimous Fed Rate Hike"
+     "Jack in the Box Inc. Reports Fourth Quarter and Full-Year 2026 Earnings"
     ],
     [
      "Dec 9, 2026",
-     "Stocks Higher as FOMC Decision Awaited"
+     "Sabra Health Care REIT, Inc. Enters Into Seventh Amended and Restated Credit Agreement with $1.0 billion Revolving Credit Facility"
     ],
     [
      "Dec 9, 2026",
-     "Google Launches Gemini Agent With Expanded AI"
+     "Streamex Corp. Furnishes Investor Presentation"
     ]
    ],
    "levels": {
@@ -8216,15 +8365,15 @@
    "news": [
     [
      "Dec 9, 2026",
-     "lululemon: 3 Key Takeaways for Long-Term Investors"
+     "Jack in the Box Inc. Reports Fourth Quarter and Full-Year 2026 Earnings"
     ],
     [
      "Dec 9, 2026",
-     "Micron's Expanded Buyback Can Start on Dec. 9. Here's What I Think of the Stock Now."
+     "Sabra Health Care REIT, Inc. Enters Into Seventh Amended and Restated Credit Agreement with $1.0 billion Revolving Credit Facility"
     ],
     [
      "Dec 9, 2026",
-     "Trump Wants to Catch China on Rare-Earth Elements in 10 Months. 1 Stock That Wins if He Does."
+     "Streamex Corp. Furnishes Investor Presentation"
     ]
    ],
    "levels": {
@@ -9034,7 +9183,7 @@
      ],
      "volume": [
       false,
-      "فوليومها 52K مقابل متوسط شموع البيع 144K"
+      "آخر شمعة حمراء — فوليومها 52K مقابل متوسط شموع البيع 144K"
      ],
      "candle": [
       false,
@@ -9062,7 +9211,7 @@
     "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.9768 فوق السعر) (ص66/ص82/ص84/ص86)",
     "RSI وصل 23–27: أدنى RSI 28 (الحالي 46) (ص65/ص86)",
     "تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 0.86 أعلى من اللي قبله 0.81، والشموع ما تقلصت (ص12/ص13)",
-    "فوليوم يتحسن مع الارتداد: فوليومها 52K مقابل متوسط شموع البيع 144K (ص85/ص86)"
+    "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 52K مقابل متوسط شموع البيع 144K (ص85/ص86)"
    ],
    "ready_when": "اختبار منطقة 0.86–0.8686 وفشل كسرها (أو سحب سيولة تحت 0.86 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.688–0.774، ص54)",
    "flags": [
@@ -10583,15 +10732,15 @@
    "news": [
     [
      "Dec 9, 2026",
-     "lululemon: 3 Key Takeaways for Long-Term Investors"
+     "Jack in the Box Inc. Reports Fourth Quarter and Full-Year 2026 Earnings"
     ],
     [
      "Dec 9, 2026",
-     "Micron's Expanded Buyback Can Start on Dec. 9. Here's What I Think of the Stock Now."
+     "Sabra Health Care REIT, Inc. Enters Into Seventh Amended and Restated Credit Agreement with $1.0 billion Revolving Credit Facility"
     ],
     [
      "Dec 9, 2026",
-     "Trump Wants to Catch China on Rare-Earth Elements in 10 Months. 1 Stock That Wins if He Does."
+     "Streamex Corp. Furnishes Investor Presentation"
     ]
    ],
    "levels": {
@@ -10871,15 +11020,15 @@
    "news": [
     [
      "Dec 9, 2026",
-     "lululemon: 3 Key Takeaways for Long-Term Investors"
+     "Jack in the Box Inc. Reports Fourth Quarter and Full-Year 2026 Earnings"
     ],
     [
      "Dec 9, 2026",
-     "Micron's Expanded Buyback Can Start on Dec. 9. Here's What I Think of the Stock Now."
+     "Sabra Health Care REIT, Inc. Enters Into Seventh Amended and Restated Credit Agreement with $1.0 billion Revolving Credit Facility"
     ],
     [
      "Dec 9, 2026",
-     "Trump Wants to Catch China on Rare-Earth Elements in 10 Months. 1 Stock That Wins if He Does."
+     "Streamex Corp. Furnishes Investor Presentation"
     ]
    ],
    "levels": {
@@ -11174,15 +11323,15 @@
    "news": [
     [
      "Dec 9, 2026",
-     "lululemon: 3 Key Takeaways for Long-Term Investors"
+     "Jack in the Box Inc. Reports Fourth Quarter and Full-Year 2026 Earnings"
     ],
     [
      "Dec 9, 2026",
-     "Micron's Expanded Buyback Can Start on Dec. 9. Here's What I Think of the Stock Now."
+     "Sabra Health Care REIT, Inc. Enters Into Seventh Amended and Restated Credit Agreement with $1.0 billion Revolving Credit Facility"
     ],
     [
      "Dec 9, 2026",
-     "Trump Wants to Catch China on Rare-Earth Elements in 10 Months. 1 Stock That Wins if He Does."
+     "Streamex Corp. Furnishes Investor Presentation"
     ]
    ],
    "levels": {
@@ -11318,15 +11467,15 @@
    "news": [
     [
      "Dec 9, 2026",
-     "lululemon: 3 Key Takeaways for Long-Term Investors"
+     "Jack in the Box Inc. Reports Fourth Quarter and Full-Year 2026 Earnings"
     ],
     [
      "Dec 9, 2026",
-     "Micron's Expanded Buyback Can Start on Dec. 9. Here's What I Think of the Stock Now."
+     "Sabra Health Care REIT, Inc. Enters Into Seventh Amended and Restated Credit Agreement with $1.0 billion Revolving Credit Facility"
     ],
     [
      "Dec 9, 2026",
-     "Trump Wants to Catch China on Rare-Earth Elements in 10 Months. 1 Stock That Wins if He Does."
+     "Streamex Corp. Furnishes Investor Presentation"
     ]
    ],
    "levels": {
@@ -11562,6 +11711,147 @@
     "اختراق وهمي سابق (Bull Trap — ص19، ص57)"
    ],
    "tags": []
+  },
+  {
+   "ticker": "BCYC",
+   "score": 4.5,
+   "price": 3.14,
+   "ext_price": null,
+   "name": "Bicycle Therapeutics plc American Depositary Shares",
+   "type": [
+    "طبي — الخبر يحرّكه",
+    "نموذج W"
+   ],
+   "setup_ar": "نموذج W قيد التكوين",
+   "status": "WATCH",
+   "data": {
+    "float": 7759379,
+    "shares": 50655817,
+    "last_split": null,
+    "split": {},
+    "country_ar": "بريطاني",
+    "industry": "Biotechnology",
+    "short_available": null,
+    "runner": {
+     "pct": 0.27594342911612824,
+     "from": 4.239999771118164,
+     "from_date": "2026-03-27",
+     "to": 5.409999847412109,
+     "to_date": "2026-04-17",
+     "is_runner": false
+    }
+   },
+   "news": [
+    [
+     "Oct 29, 2026",
+     "Bicycle Therapeutics Reports Q3 Results; Nuzefatide Updates Expected In 2027"
+    ],
+    [
+     "Oct 29, 2026",
+     "Bicycle Therapeutics plc Reports Third Quarter 2026 Financial Results"
+    ],
+    [
+     "Jul 31, 2026",
+     "Bicycle Therapeutics Q2 Loss Narrows; Advances Cancer Pipeline"
+    ]
+   ],
+   "levels": {
+    "demand_low": 2.85,
+    "demand_high": 3.0702,
+    "orders": [
+     3.07,
+     2.96,
+     2.85
+    ],
+    "critical": 2.85,
+    "stop": 2.84,
+    "risk": 0.04054054054054043,
+    "wash_low": 2.4225,
+    "wash_high": 2.565,
+    "wash_note": "10–15% تحت الدعم (ص54)",
+    "pivot": 3.4749999046325684,
+    "t1": 3.194999933242798,
+    "t2": 3.240500009059906
+   },
+   "p86": {
+    "frame": "يومي",
+    "bar_date": "2026-12-09",
+    "met": [
+     "support",
+     "retest",
+     "accum",
+     "volume",
+     "candle",
+     "pressure",
+     "target"
+    ],
+    "miss": [
+     "ma",
+     "rsi",
+     "macd",
+     "red"
+    ],
+    "checks": {
+     "ma": [
+      false,
+      "كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 3.24 فوق السعر)"
+     ],
+     "rsi": [
+      false,
+      "أدنى RSI 29 (الحالي 42)"
+     ],
+     "macd": [
+      false,
+      "سلبي — ما بدأ يتحسن"
+     ],
+     "support": [
+      true,
+      "منطقة 2.85–3.07 لمسها 2 مرات خلال 16 يوم"
+     ],
+     "retest": [
+      true,
+      "رجع للدعم وما انكسر (الاختبار 2)"
+     ],
+     "volume": [
+      true,
+      "فوليومها 240K مقابل متوسط شموع البيع 208K"
+     ],
+     "candle": [
+      true,
+      "مطرقة (Hammer) عند الدعم"
+     ],
+     "accum": [
+      true,
+      "لا ينطبق — نموذج W نوع سلوك ثاني غير التجميع (ص9)"
+     ],
+     "pressure": [
+      true,
+      "هبط 30% من أعلى 90 يوم، والبيع ضعف"
+     ],
+     "red": [
+      false,
+      "شمعة حمراء طويلة 2026-12-07 عند القاع"
+     ],
+     "target": [
+      true,
+      "هدف 3.19 (+7.9%) أكبر من الخسارة −4.1%"
+     ]
+    }
+   },
+   "not_ready": [
+    "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 3.24 فوق السعر) (ص66/ص82/ص84/ص86)",
+    "RSI وصل 23–27: أدنى RSI 29 (الحالي 42) (ص65/ص86)",
+    "MACD يتحسن أو تقاطع: سلبي — ما بدأ يتحسن (ص85/ص86)",
+    "ما فيه شموع حمراء طويلة قرب القاع: شمعة حمراء طويلة 2026-12-07 عند القاع (ص88)"
+   ],
+   "ready_when": "قاع ثاني يثبت عند 2.85–3.07 بشمعة انعكاس، أو كسر خط العنق 3.47 والثبات ثم إعادة اختبار (ص25)",
+   "flags": [
+    "سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)"
+   ],
+   "tags": [
+    "قيعان أعلى",
+    "فوليوم البيع يضعف"
+   ]
   },
   {
    "ticker": "EHGO",
@@ -12165,147 +12455,6 @@
    ]
   },
   {
-   "ticker": "BCYC",
-   "score": 4.0,
-   "price": 3.14,
-   "ext_price": null,
-   "name": "Bicycle Therapeutics plc American Depositary Shares",
-   "type": [
-    "طبي — الخبر يحرّكه",
-    "نموذج W"
-   ],
-   "setup_ar": "نموذج W قيد التكوين",
-   "status": "WATCH",
-   "data": {
-    "float": 7759379,
-    "shares": 50655817,
-    "last_split": null,
-    "split": {},
-    "country_ar": "بريطاني",
-    "industry": "Biotechnology",
-    "short_available": null,
-    "runner": {
-     "pct": 0.27594342911612824,
-     "from": 4.239999771118164,
-     "from_date": "2026-03-27",
-     "to": 5.409999847412109,
-     "to_date": "2026-04-17",
-     "is_runner": false
-    }
-   },
-   "news": [
-    [
-     "Oct 29, 2026",
-     "Bicycle Therapeutics Reports Q3 Results; Nuzefatide Updates Expected In 2027"
-    ],
-    [
-     "Oct 29, 2026",
-     "Bicycle Therapeutics plc Reports Third Quarter 2026 Financial Results"
-    ],
-    [
-     "Jul 31, 2026",
-     "Bicycle Therapeutics Q2 Loss Narrows; Advances Cancer Pipeline"
-    ]
-   ],
-   "levels": {
-    "demand_low": 2.85,
-    "demand_high": 3.0702,
-    "orders": [
-     3.07,
-     2.96,
-     2.85
-    ],
-    "critical": 2.85,
-    "stop": 2.84,
-    "risk": 0.04054054054054043,
-    "wash_low": 2.4225,
-    "wash_high": 2.565,
-    "wash_note": "10–15% تحت الدعم (ص54)",
-    "pivot": 3.4749999046325684,
-    "t1": 3.194999933242798,
-    "t2": 3.240500009059906
-   },
-   "p86": {
-    "frame": "يومي",
-    "bar_date": "2026-12-09",
-    "met": [
-     "support",
-     "retest",
-     "accum",
-     "volume",
-     "pressure",
-     "target"
-    ],
-    "miss": [
-     "ma",
-     "rsi",
-     "macd",
-     "candle",
-     "red"
-    ],
-    "checks": {
-     "ma": [
-      false,
-      "كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 3.24 فوق السعر)"
-     ],
-     "rsi": [
-      false,
-      "أدنى RSI 29 (الحالي 42)"
-     ],
-     "macd": [
-      false,
-      "سلبي — ما بدأ يتحسن"
-     ],
-     "support": [
-      true,
-      "منطقة 2.85–3.07 لمسها 2 مرات خلال 16 يوم"
-     ],
-     "retest": [
-      true,
-      "رجع للدعم وما انكسر (الاختبار 2)"
-     ],
-     "volume": [
-      true,
-      "فوليومها 240K مقابل متوسط شموع البيع 208K"
-     ],
-     "candle": [
-      false,
-      "آخر شمعة يومية مو انعكاس"
-     ],
-     "accum": [
-      true,
-      "لا ينطبق — نموذج W نوع سلوك ثاني غير التجميع (ص9)"
-     ],
-     "pressure": [
-      true,
-      "هبط 30% من أعلى 90 يوم، والبيع ضعف"
-     ],
-     "red": [
-      false,
-      "شمعة حمراء طويلة 2026-12-07 عند القاع"
-     ],
-     "target": [
-      true,
-      "هدف 3.19 (+7.9%) أكبر من الخسارة −4.1%"
-     ]
-    }
-   },
-   "not_ready": [
-    "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 3.24 فوق السعر) (ص66/ص82/ص84/ص86)",
-    "RSI وصل 23–27: أدنى RSI 29 (الحالي 42) (ص65/ص86)",
-    "MACD يتحسن أو تقاطع: سلبي — ما بدأ يتحسن (ص85/ص86)",
-    "شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)"
-   ],
-   "ready_when": "قاع ثاني يثبت عند 2.85–3.07 بشمعة انعكاس، أو كسر خط العنق 3.47 والثبات ثم إعادة اختبار (ص25)",
-   "flags": [
-    "سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)"
-   ],
-   "tags": [
-    "قيعان أعلى",
-    "فوليوم البيع يضعف"
-   ]
-  },
-  {
    "ticker": "GIXI",
    "score": 3.5,
    "price": 2.92,
@@ -12338,15 +12487,15 @@
    "news": [
     [
      "Dec 9, 2026",
-     "lululemon: 3 Key Takeaways for Long-Term Investors"
+     "Jack in the Box Inc. Reports Fourth Quarter and Full-Year 2026 Earnings"
     ],
     [
      "Dec 9, 2026",
-     "Micron's Expanded Buyback Can Start on Dec. 9. Here's What I Think of the Stock Now."
+     "Sabra Health Care REIT, Inc. Enters Into Seventh Amended and Restated Credit Agreement with $1.0 billion Revolving Credit Facility"
     ],
     [
      "Dec 9, 2026",
-     "Trump Wants to Catch China on Rare-Earth Elements in 10 Months. 1 Stock That Wins if He Does."
+     "Streamex Corp. Furnishes Investor Presentation"
     ]
    ],
    "levels": {
@@ -12784,15 +12933,15 @@
    "news": [
     [
      "Dec 9, 2026",
-     "Stocks Slip on Unanimous Fed Rate Hike"
+     "Jack in the Box Inc. Reports Fourth Quarter and Full-Year 2026 Earnings"
     ],
     [
      "Dec 9, 2026",
-     "Stocks Higher as FOMC Decision Awaited"
+     "Sabra Health Care REIT, Inc. Enters Into Seventh Amended and Restated Credit Agreement with $1.0 billion Revolving Credit Facility"
     ],
     [
      "Dec 9, 2026",
-     "Google Launches Gemini Agent With Expanded AI"
+     "Streamex Corp. Furnishes Investor Presentation"
     ]
    ],
    "levels": {
@@ -12901,7 +13050,7 @@
    "ticker": "GLXG",
    "score": 1.0,
    "price": 1.17,
-   "ext_price": 1.17,
+   "ext_price": 1.18,
    "name": "Galaxy Payroll Group Limited",
    "type": [
     "صيني عالي التذبذب ⚠️",

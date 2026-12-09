@@ -1,4 +1,4 @@
-# قائمة الارتكاز (أسلوب فيصل) — 2026-12-09T06:05 نيويورك
+# قائمة الارتكاز (أسلوب فيصل) — 2026-12-09T07:05 نيويورك
 
 كل الأسهم هنا **متابعة فقط — غير جاهزة للدخول** (ص54، ص70). الإشارة الوحيدة: اكتمال شروط ص86 على اليومي أو 4 ساعات، وبعدها طلبات Limit مقسّمة داخل المنطقة.
 
@@ -13,9 +13,9 @@
 - ⚠️ اختراق وهمي سابق (Bull Trap — ص19، ص57)
 
 ## $CSAI — فلووت منخفض جداً / قاع نظيف
-- السعر 0.38 (بري/أفتر 0.37) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 0.38 (بري/أفتر 0.3801) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Software - Infrastructure - قسم 1:30 (2026-07-31) افتتاح 5.92 - اعلى 7.44 - الشورت المتاح: غير متوفر - فلوت 1.21M - عدد الأسهم 1.21M - سبق صعد من 3.53 (2026-08-03) إلى 7.44 (2026-08-10) +111%
-- الأخبار: Nokia Joins With SK Telecom And NVIDIA To Advance AI-native Radio Networks (Dec 9, 2026) | Moleculin Biotech (MBRX), UPMC Hillman Partner On Annamycin Research In Pancreatic Cancer Models (Dec 9, 2026) | Pfizer Offers the Highest Dividend Yield in Big Pharma. Here's How Much $10,000 Invested Pays You. (Dec 9, 2026)
+- الأخبار: Stock Indexes Rebound as Software and Cybersecurity Stocks Rally (Dec 9, 2026) | Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime? (Dec 9, 2026) | Ionis(IONS) Reports Positive Phase 3 Results For Ulefnersen In Rare Genetic Form Of ALS (Dec 9, 2026)
 - منطقة الطلب 0.35–0.3535 | طلبات Limit: 0.3534 / 0.3517 / 0.35 | الخروج: إغلاق يومي تحت 0.35 | الأهداف 0.39 / 0.475 | منطقة أعمق (غسل) 0.2975–0.315
 - شروط ص86 (يومي): 9/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.7584 فوق السعر) (ص66/ص82/ص84/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)
@@ -43,7 +43,7 @@
 - ⚠️ رفض عند MA20 (ص64)
 
 ## $LABT — طبي — الخبر يحرّكه / فلووت منخفض جداً / قاع نظيف
-- السعر 3.11 (بري/أفتر 3.056) | سحب سيولة ثم استرداد الدعم
+- السعر 3.11 (بري/أفتر 3.22) | سحب سيولة ثم استرداد الدعم
 - البيانات: أمريكي - Biotechnology - قسم 57:1000 (2026-12-07) افتتاح 2.98 - اعلى 3.79 - الشورت المتاح: غير متوفر - فلوت 0.42M - عدد الأسهم 0.51M - سبق صعد من 2.98 (2026-11-02) إلى 16.84 (2026-11-05) +465%
 - الأخبار: Monday's Biotech And Small-Cap Movers: POAS +57%, LABT +26%, AZR +22%, INDP +20%, SXTP +14% (Dec 7, 2026) | Healthcare Stocks Rally: LABT Soars 240%, ADMA 29%, WRBY 27%, CCLD 20% (Nov 5, 2026) | HC Wainwright & Co. initiates coverage of Lakewood-Amedex Biotherapeutics with Buy rating (Oct 28, 2026)
 - منطقة الطلب 2.982–3.012 | طلبات Limit: 3.01 / 3 / 2.99 | الخروج: إغلاق يومي تحت 2.77 | الأهداف 3.333 / 4.035 | منطقة أعمق (غسل) 2.535–2.684
@@ -80,14 +80,14 @@
 - متى يكون جاهزاً: اختبار منطقة 0.82–0.8282 وفشل كسرها (أو سحب سيولة تحت 0.82 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.656–0.738، ص54)
 
 ## $NWGL — بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً / 🚩 علم/اختراق بعد قاعدة
-- السعر 2.3 (بري/أفتر 2.14) | 🚩 اختراق مقاومة قريبة بعد قاعدة — بانتظار إعادة الاختبار
+- السعر 2.3 (بري/أفتر 2.3) | 🚩 اختراق مقاومة قريبة بعد قاعدة — بانتظار إعادة الاختبار
 - البيانات: Macau - Lumber & Wood Production - قسم 1:80 (2026-11-06) افتتاح 2.21 - اعلى 8.32 - الشورت المتاح: غير متوفر - فلوت 0.09M - عدد الأسهم 0.56M - سبق صعد من 27.76 (2026-08-18) إلى 158.4 (2026-09-15) +471%
-- الأخبار: Nokia Joins With SK Telecom And NVIDIA To Advance AI-native Radio Networks (Dec 9, 2026) | Moleculin Biotech (MBRX), UPMC Hillman Partner On Annamycin Research In Pancreatic Cancer Models (Dec 9, 2026) | Pfizer Offers the Highest Dividend Yield in Big Pharma. Here's How Much $10,000 Invested Pays You. (Dec 9, 2026)
+- الأخبار: Stock Indexes Rebound as Software and Cybersecurity Stocks Rally (Dec 9, 2026) | Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime? (Dec 9, 2026) | Ionis(IONS) Reports Positive Phase 3 Results For Ulefnersen In Rare Genetic Form Of ALS (Dec 9, 2026)
 - منطقة الطلب 2.254–2.323 | طلبات Limit: 2.32 / 2.29 / 2.26 | الخروج: إغلاق يومي تحت 2.2 | الأهداف 2.43 / 2.48 | منطقة أعمق (غسل) 1.792–1.846
 - شروط ص86 (يومي): 8/11 — ناقص: اختبار الدعم وفشل الكسر، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: اختبار الدعم وفشل الكسر: ما رجع لاختبار 2.3 بعد أو ما ثبت فوقه (ص86/ص17)؛ فوليوم يتحسن مع الارتداد: الاختراق بدون فوليوم (ص19) (ص85/ص86)؛ شمعة انعكاس عند الدعم: ما فيه شمعة ثبات على إعادة الاختبار (ص82/ص86)؛ مرور وقت كافٍ بعد شمعة الضخ/التصريف (ص10، ص20)
 - متى يكون جاهزاً: رجوع لاختبار 2.3 والثبات فوقه بشمعة يومية أو 4 ساعات (لا شراء للاختراق نفسه ص20، ص68)، والطلبات Limit عند 2.32–2.25
-- ⚠️ شمعة ضخ/تصريف قبل 20 يوم (طار إلى 8.32 وأغلق 2.84 بفوليوم 625x)، نزل في البري تحت الوقف (2.14)
+- ⚠️ شمعة ضخ/تصريف قبل 20 يوم (طار إلى 8.32 وأغلق 2.84 بفوليوم 625x)
 
 ## $PAVS — ارتكاز
 - السعر 2.56 (بري/أفتر 2.5) | ارتكاز عند الدعم — بانتظار التأكيد
@@ -170,7 +170,7 @@
 ## $CYAB — فلووت منخفض جداً / قاع نظيف
 - السعر 1.36 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: إسرائيلي - Software - Infrastructure - قسم 1:30 (2026-11-23) افتتاح 1.7 - اعلى 2.39 - الشورت المتاح: غير متوفر - فلوت 0.90M - عدد الأسهم 1.28M - سبق صعد من 2.4 (2026-11-05) إلى 8.1 (2026-11-16) +238%
-- الأخبار: Nokia Joins With SK Telecom And NVIDIA To Advance AI-native Radio Networks (Dec 9, 2026) | Moleculin Biotech (MBRX), UPMC Hillman Partner On Annamycin Research In Pancreatic Cancer Models (Dec 9, 2026) | Pfizer Offers the Highest Dividend Yield in Big Pharma. Here's How Much $10,000 Invested Pays You. (Dec 9, 2026)
+- الأخبار: Stock Indexes Rebound as Software and Cybersecurity Stocks Rally (Dec 9, 2026) | Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime? (Dec 9, 2026) | Ionis(IONS) Reports Positive Phase 3 Results For Ulefnersen In Rare Genetic Form Of ALS (Dec 9, 2026)
 - منطقة الطلب 1.25–1.262 | طلبات Limit: 1.26 / 1.25 / 1.25 | الخروج: إغلاق يومي تحت 1.25 | الأهداف 1.43 / 1.57 | منطقة أعمق (غسل) 1.062–1.125
 - شروط ص86 (يومي): 6/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 2.04 فوق السعر) (ص66/ص82/ص84/ص86)؛ اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع تتقلص (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: فوليومها 97K مقابل متوسط شموع البيع 176K (ص85/ص86)
@@ -180,7 +180,7 @@
 ## $GYGY — طرح جديد/تاريخ قصير / فلووت منخفض جداً / قاع نظيف
 - السعر 0.27 (بري/أفتر 0.2301) | ارتداد مؤكد من الدعم
 - البيانات: أمريكي - Software - Infrastructure - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 4.41M - عدد الأسهم 14.4M - سبق صعد من 1.7 (2026-08-18) إلى 4.09 (2026-08-20) +141%
-- الأخبار: Nokia Joins With SK Telecom And NVIDIA To Advance AI-native Radio Networks (Dec 9, 2026) | Moleculin Biotech (MBRX), UPMC Hillman Partner On Annamycin Research In Pancreatic Cancer Models (Dec 9, 2026) | Pfizer Offers the Highest Dividend Yield in Big Pharma. Here's How Much $10,000 Invested Pays You. (Dec 9, 2026)
+- الأخبار: Stock Indexes Rebound as Software and Cybersecurity Stocks Rally (Dec 9, 2026) | Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime? (Dec 9, 2026) | Ionis(IONS) Reports Positive Phase 3 Results For Ulefnersen In Rare Genetic Form Of ALS (Dec 9, 2026)
 - منطقة الطلب 0.23–0.2323 | طلبات Limit: 0.2323 / 0.2312 / 0.2301 | الخروج: إغلاق يومي تحت 0.23 | الأهداف 0.28 / 0.3 | منطقة أعمق (غسل) 0.1955–0.207
 - شروط ص86 (يومي): 9/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، تجميع: قيعان أعلى وشموع تتقلص
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.3055 فوق السعر) (ص66/ص82/ص84/ص86)؛ تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 0.23 مو أعلى من اللي قبله 0.23، والشموع تتقلص (ص12/ص13)
@@ -188,7 +188,7 @@
 - ⚠️ سعر منخفض جداً — سبريد واسع
 
 ## $AMST — فلووت منخفض جداً
-- السعر 0.538 (بري/أفتر 0.5377) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 0.538 (بري/أفتر 0.525) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Software - Application - قسم 1:12 (2023-02-22) - الشورت المتاح: غير متوفر - فلوت 4.51M - عدد الأسهم 6.55M - سبق صعد من 0.77 (2026-05-12) إلى 2.67 (2026-05-19) +247%
 - الأخبار: Amesite Inc. Received Nasdaq Deficiency Letter Regarding Stockholders' Equity Requirement (Dec 8, 2026) | Amesite Inc. Announces New NurseMagic® Enterprise Agreement Serving Approximately 2,000 Patients (Nov 17, 2026) | Amesite Inc. Launches NurseMagic™ Enterprise Tier to Enhance Healthcare Documentation for Mid- and Large-Scale Providers (Jul 14, 2025)
 - منطقة الطلب 0.45–0.46 | طلبات Limit: 0.46 / 0.455 / 0.45 | الخروج: إغلاق يومي تحت 0.432 | الأهداف 0.554 / 0.57 | منطقة أعمق (غسل) 0.4277–0.4406
@@ -198,7 +198,7 @@
 - ⚠️ اختراق وهمي سابق (Bull Trap — ص19، ص57)
 
 ## $WOK — صيني عالي التذبذب ⚠️ / طبي — الخبر يحرّكه
-- السعر 1.14 (بري/أفتر 1.16) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 1.14 (بري/أفتر 1.21) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: صيني - Medical Devices - قسم 1:100 (2026-06-18) افتتاح 5.69 - اعلى 5.74 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 4.42M - سبق صعد من 19.2 (2026-05-11) إلى 733.0 (2026-05-12) +3718%
 - الأخبار: WORK Medical Announces 1-for-100 Reverse Stock Split Effective June 18; Stock Down (Jun 16, 2026) | Pre-Market Movers: TNGX, WOK, GOCO Set The Path (Jun 8, 2026) | Weekly Buzz: Lilly Posts Positive Trial Data, Rigel Licenses PROTAC Drug, BMY Strikes $15.2B Deal (May 15, 2026)
 - منطقة الطلب 1.09–1.101 | طلبات Limit: 1.1 / 1.1 / 1.1 | الخروج: إغلاق يومي تحت 1.09 | الأهداف 1.15 / 1.19 | منطقة أعمق (غسل) 0.9999–1.03
@@ -219,7 +219,7 @@
 ## $SPRC — طبي — الخبر يحرّكه / قاع نظيف
 - السعر 0.91 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: إسرائيلي - Biotechnology - قسم 1:5 (2026-11-27) افتتاح 1.2 - اعلى 1.5 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 1.20M - سبق صعد من 20.0 (2026-05-20) إلى 78.95 (2026-06-04) +295%
-- الأخبار: SciSparc Ltd. Announces Withdrawal of Proposal No. 7 from Annual General Meeting Agenda (Dec 3, 2026) | SciSparc Ltd. Subsidiary NeuroThera Labs Granted Canadian Patent No. 3,134,885 (Dec 2, 2026) | SciSparc Ltd. Board of Directors Approved an Increase of 2,988,333 Ordinary Shares Under the 2023 Share Incentive Plan (Nov 30, 2026)
+- الأخبار: SciSparc (SPRC) Unit NeuroThera Secures Canadian Patent For THC-Based Traumatic Brain Injury Therapy (Dec 9, 2026) | SciSparc Ltd. Announces Withdrawal of Proposal No. 7 from Annual General Meeting Agenda (Dec 3, 2026) | SciSparc Ltd. Subsidiary NeuroThera Labs Granted Canadian Patent No. 3,134,885 (Dec 2, 2026)
 - منطقة الطلب 0.79–0.7979 | طلبات Limit: 0.7979 / 0.794 / 0.7901 | الخروج: إغلاق يومي تحت 0.79 | الأهداف 0.94 / 1.28 | منطقة أعمق (غسل) 0.6715–0.711
 - شروط ص86 (يومي): 7/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.28 فوق السعر) (ص66/ص82/ص84/ص86)؛ اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع تتقلص (ص12/ص13)؛ شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)
@@ -255,7 +255,7 @@
 - متى يكون جاهزاً: اختبار منطقة 0.605–0.6111 وفشل كسرها (أو سحب سيولة تحت 0.605 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.484–0.5445، ص54)
 
 ## $RIME — فلووت منخفض جداً / قاع نظيف
-- السعر 0.37 (بري/أفتر 0.3571) | سحب سيولة ثم استرداد الدعم
+- السعر 0.37 (بري/أفتر 0.358) | سحب سيولة ثم استرداد الدعم
 - البيانات: أمريكي - Consumer Electronics - قسم 1:10 (2026-11-23) افتتاح 0.47 - اعلى 0.56 - الشورت المتاح: غير متوفر - فلوت 3.24M - عدد الأسهم 4.08M - سبق صعد من 7.6 (2026-01-21) إلى 45.8 (2026-02-17) +503%
 - الأخبار: Algorhythm Holdings, Inc. Appoints George Barr to Board of Directors (Dec 7, 2026) | ALGORHYTHM HOLDINGS, INC. Form 8-K/A (Nov 30, 2026) | Algorhythm Holdings, Inc. Enters into Exchange Agreement and Issues Secured Promissory Note (Nov 25, 2026)
 - منطقة الطلب 0.37–0.3737 | طلبات Limit: 0.3737 / 0.3719 / 0.3701 | الخروج: إغلاق يومي تحت 0.35 | الأهداف 0.46 / 0.52 | منطقة أعمق (غسل) 0.3145–0.333
@@ -334,7 +334,7 @@
 - ⚠️ شمعة ضخ/تصريف قبل 3 يوم (طار إلى 1.87 وأغلق 1.5 بفوليوم 6x)، اختراق وهمي سابق (Bull Trap — ص19، ص57)
 
 ## $MEDS — طبي — الخبر يحرّكه / فلووت منخفض جداً
-- السعر 1.29 (بري/أفتر 1.24) | سحب سيولة ثم استرداد الدعم
+- السعر 1.29 (بري/أفتر 1.253) | سحب سيولة ثم استرداد الدعم
 - البيانات: أمريكي - Medical Distribution - قسم 1:50 (2026-05-26) افتتاح 3.91 - اعلى 12.31 - الشورت المتاح: غير متوفر - فلوت 4.23M - عدد الأسهم 5.72M - سبق صعد من 0.823 (2026-08-31) إلى 12.31 (2026-09-16) +1396%
 - الأخبار: Morning Market Movers: JEM, LICN, TDIC, FCUV See Big Swings (Dec 1, 2026) | DataMEDS AI(MEDS)Converts $21.13M Convertible Debt Into Preferred Stock To Strengthen Balance Sheet (Dec 1, 2026) | Healthcare Stocks In Focus: PTHS +34%, KYMR +31%, MEDS +31%, CRVO +26%; CUE Rebounds (Nov 23, 2026)
 - منطقة الطلب 1.255–1.268 | طلبات Limit: 1.26 / 1.26 / 1.26 | الخروج: إغلاق يومي تحت 1.13 | الأهداف 1.318 / 1.48 | منطقة أعمق (غسل) 1.119–1.153
@@ -344,7 +344,7 @@
 - ⚠️ توه مدبل: من 0.493 إلى 2.0، سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)
 
 ## $RCON — صيني عالي التذبذب ⚠️ / فلووت منخفض جداً
-- السعر 1.03 (بري/أفتر 1.062) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 1.03 (بري/أفتر 1.06) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: صيني - Oil & Gas Equipment & Services - قسم 1:200 (2026-08-18) افتتاح 4.25 - اعلى 6.42 - الشورت المتاح: غير متوفر - فلوت 0.93M - عدد الأسهم 0.35M
 - الأخبار: Recon Technology, Ltd. Reports Voting Results from Annual General Meeting (Dec 7, 2026) | Recon Technology, Ltd. Announces Annual General Meeting of Shareholders to be Held on December 4, 2026 (Oct 29, 2026)
 - منطقة الطلب 0.9–0.909 | طلبات Limit: 0.9089 / 0.9044 / 0.9 | الخروج: إغلاق يومي تحت 0.85 | الأهداف 1.05 / 1.11 | منطقة أعمق (غسل) 0.8415–0.867
@@ -354,14 +354,14 @@
 - ⚠️ صيني عالي التذبذب — خطر (ص71)، شمعة ضخ/تصريف قبل 15 يوم (طار إلى 1.36 وأغلق 1.06 بفوليوم 110x)، رفض عند MA20 (ص64)، اختراق وهمي سابق (Bull Trap — ص19، ص57)
 
 ## $MTEN — صيني عالي التذبذب ⚠️ / فلووت منخفض جداً / قاع نظيف
-- السعر 0.996 (بري/أفتر 0.9319) | سحب سيولة ثم استرداد الدعم
+- السعر 0.996 (بري/أفتر 0.9303) | سحب سيولة ثم استرداد الدعم
 - البيانات: صيني - Metal Fabrication - قسم 1:5 (2026-11-30) افتتاح 1.03 - اعلى 1.26 - الشورت المتاح: غير متوفر - فلوت 1.08M - عدد الأسهم 1.53M - سبق صعد من 4.0 (2026-05-21) إلى 47.6 (2026-06-09) +1090%
 - الأخبار: Mingteng International Corporation Inc. Partners with Jilin University for Development of Advanced Die-Casting Mold Steel (Jul 22, 2025)
 - منطقة الطلب 0.96–0.9696 | طلبات Limit: 0.9695 / 0.9648 / 0.96 | الخروج: إغلاق يومي تحت 0.94 | الأهداف 1.07 / 1.18 | منطقة أعمق (غسل) 0.816–0.864
 - شروط ص86 (يومي): 8/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.36 فوق السعر) (ص66/ص82/ص84/ص86)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 534K مقابل متوسط شموع البيع 856K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)؛ مرور وقت كافٍ بعد شمعة الضخ/التصريف (ص10، ص20)
 - متى يكون جاهزاً: اختبار منطقة 0.96–0.9696 وفشل كسرها (أو سحب سيولة تحت 0.94 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.768–0.864، ص54)
-- ⚠️ صيني عالي التذبذب — خطر (ص71)، شمعة ضخ/تصريف قبل 7 يوم (طار إلى 2.21 وأغلق 1.11 بفوليوم 114x)، نزل في البري تحت الوقف (0.932)
+- ⚠️ صيني عالي التذبذب — خطر (ص71)، شمعة ضخ/تصريف قبل 7 يوم (طار إلى 2.21 وأغلق 1.11 بفوليوم 114x)، نزل في البري تحت الوقف (0.93)
 
 ## $PMN — طبي — الخبر يحرّكه / فلووت منخفض جداً / 🚩 علم/اختراق بعد قاعدة
 - السعر 3.5 | 🚩 اختراق مقاومة قريبة بعد قاعدة — بانتظار إعادة الاختبار
@@ -423,7 +423,7 @@
 ## $MNDR — بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً
 - السعر 0.84 | كسر الدعم — ينتظر الاسترداد (سحب سيولة أو فشل)
 - البيانات: سنغافوري - Health Information Services - قسم 1:6 (2026-06-29) افتتاح 3.0 - اعلى 5.67 - الشورت المتاح: غير متوفر - فلوت 0.98M - عدد الأسهم 1.08M - سبق صعد من 0.76 (2026-10-09) إلى 5.67 (2026-10-12) +646%
-- الأخبار: Nokia Joins With SK Telecom And NVIDIA To Advance AI-native Radio Networks (Dec 9, 2026) | Moleculin Biotech (MBRX), UPMC Hillman Partner On Annamycin Research In Pancreatic Cancer Models (Dec 9, 2026) | Pfizer Offers the Highest Dividend Yield in Big Pharma. Here's How Much $10,000 Invested Pays You. (Dec 9, 2026)
+- الأخبار: Stock Indexes Rebound as Software and Cybersecurity Stocks Rally (Dec 9, 2026) | Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime? (Dec 9, 2026) | Ionis(IONS) Reports Positive Phase 3 Results For Ulefnersen In Rare Genetic Form Of ALS (Dec 9, 2026)
 - منطقة الطلب 0.86–0.87 | طلبات Limit: 0.87 / 0.865 / 0.8601 | الخروج: إغلاق يومي تحت 0.813 | الأهداف 0.898 / 0.9317 | منطقة أعمق (غسل) 0.7524–0.7752
 - شروط ص86 (يومي): 5/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، RSI وصل 23–27، اختبار الدعم وفشل الكسر، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، محفز أو هدف علوي
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.9317 فوق السعر) (ص66/ص82/ص84/ص86)؛ RSI وصل 23–27: أدنى RSI 33 (الحالي 47) (ص65/ص86)؛ اختبار الدعم وفشل الكسر: آخر إغلاق تحت الدعم 0.86 (ص86/ص17)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 150K مقابل متوسط شموع البيع 1223K (ص85/ص86)
@@ -502,7 +502,7 @@
 ## $HTCO — فلووت منخفض جداً
 - السعر 1.135 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: سنغافوري - Marine Shipping - قسم 1:25 (2025-08-08) - الشورت المتاح: غير متوفر - فلوت 4.19M - عدد الأسهم 8.96M - سبق صعد من 6.1 (2026-04-06) إلى 56.59 (2026-04-27) +828%
-- الأخبار: Nokia Joins With SK Telecom And NVIDIA To Advance AI-native Radio Networks (Dec 9, 2026) | Moleculin Biotech (MBRX), UPMC Hillman Partner On Annamycin Research In Pancreatic Cancer Models (Dec 9, 2026) | Pfizer Offers the Highest Dividend Yield in Big Pharma. Here's How Much $10,000 Invested Pays You. (Dec 9, 2026)
+- الأخبار: Stock Indexes Rebound as Software and Cybersecurity Stocks Rally (Dec 9, 2026) | Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime? (Dec 9, 2026) | Ionis(IONS) Reports Positive Phase 3 Results For Ulefnersen In Rare Genetic Form Of ALS (Dec 9, 2026)
 - منطقة الطلب 1.02–1.03 | طلبات Limit: 1.03 / 1.02 / 1.02 | الخروج: إغلاق يومي تحت 1.02 | الأهداف 1.17 / 1.23 | منطقة أعمق (غسل) 0.891–0.918
 - شروط ص86 (يومي): 6/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، MACD يتحسن أو تقاطع، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.37 فوق السعر) (ص66/ص82/ص84/ص86)؛ MACD يتحسن أو تقاطع: سلبي — ما بدأ يتحسن (ص85/ص86)؛ تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 1.02 مو أعلى من اللي قبله 1.02، والشموع تتقلص (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 57K مقابل متوسط شموع البيع 48K (ص85/ص86)
@@ -551,7 +551,7 @@
 ## $STI — فلووت منخفض جداً / قاع نظيف
 - السعر 2.93 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Electrical Equipment & Parts - قسم 1:50 (2025-05-12) - الشورت المتاح: غير متوفر - فلوت 4.48M - عدد الأسهم 9.41M - سبق صعد من 4.37 (2026-05-19) إلى 46.0 (2026-06-05) +952%
-- الأخبار: Nokia Joins With SK Telecom And NVIDIA To Advance AI-native Radio Networks (Dec 9, 2026) | Moleculin Biotech (MBRX), UPMC Hillman Partner On Annamycin Research In Pancreatic Cancer Models (Dec 9, 2026) | Pfizer Offers the Highest Dividend Yield in Big Pharma. Here's How Much $10,000 Invested Pays You. (Dec 9, 2026)
+- الأخبار: Stock Indexes Rebound as Software and Cybersecurity Stocks Rally (Dec 9, 2026) | Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime? (Dec 9, 2026) | Ionis(IONS) Reports Positive Phase 3 Results For Ulefnersen In Rare Genetic Form Of ALS (Dec 9, 2026)
 - منطقة الطلب 2.56–2.586 | طلبات Limit: 2.58 / 2.57 / 2.56 | الخروج: إغلاق يومي تحت 2.56 | الأهداف 3.21 / 3.324 | منطقة أعمق (غسل) 2.176–2.304
 - شروط ص86 (يومي): 5/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، ضغط بيع سابق ثم ضعف الهبوط
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 3.32 فوق السعر) (ص66/ص82/ص84/ص86)؛ اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع ما تقلصت (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 221K مقابل متوسط شموع البيع 244K (ص85/ص86)
@@ -609,7 +609,7 @@
 ## $FCHL — بعد ارتداد أول — ينتظر Retest
 - السعر 0.871 | كسر الدعم — ينتظر الاسترداد (سحب سيولة أو فشل)
 - البيانات: سنغافوري - Education & Training Services - قسم 1:30 (2026-05-04) افتتاح 2.4 - اعلى 3.65 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 0.01M - سبق صعد من 0.006 (2026-12-02) إلى 1.75 (2026-12-03) +29067%
-- الأخبار: Nokia Joins With SK Telecom And NVIDIA To Advance AI-native Radio Networks (Dec 9, 2026) | Moleculin Biotech (MBRX), UPMC Hillman Partner On Annamycin Research In Pancreatic Cancer Models (Dec 9, 2026) | Pfizer Offers the Highest Dividend Yield in Big Pharma. Here's How Much $10,000 Invested Pays You. (Dec 9, 2026)
+- الأخبار: Stock Indexes Rebound as Software and Cybersecurity Stocks Rally (Dec 9, 2026) | Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime? (Dec 9, 2026) | Ionis(IONS) Reports Positive Phase 3 Results For Ulefnersen In Rare Genetic Form Of ALS (Dec 9, 2026)
 - منطقة الطلب 0.9–0.909 | طلبات Limit: 0.9089 / 0.9044 / 0.9 | الخروج: إغلاق يومي تحت 0.837 | الأهداف 0.947 / 1.04 | منطقة أعمق (غسل) 0.8564–0.8823
 - شروط ص86 (يومي): 6/11 — ناقص: اختبار الدعم وفشل الكسر، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، ما فيه شموع حمراء طويلة قرب القاع، محفز أو هدف علوي
 - لماذا غير جاهز: اختبار الدعم وفشل الكسر: آخر إغلاق تحت الدعم 0.9 (ص86/ص17)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 448K مقابل متوسط شموع البيع 409380K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة يومية أغلقت تحت الدعم (ص82/ص86)؛ ما فيه شموع حمراء طويلة قرب القاع: شمعة حمراء طويلة 2026-12-08 عند القاع (ص88)
@@ -667,7 +667,7 @@
 - ⚠️ شمعة ضخ/تصريف قبل 17 يوم (طار إلى 6.5 وأغلق 5.29 بفوليوم 2368x)، اختراق وهمي سابق (Bull Trap — ص19، ص57)، سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)
 
 ## $SVRE — فلووت منخفض جداً
-- السعر 0.928 (بري/أفتر 0.91) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 0.928 (بري/أفتر 0.93) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: إسرائيلي - Scientific & Technical Instruments - قسم 1:4 (2026-02-25) افتتاح 2.57 - اعلى 6.3 - الشورت المتاح: غير متوفر - فلوت 0.61M - عدد الأسهم 2.50M - سبق صعد من 0.38 (2026-11-17) إلى 1.59 (2026-11-25) +318%
 - الأخبار: Weekly Buzz: RDNT, COGT Win FDA Nod; SNY Buys INSM; GSK, DWTX Hit Goals; RCUS Halts Phase 3 Trial (Nov 27, 2026) | SaverOne Signs Preliminary Deal To Acquire Pain Treatment Developer Drew Therapeutics; Shares Rise (Nov 25, 2026) | SaverOne 2014 Ltd. Secures 14th Patent for Innovative Mobile Device Detection Technology in Vehicles (Jun 18, 2025)
 - منطقة الطلب 0.818–0.8262 | طلبات Limit: 0.8261 / 0.8221 / 0.8181 | الخروج: إغلاق يومي تحت 0.818 | الأهداف 0.94 / 0.994 | منطقة أعمق (غسل) 0.6953–0.7362
@@ -689,7 +689,7 @@
 ## $ACET — طبي — الخبر يحرّكه / نموذج W
 - السعر 2.24 | نموذج W قيد التكوين
 - البيانات: أمريكي - Biotechnology - قسم 1:16 (2025-12-30) افتتاح 7.97 - اعلى 9.97 - الشورت المتاح: غير متوفر - فلوت 7.18M - عدد الأسهم 9.36M
-- الأخبار: Nokia Joins With SK Telecom And NVIDIA To Advance AI-native Radio Networks (Dec 9, 2026) | Moleculin Biotech (MBRX), UPMC Hillman Partner On Annamycin Research In Pancreatic Cancer Models (Dec 9, 2026) | Pfizer Offers the Highest Dividend Yield in Big Pharma. Here's How Much $10,000 Invested Pays You. (Dec 9, 2026)
+- الأخبار: Stock Indexes Rebound as Software and Cybersecurity Stocks Rally (Dec 9, 2026) | Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime? (Dec 9, 2026) | Ionis(IONS) Reports Positive Phase 3 Results For Ulefnersen In Rare Genetic Form Of ALS (Dec 9, 2026)
 - منطقة الطلب 1.9–2.05 | طلبات Limit: 2.05 / 1.98 / 1.9 | الخروج: إغلاق يومي تحت 1.9 | الأهداف 2.27 / 2.428 | منطقة أعمق (غسل) 1.615–1.71
 - شروط ص86 (يومي): 9/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 2.44 فوق السعر) (ص66/ص82/ص84/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)؛ نموذج W ما اكتمل: كسر خط العنق 2.43 والثبات (ص25)
@@ -728,7 +728,7 @@
 ## $NOMA — بعد ارتداد أول — ينتظر Retest
 - السعر 1.41 | سحب سيولة ثم استرداد الدعم
 - البيانات: أمريكي - Leisure - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 6.43M - عدد الأسهم 15.8M - سبق صعد من 0.802 (2026-11-13) إلى 1.91 (2026-11-16) +138%
-- الأخبار: Nokia Joins With SK Telecom And NVIDIA To Advance AI-native Radio Networks (Dec 9, 2026) | Moleculin Biotech (MBRX), UPMC Hillman Partner On Annamycin Research In Pancreatic Cancer Models (Dec 9, 2026) | Pfizer Offers the Highest Dividend Yield in Big Pharma. Here's How Much $10,000 Invested Pays You. (Dec 9, 2026)
+- الأخبار: Stock Indexes Rebound as Software and Cybersecurity Stocks Rally (Dec 9, 2026) | Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime? (Dec 9, 2026) | Ionis(IONS) Reports Positive Phase 3 Results For Ulefnersen In Rare Genetic Form Of ALS (Dec 9, 2026)
 - منطقة الطلب 1.305–1.318 | طلبات Limit: 1.31 / 1.31 / 1.31 | الخروج: إغلاق يومي تحت 0.802 | الأهداف 1.428 / 1.5 | منطقة أعمق (غسل) 1.028–1.059
 - شروط ص86 (يومي): 8/11 — ناقص: اختبار الدعم وفشل الكسر، فوليوم يتحسن مع الارتداد، محفز أو هدف علوي
 - لماذا غير جاهز: اختبار الدعم وفشل الكسر: كسر الدعم 1.3 وبقي تحته (ص17: ليس سحب سيولة بل ضعف) (ص86/ص17)؛ فوليوم يتحسن مع الارتداد: فوليومها 24K مقابل متوسط شموع البيع 43K (ص85/ص86)؛ محفز أو هدف علوي: تحت مقاومة مباشرة 1.43 (+9.0%) والخسارة −38.8% (ص66/ص84/ص88)؛ مرور وقت كافٍ بعد شمعة الضخ/التصريف (ص10، ص20)
@@ -757,7 +757,7 @@
 ## $MKDW — فلووت منخفض جداً
 - السعر 1.4 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: تايواني - Auto Parts - قسم 1:20 (2026-11-18) افتتاح 1.7 - اعلى 2.25 - الشورت المتاح: غير متوفر - فلوت 1.66M - عدد الأسهم 1.82M - سبق صعد من 0.075 (2026-11-16) إلى 2.25 (2026-12-02) +2900%
-- الأخبار: Nokia Joins With SK Telecom And NVIDIA To Advance AI-native Radio Networks (Dec 9, 2026) | Moleculin Biotech (MBRX), UPMC Hillman Partner On Annamycin Research In Pancreatic Cancer Models (Dec 9, 2026) | Pfizer Offers the Highest Dividend Yield in Big Pharma. Here's How Much $10,000 Invested Pays You. (Dec 9, 2026)
+- الأخبار: Stock Indexes Rebound as Software and Cybersecurity Stocks Rally (Dec 9, 2026) | Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime? (Dec 9, 2026) | Ionis(IONS) Reports Positive Phase 3 Results For Ulefnersen In Rare Genetic Form Of ALS (Dec 9, 2026)
 - منطقة الطلب 1.36–1.374 | طلبات Limit: 1.37 / 1.37 / 1.37 | الخروج: إغلاق يومي تحت 0.075 | الأهداف 1.52 / 1.67 | منطقة أعمق (غسل) 1.128–1.162
 - شروط ص86 (يومي): 6/11 — ناقص: اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، محفز أو هدف علوي
 - لماذا غير جاهز: اختبار الدعم وفشل الكسر: كسر الدعم 1.36 وبقي تحته (ص17: ليس سحب سيولة بل ضعف) (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع ما تقلصت (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 12K مقابل متوسط شموع البيع 78K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)
@@ -767,7 +767,7 @@
 ## $DFNS — قاع نظيف
 - السعر 1.08 | ارتداد مؤكد من الدعم
 - البيانات: أمريكي - Aerospace & Defense - قسم 1:125 (2026-07-20) افتتاح 5.15 - اعلى 91.0 - الشورت المتاح: غير متوفر - فلوت 5.12M - عدد الأسهم 5.66M - سبق صعد من 3.7 (2026-07-24) إلى 91.0 (2026-07-30) +2359%
-- الأخبار: Nokia Joins With SK Telecom And NVIDIA To Advance AI-native Radio Networks (Dec 9, 2026) | Moleculin Biotech (MBRX), UPMC Hillman Partner On Annamycin Research In Pancreatic Cancer Models (Dec 9, 2026) | Pfizer Offers the Highest Dividend Yield in Big Pharma. Here's How Much $10,000 Invested Pays You. (Dec 9, 2026)
+- الأخبار: Stock Indexes Rebound as Software and Cybersecurity Stocks Rally (Dec 9, 2026) | Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime? (Dec 9, 2026) | Ionis(IONS) Reports Positive Phase 3 Results For Ulefnersen In Rare Genetic Form Of ALS (Dec 9, 2026)
 - منطقة الطلب 1.1–1.111 | طلبات Limit: 1.11 / 1.11 / 1.11 | الخروج: إغلاق يومي تحت 1.02 | الأهداف 1.145 / 1.3 | منطقة أعمق (غسل) 0.935–0.99
 - شروط ص86 (يومي): 4/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، ضغط بيع سابق ثم ضعف الهبوط، محفز أو هدف علوي
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.48 فوق السعر) (ص66/ص82/ص84/ص86)؛ اختبار الدعم وفشل الكسر: آخر إغلاق تحت الدعم 1.1 (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 1.02 مو أعلى من اللي قبله 1.1، والشموع ما تقلصت (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 1263K مقابل متوسط شموع البيع 4437K (ص85/ص86)
@@ -787,7 +787,7 @@
 ## $YMT — صيني عالي التذبذب ⚠️
 - السعر 1.2 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: صيني - Software - Application - قسم 1:10 (2026-11-16) افتتاح 1.51 - اعلى 1.9 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 2.53M - سبق صعد من 0.14 (2026-11-13) إلى 1.9 (2026-11-16) +1257%
-- الأخبار: Nokia Joins With SK Telecom And NVIDIA To Advance AI-native Radio Networks (Dec 9, 2026) | Moleculin Biotech (MBRX), UPMC Hillman Partner On Annamycin Research In Pancreatic Cancer Models (Dec 9, 2026) | Pfizer Offers the Highest Dividend Yield in Big Pharma. Here's How Much $10,000 Invested Pays You. (Dec 9, 2026)
+- الأخبار: Stock Indexes Rebound as Software and Cybersecurity Stocks Rally (Dec 9, 2026) | Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime? (Dec 9, 2026) | Ionis(IONS) Reports Positive Phase 3 Results For Ulefnersen In Rare Genetic Form Of ALS (Dec 9, 2026)
 - منطقة الطلب 1.065–1.076 | طلبات Limit: 1.07 / 1.07 / 1.07 | الخروج: إغلاق يومي تحت 0.97 | الأهداف 1.26 / 1.423 | منطقة أعمق (غسل) 0.9603–0.9894
 - شروط ص86 (يومي): 8/11 — ناقص: تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 0.97 أعلى من اللي قبله 0.14، والشموع ما تقلصت (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 95K مقابل متوسط شموع البيع 26K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)؛ توه مدبل (من 0.14 إلى 1.33) — «فيه خطوره… غير امن الان» (ص59)
@@ -887,7 +887,7 @@
 ## $GIXI — طرح جديد/تاريخ قصير / فلووت منخفض جداً / قاع نظيف
 - السعر 3.16 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: إسرائيلي - Software - Infrastructure - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 0.62M - عدد الأسهم 2.49M - سبق صعد من 3.56 (2026-10-08) إلى 8.34 (2026-10-12) +134%
-- الأخبار: Nokia Joins With SK Telecom And NVIDIA To Advance AI-native Radio Networks (Dec 9, 2026) | Moleculin Biotech (MBRX), UPMC Hillman Partner On Annamycin Research In Pancreatic Cancer Models (Dec 9, 2026) | Pfizer Offers the Highest Dividend Yield in Big Pharma. Here's How Much $10,000 Invested Pays You. (Dec 9, 2026)
+- الأخبار: Stock Indexes Rebound as Software and Cybersecurity Stocks Rally (Dec 9, 2026) | Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime? (Dec 9, 2026) | Ionis(IONS) Reports Positive Phase 3 Results For Ulefnersen In Rare Genetic Form Of ALS (Dec 9, 2026)
 - منطقة الطلب 2.84–2.868 | طلبات Limit: 2.86 / 2.85 / 2.84 | الخروج: إغلاق يومي تحت 2.84 | الأهداف 3.22 / 3.466 | منطقة أعمق (غسل) 2.414–2.556
 - شروط ص86 (يومي): 5/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، ضغط بيع سابق ثم ضعف الهبوط
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 3.23 فوق السعر) (ص66/ص82/ص84/ص86)؛ اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع ما تقلصت (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 176K مقابل متوسط شموع البيع 3237K (ص85/ص86)

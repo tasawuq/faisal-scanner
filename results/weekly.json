@@ -1,10 +1,10 @@
 {
- "generated_at_et": "2026-12-11T14:05:02.385491-05:00",
+ "generated_at_et": "2026-12-11T15:05:02.386562-05:00",
  "items": [
   {
    "ticker": "ELAB",
    "score": 11.0,
-   "price": 1.1101,
+   "price": 1.1689,
    "ext_price": null,
    "name": "PMGC Holdings Inc.",
    "type": [
@@ -153,9 +153,159 @@
    ]
   },
   {
+   "ticker": "CSAI",
+   "score": 11.0,
+   "price": 0.419,
+   "ext_price": null,
+   "name": "Cloudastructure Inc.",
+   "type": [
+    "فلووت منخفض جداً",
+    "قاع نظيف"
+   ],
+   "setup_ar": "ارتداد مؤكد من الدعم",
+   "status": "WATCH",
+   "data": {
+    "float": 1206415,
+    "shares": 1209540,
+    "last_split": "عكسي 1:30 (2026-07-31)",
+    "split": {
+     "factor": "1:30",
+     "date": "2026-07-31",
+     "reverse": true,
+     "days": 133,
+     "recent": true,
+     "open_after": 5.920000076293945,
+     "high_after": 7.440000057220459
+    },
+    "country_ar": "أمريكي",
+    "industry": "Software - Infrastructure",
+    "short_available": null,
+    "runner": {
+     "pct": 1.1076487585044683,
+     "from": 3.5299999713897705,
+     "from_date": "2026-08-03",
+     "to": 7.440000057220459,
+     "to_date": "2026-08-10",
+     "is_runner": true
+    }
+   },
+   "news": [
+    [
+     "Dec 11, 2026",
+     "Stocks Rebound Higher as Oil Prices Plunge"
+    ],
+    [
+     "Dec 11, 2026",
+     "Stocks Stabilize as Oil Prices Plunge"
+    ],
+    [
+     "Dec 11, 2026",
+     "Where Will Micron Stock Be in 3 Years?"
+    ]
+   ],
+   "levels": {
+    "demand_low": 0.35,
+    "demand_high": 0.3535,
+    "orders": [
+     0.3534,
+     0.3517,
+     0.35
+    ],
+    "critical": 0.35,
+    "stop": 0.3499,
+    "risk": 0.005117998294000479,
+    "wash_low": 0.2975,
+    "wash_high": 0.315,
+    "wash_note": "10–15% تحت الدعم (ص54)",
+    "pivot": 0.3499999940395355,
+    "t1": 0.3799999952316284,
+    "t2": 0.4749999940395355
+   },
+   "p86": {
+    "frame": "يومي",
+    "bar_date": "2026-12-10",
+    "met": [
+     "rsi",
+     "macd",
+     "support",
+     "retest",
+     "accum",
+     "pressure",
+     "red",
+     "target"
+    ],
+    "miss": [
+     "ma",
+     "volume",
+     "candle"
+    ],
+    "checks": {
+     "ma": [
+      false,
+      "كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.6377 فوق السعر)"
+     ],
+     "rsi": [
+      true,
+      "أدنى RSI 19 (الحالي 23)"
+     ],
+     "macd": [
+      true,
+      "الهيستوجرام يتحسن"
+     ],
+     "support": [
+      true,
+      "منطقة 0.35–0.3535 لمسها 2 مرات خلال 10 يوم"
+     ],
+     "retest": [
+      true,
+      "رجع للدعم وما انكسر (الاختبار 2)"
+     ],
+     "volume": [
+      false,
+      "فوليومها 59K مقابل متوسط شموع البيع 147K"
+     ],
+     "candle": [
+      false,
+      "آخر شمعة بعيدة عن منطقة الدعم"
+     ],
+     "accum": [
+      true,
+      "قاع الاختبار الأخير 0.351 أعلى من اللي قبله 0.35، والشموع تتقلص"
+     ],
+     "pressure": [
+      true,
+      "هبط 95% من أعلى 90 يوم، والبيع ضعف"
+     ],
+     "red": [
+      true,
+      "ما فيه"
+     ],
+     "target": [
+      true,
+      "هدف 0.38 (+8.0%) أكبر من الخسارة −0.5%"
+     ]
+    }
+   },
+   "not_ready": [
+    "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.6377 فوق السعر) (ص66/ص82/ص84/ص86)",
+    "فوليوم يتحسن مع الارتداد: فوليومها 59K مقابل متوسط شموع البيع 147K (ص85/ص86)",
+    "شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)"
+   ],
+   "ready_when": "اختبار منطقة 0.35–0.3535 وفشل كسرها (أو سحب سيولة تحت 0.35 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.28–0.315، ص54)",
+   "flags": [
+    "سعر منخفض جداً — سبريد واسع"
+   ],
+   "tags": [
+    "تقسيم عكسي حديث 1:30 (2026-07-31) — افتتح بعده 5.92 وأعلى سعر 7.44",
+    "فلووت 1.21M 🔥 (ص8: أقل من 5M قوي وخطر)",
+    "Former Runner: صعد 111% من 3.53 (2026-08-03) إلى 7.44 (2026-08-10)",
+    "قيعان أعلى"
+   ]
+  },
+  {
    "ticker": "CRIS",
    "score": 11.0,
-   "price": 4.4096,
+   "price": 4.505,
    "ext_price": null,
    "name": "Curis, Inc.",
    "type": [
@@ -459,7 +609,7 @@
   {
    "ticker": "AMIX",
    "score": 10.0,
-   "price": 1.055,
+   "price": 1.045,
    "ext_price": null,
    "name": "Autonomix Medical, Inc.",
    "type": [
@@ -594,8 +744,7 @@
    "not_ready": [
     "شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)",
     "مرور وقت كافٍ بعد شمعة الضخ/التصريف (ص10، ص20)",
-    "نموذج W ما اكتمل: كسر خط العنق 1.23 والثبات (ص25)",
-    "السعر صعد 20% فوق الدعم الحرج — لا مطاردة (ص67، ص88)"
+    "نموذج W ما اكتمل: كسر خط العنق 1.23 والثبات (ص25)"
    ],
    "ready_when": "قاع ثاني يثبت عند 0.879–1.02 بشمعة انعكاس، أو كسر خط العنق 1.23 والثبات ثم إعادة اختبار (ص25)",
    "flags": [
@@ -612,7 +761,7 @@
   {
    "ticker": "YXT",
    "score": 10.0,
-   "price": 1.0,
+   "price": 0.955,
    "ext_price": null,
    "name": "YXT.COM Group Holding Limited",
    "type": [
@@ -749,7 +898,7 @@
     "اختبار الدعم وفشل الكسر: ما رجع لاختبار 1.05 بعد أو ما ثبت فوقه (ص86/ص17)",
     "شمعة انعكاس عند الدعم: ما فيه شمعة ثبات على إعادة الاختبار (ص82/ص86)",
     "اخترق 1.05 — لا شراء للاختراق نفسه، انتظر رجوعه لاختباره والثبات (ص20، ص68)",
-    "السعر الآن 1.0 تحت الدعم الحرج 1.02 — ينتظر الاسترداد (ص17)"
+    "السعر الآن 0.955 تحت الدعم الحرج 1.02 — ينتظر الاسترداد (ص17)"
    ],
    "ready_when": "رجوع لاختبار 1.05 والثبات فوقه بشمعة يومية أو 4 ساعات (لا شراء للاختراق نفسه ص20، ص68)، والطلبات Limit عند 1.07–1.03",
    "flags": [
@@ -765,7 +914,7 @@
   {
    "ticker": "YYAI",
    "score": 10.0,
-   "price": 0.6983,
+   "price": 0.6517,
    "ext_price": null,
    "name": "AiRWA Inc.",
    "type": [
@@ -912,9 +1061,157 @@
    ]
   },
   {
+   "ticker": "SEGG",
+   "score": 10.0,
+   "price": 0.569,
+   "ext_price": null,
+   "name": "Sports Entertainment Gaming Global Corporation",
+   "type": [
+    "فلووت منخفض جداً",
+    "قاع نظيف"
+   ],
+   "setup_ar": "ارتكاز عند الدعم — بانتظار التأكيد",
+   "status": "WATCH",
+   "data": {
+    "float": 3940389,
+    "shares": 4205728,
+    "last_split": "عكسي 1:7 (2026-08-03)",
+    "split": {
+     "factor": "1:7",
+     "date": "2026-08-03",
+     "reverse": true,
+     "days": 130,
+     "recent": true,
+     "open_after": 3.1500000953674316,
+     "high_after": 3.700000047683716
+    },
+    "country_ar": "أمريكي",
+    "industry": "Gambling",
+    "short_available": null,
+    "runner": {
+     "pct": 9.108695325418774,
+     "from": 3.2200000286102295,
+     "from_date": "2026-01-09",
+     "to": 32.54999923706055,
+     "to_date": "2026-01-20",
+     "is_runner": true
+    }
+   },
+   "news": [
+    [
+     "Nov 19, 2026",
+     "Lottery.com Inc. Terminates $300,000,000 Stock Purchase Agreement with Generating Alpha"
+    ],
+    [
+     "Nov 17, 2026",
+     "Sports Entertainment Gaming Global Corporation Regains Nasdaq Compliance and Cancels November 19, 2026 Hearing"
+    ],
+    [
+     "Nov 6, 2026",
+     "Lottery.com Inc. Regains Compliance with Nasdaq Listing Rule 5250(c)(1)"
+    ]
+   ],
+   "levels": {
+    "demand_low": 0.477,
+    "demand_high": 0.4818,
+    "orders": [
+     0.4817,
+     0.4794,
+     0.477
+    ],
+    "critical": 0.477,
+    "stop": 0.4769,
+    "risk": 0.0051456783255684705,
+    "wash_low": 0.4054,
+    "wash_high": 0.4293,
+    "wash_note": "10–15% تحت الدعم (ص54)",
+    "pivot": 0.47699999809265137,
+    "t1": 0.5299999713897705,
+    "t2": 0.5509999990463257
+   },
+   "p86": {
+    "frame": "يومي",
+    "bar_date": "2026-12-10",
+    "met": [
+     "rsi",
+     "macd",
+     "support",
+     "retest",
+     "accum",
+     "pressure",
+     "red",
+     "target"
+    ],
+    "miss": [
+     "ma",
+     "volume",
+     "candle"
+    ],
+    "checks": {
+     "ma": [
+      false,
+      "كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.7062 فوق السعر)"
+     ],
+     "rsi": [
+      true,
+      "أدنى RSI 23 (الحالي 36)"
+     ],
+     "macd": [
+      true,
+      "الهيستوجرام يتحسن"
+     ],
+     "support": [
+      true,
+      "منطقة 0.477–0.4818 لمسها 2 مرات خلال 5 يوم"
+     ],
+     "retest": [
+      true,
+      "رجع للدعم وما انكسر (الاختبار 2)"
+     ],
+     "volume": [
+      false,
+      "فوليومها 74K مقابل متوسط شموع البيع 158K"
+     ],
+     "candle": [
+      false,
+      "آخر شمعة يومية مو انعكاس"
+     ],
+     "accum": [
+      true,
+      "قاع الاختبار الأخير 0.48 أعلى من اللي قبله 0.477، والشموع تتقلص"
+     ],
+     "pressure": [
+      true,
+      "هبط 86% من أعلى 90 يوم، والبيع ضعف"
+     ],
+     "red": [
+      true,
+      "ما فيه"
+     ],
+     "target": [
+      true,
+      "هدف 0.53 (+10.6%) أكبر من الخسارة −0.5%"
+     ]
+    }
+   },
+   "not_ready": [
+    "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.7062 فوق السعر) (ص66/ص82/ص84/ص86)",
+    "فوليوم يتحسن مع الارتداد: فوليومها 74K مقابل متوسط شموع البيع 158K (ص85/ص86)",
+    "شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)"
+   ],
+   "ready_when": "اختبار منطقة 0.477–0.4818 وفشل كسرها (أو سحب سيولة تحت 0.477 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.3816–0.4293، ص54)",
+   "flags": [],
+   "tags": [
+    "تقسيم عكسي حديث 1:7 (2026-08-03) — افتتح بعده 3.15 وأعلى سعر 3.7",
+    "فلووت 3.94M 🔥 (ص8: أقل من 5M قوي وخطر)",
+    "Former Runner: صعد 911% من 3.22 (2026-01-09) إلى 32.55 (2026-01-20)",
+    "قيعان أعلى"
+   ]
+  },
+  {
    "ticker": "CTNT",
    "score": 10.0,
-   "price": 1.361,
+   "price": 1.3201,
    "ext_price": null,
    "name": "Cheetah Net Supply Chain Service Inc.",
    "type": [
@@ -1064,7 +1361,7 @@
   {
    "ticker": "DKI",
    "score": 9.5,
-   "price": 1.065,
+   "price": 1.035,
    "ext_price": null,
    "name": "Darkiris Inc.",
    "type": [
@@ -1212,9 +1509,156 @@
    ]
   },
   {
+   "ticker": "YFOR",
+   "score": 9.5,
+   "price": 0.7503,
+   "ext_price": null,
+   "name": "YYForce Inc.",
+   "type": [
+    "قاع نظيف"
+   ],
+   "setup_ar": "ارتكاز عند الدعم — بانتظار التأكيد",
+   "status": "WATCH",
+   "data": {
+    "float": null,
+    "shares": 1508881,
+    "last_split": "عكسي 1:50 (2026-11-19)",
+    "split": {
+     "factor": "1:50",
+     "date": "2026-11-19",
+     "reverse": true,
+     "days": 22,
+     "recent": true,
+     "open_after": 0.9900000095367432,
+     "high_after": 1.3600000143051147
+    },
+    "country_ar": "سنغافوري",
+    "industry": "Specialty Business Services",
+    "short_available": null,
+    "runner": {
+     "pct": 0.98005698005698,
+     "from": 1053.0,
+     "from_date": "2026-05-04",
+     "to": 2085.0,
+     "to_date": "2026-05-06",
+     "is_runner": false
+    }
+   },
+   "news": [
+    [
+     "Dec 1, 2026",
+     "YYForce Appoints Dr. Robin Leow As Its Group COO"
+    ],
+    [
+     "Dec 26, 2025",
+     "YY Group Posts Loss In H1; Revenues Up 33.7%"
+    ],
+    [
+     "Oct 1, 2025",
+     "YY Group Holding Enters Into MOU With Obita"
+    ]
+   ],
+   "levels": {
+    "demand_low": 0.856,
+    "demand_high": 0.89,
+    "orders": [
+     0.8899,
+     0.873,
+     0.8561
+    ],
+    "critical": 0.856,
+    "stop": 0.8559,
+    "risk": 0.01958762886597951,
+    "wash_low": 0.7276,
+    "wash_high": 0.7704,
+    "wash_note": "10–15% تحت الدعم (ص54)",
+    "pivot": 0.8560000061988831,
+    "t1": 1.0499999523162842,
+    "t2": 1.121000051498413
+   },
+   "p86": {
+    "frame": "يومي",
+    "bar_date": "2026-12-10",
+    "met": [
+     "rsi",
+     "macd",
+     "support",
+     "retest",
+     "accum",
+     "volume",
+     "pressure",
+     "red",
+     "target"
+    ],
+    "miss": [
+     "ma",
+     "candle"
+    ],
+    "checks": {
+     "ma": [
+      false,
+      "كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.17 فوق السعر)"
+     ],
+     "rsi": [
+      true,
+      "أدنى RSI 19 (الحالي 21)"
+     ],
+     "macd": [
+      true,
+      "الخط فوق الإشارة"
+     ],
+     "support": [
+      true,
+      "منطقة 0.856–0.89 لمسها 2 مرات خلال 14 يوم"
+     ],
+     "retest": [
+      true,
+      "رجع للدعم وما انكسر (الاختبار 2)"
+     ],
+     "volume": [
+      true,
+      "فوليومها 544K مقابل متوسط شموع البيع 504K"
+     ],
+     "candle": [
+      false,
+      "آخر شمعة بعيدة عن منطقة الدعم"
+     ],
+     "accum": [
+      true,
+      "قاع الاختبار الأخير 0.89 أعلى من اللي قبله 0.856، والشموع تتقلص"
+     ],
+     "pressure": [
+      true,
+      "هبط 99% من أعلى 90 يوم، والبيع ضعف"
+     ],
+     "red": [
+      true,
+      "ما فيه"
+     ],
+     "target": [
+      true,
+      "هدف 1.05 (+20.3%) أكبر من الخسارة −2.0%"
+     ]
+    }
+   },
+   "not_ready": [
+    "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.17 فوق السعر) (ص66/ص82/ص84/ص86)",
+    "شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)",
+    "السعر الآن 0.7503 تحت الدعم الحرج 0.856 — ينتظر الاسترداد (ص17)"
+   ],
+   "ready_when": "اختبار منطقة 0.856–0.89 وفشل كسرها (أو سحب سيولة تحت 0.856 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.6848–0.7704، ص54)",
+   "flags": [],
+   "tags": [
+    "تقسيم عكسي حديث 1:50 (2026-11-19) — افتتح بعده 0.99 وأعلى سعر 1.36",
+    "فلووت 1.51M 🔥 (ص8: أقل من 5M قوي وخطر)",
+    "قيعان أعلى",
+    "فوليوم البيع يضعف"
+   ]
+  },
+  {
    "ticker": "PAVS",
    "score": 9.5,
-   "price": 2.54,
+   "price": 2.49,
    "ext_price": null,
    "name": "Paranovus Entertainment Technology Ltd.",
    "type": [
@@ -1361,7 +1805,7 @@
   {
    "ticker": "LABT",
    "score": 9.5,
-   "price": 3.2966,
+   "price": 3.3602,
    "ext_price": null,
    "name": "Lakewood-Amedex Biotherapeutics, Inc.",
    "type": [
@@ -1512,7 +1956,7 @@
   {
    "ticker": "KITT",
    "score": 9.0,
-   "price": 0.6714,
+   "price": 0.674,
    "ext_price": null,
    "name": "Nauticus Robotics, Inc.",
    "type": [
@@ -1663,7 +2107,7 @@
   {
    "ticker": "WORX",
    "score": 9.0,
-   "price": 1.15,
+   "price": 1.1404,
    "ext_price": null,
    "name": "SCWorx Corp.",
    "type": [
@@ -1805,157 +2249,9 @@
    ]
   },
   {
-   "ticker": "YFOR",
-   "score": 9.0,
-   "price": 0.7201,
-   "ext_price": null,
-   "name": "YYForce Inc.",
-   "type": [
-    "قاع نظيف"
-   ],
-   "setup_ar": "ارتكاز عند الدعم — بانتظار التأكيد",
-   "status": "WATCH",
-   "data": {
-    "float": null,
-    "shares": 1508881,
-    "last_split": "عكسي 1:50 (2026-11-19)",
-    "split": {
-     "factor": "1:50",
-     "date": "2026-11-19",
-     "reverse": true,
-     "days": 22,
-     "recent": true,
-     "open_after": 0.9900000095367432,
-     "high_after": 1.3600000143051147
-    },
-    "country_ar": "سنغافوري",
-    "industry": "Specialty Business Services",
-    "short_available": null,
-    "runner": {
-     "pct": 0.98005698005698,
-     "from": 1053.0,
-     "from_date": "2026-05-04",
-     "to": 2085.0,
-     "to_date": "2026-05-06",
-     "is_runner": false
-    }
-   },
-   "news": [
-    [
-     "Dec 1, 2026",
-     "YYForce Appoints Dr. Robin Leow As Its Group COO"
-    ],
-    [
-     "Dec 26, 2025",
-     "YY Group Posts Loss In H1; Revenues Up 33.7%"
-    ],
-    [
-     "Oct 1, 2025",
-     "YY Group Holding Enters Into MOU With Obita"
-    ]
-   ],
-   "levels": {
-    "demand_low": 0.856,
-    "demand_high": 0.89,
-    "orders": [
-     0.8899,
-     0.873,
-     0.8561
-    ],
-    "critical": 0.856,
-    "stop": 0.8559,
-    "risk": 0.01958762886597951,
-    "wash_low": 0.7276,
-    "wash_high": 0.7704,
-    "wash_note": "10–15% تحت الدعم (ص54)",
-    "pivot": 0.8560000061988831,
-    "t1": 1.0499999523162842,
-    "t2": 1.121000051498413
-   },
-   "p86": {
-    "frame": "يومي",
-    "bar_date": "2026-12-10",
-    "met": [
-     "rsi",
-     "macd",
-     "support",
-     "retest",
-     "accum",
-     "pressure",
-     "red",
-     "target"
-    ],
-    "miss": [
-     "ma",
-     "volume",
-     "candle"
-    ],
-    "checks": {
-     "ma": [
-      false,
-      "كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.17 فوق السعر)"
-     ],
-     "rsi": [
-      true,
-      "أدنى RSI 19 (الحالي 21)"
-     ],
-     "macd": [
-      true,
-      "الخط فوق الإشارة"
-     ],
-     "support": [
-      true,
-      "منطقة 0.856–0.89 لمسها 2 مرات خلال 14 يوم"
-     ],
-     "retest": [
-      true,
-      "رجع للدعم وما انكسر (الاختبار 2)"
-     ],
-     "volume": [
-      false,
-      "فوليومها 453K مقابل متوسط شموع البيع 504K"
-     ],
-     "candle": [
-      false,
-      "آخر شمعة بعيدة عن منطقة الدعم"
-     ],
-     "accum": [
-      true,
-      "قاع الاختبار الأخير 0.89 أعلى من اللي قبله 0.856، والشموع تتقلص"
-     ],
-     "pressure": [
-      true,
-      "هبط 99% من أعلى 90 يوم، والبيع ضعف"
-     ],
-     "red": [
-      true,
-      "ما فيه"
-     ],
-     "target": [
-      true,
-      "هدف 1.05 (+20.3%) أكبر من الخسارة −2.0%"
-     ]
-    }
-   },
-   "not_ready": [
-    "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.17 فوق السعر) (ص66/ص82/ص84/ص86)",
-    "فوليوم يتحسن مع الارتداد: فوليومها 453K مقابل متوسط شموع البيع 504K (ص85/ص86)",
-    "شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)",
-    "السعر الآن 0.7201 تحت الدعم الحرج 0.856 — ينتظر الاسترداد (ص17)"
-   ],
-   "ready_when": "اختبار منطقة 0.856–0.89 وفشل كسرها (أو سحب سيولة تحت 0.856 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.6848–0.7704، ص54)",
-   "flags": [],
-   "tags": [
-    "تقسيم عكسي حديث 1:50 (2026-11-19) — افتتح بعده 0.99 وأعلى سعر 1.36",
-    "فلووت 1.51M 🔥 (ص8: أقل من 5M قوي وخطر)",
-    "قيعان أعلى",
-    "فوليوم البيع يضعف"
-   ]
-  },
-  {
    "ticker": "PARA",
    "score": 9.0,
-   "price": 2.105,
+   "price": 2.0598,
    "ext_price": null,
    "name": "Parabolic Technologies, Inc.",
    "type": [
@@ -2106,7 +2402,7 @@
   {
    "ticker": "MSS",
    "score": 9.0,
-   "price": 1.03,
+   "price": 0.9903,
    "ext_price": null,
    "name": "Maison Solutions Inc.",
    "type": [
@@ -2256,7 +2552,7 @@
   {
    "ticker": "CYCU",
    "score": 9.0,
-   "price": 1.22,
+   "price": 1.19,
    "ext_price": null,
    "name": "Cycurion, Inc.",
    "type": [
@@ -2405,7 +2701,7 @@
   {
    "ticker": "GYGY",
    "score": 8.5,
-   "price": 0.2351,
+   "price": 0.2499,
    "ext_price": null,
    "name": "Game Your Game, Inc.",
    "type": [
@@ -2547,7 +2843,7 @@
   {
    "ticker": "INLF",
    "score": 8.5,
-   "price": 1.6993,
+   "price": 1.681,
    "ext_price": null,
    "name": "INLIF Limited",
    "type": [
@@ -2692,7 +2988,7 @@
   {
    "ticker": "ONFO",
    "score": 8.5,
-   "price": 0.5103,
+   "price": 0.4858,
    "ext_price": null,
    "name": "Onfolio Holdings, Inc.",
    "type": [
@@ -2832,7 +3128,8 @@
    "ready_when": "اختبار منطقة 0.42–0.433 وفشل كسرها (أو سحب سيولة تحت 0.303 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.336–0.378، ص54)",
    "flags": [
     "شمعة ضخ/تصريف قبل 18 يوم (طار إلى 1.12 وأغلق 0.775 بفوليوم 1848x)",
-    "اختراق وهمي سابق (Bull Trap — ص19، ص57)"
+    "اختراق وهمي سابق (Bull Trap — ص19، ص57)",
+    "سعر منخفض جداً — سبريد واسع"
    ],
    "tags": [
     "تقسيم عكسي حديث 1:50 (2026-08-10) — افتتح بعده 2.27 وأعلى سعر 6.08",
@@ -2844,7 +3141,7 @@
   {
    "ticker": "IPW",
    "score": 8.5,
-   "price": 1.08,
+   "price": 1.1,
    "ext_price": null,
    "name": "iPower Inc.",
    "type": [
@@ -2996,7 +3293,7 @@
   {
    "ticker": "OFAL",
    "score": 8.5,
-   "price": 2.02,
+   "price": 2.005,
    "ext_price": null,
    "name": "OFA Group Class A Ordinary Shares",
    "type": [
@@ -3143,7 +3440,7 @@
   {
    "ticker": "PMN",
    "score": 8.0,
-   "price": 3.08,
+   "price": 2.98,
    "ext_price": null,
    "name": "ProMIS Neurosciences, Inc.",
    "type": [
@@ -3275,7 +3572,8 @@
    "not_ready": [
     "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 3.42 فوق السعر) (ص66/ص82/ص84/ص86)",
     "فوليوم يتحسن مع الارتداد: فوليومها 38K مقابل متوسط شموع البيع 87K (ص85/ص86)",
-    "شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)"
+    "شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)",
+    "نزل اليوم إلى 2.92 تحت الدعم الحرج 2.98 — يا سحب سيولة يا كسر: ينتظر إغلاق الشمعة (يومي/4 ساعات) فوق الدعم، والوقف يصير تحت قاع السحب (ص17)"
    ],
    "ready_when": "اختبار منطقة 2.98–3.01 وفشل كسرها (أو سحب سيولة تحت 2.98 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (2.38–2.68، ص54)",
    "flags": [
@@ -3291,9 +3589,163 @@
    ]
   },
   {
+   "ticker": "NXL",
+   "score": 8.0,
+   "price": 1.715,
+   "ext_price": null,
+   "name": "Nexalin Technology, Inc.",
+   "type": [
+    "طبي — الخبر يحرّكه",
+    "بعد ارتداد أول — ينتظر Retest",
+    "فلووت منخفض جداً",
+    "🚩 علم/اختراق بعد قاعدة"
+   ],
+   "setup_ar": "🚩 اختراق مقاومة قريبة بعد قاعدة — بانتظار إعادة الاختبار",
+   "status": "WATCH",
+   "data": {
+    "float": 1066323,
+    "shares": 1236560,
+    "last_split": "عكسي 1:30 (2026-08-31)",
+    "split": {
+     "factor": "1:30",
+     "date": "2026-08-31",
+     "reverse": true,
+     "days": 102,
+     "recent": true,
+     "open_after": 6.28000020980835,
+     "high_after": 10.979999542236328
+    },
+    "country_ar": "أمريكي",
+    "industry": "Medical Devices",
+    "short_available": null,
+    "runner": {
+     "pct": 1.744999885559082,
+     "from": 4.0,
+     "from_date": "2026-09-21",
+     "to": 10.979999542236328,
+     "to_date": "2026-10-01",
+     "is_runner": true
+    }
+   },
+   "news": [
+    [
+     "Dec 10, 2026",
+     "Wednesday's Biotech And Small-Cap Movers: APUS +42%, NXL +39%, VNDA +35%, BIOA +29%"
+    ],
+    [
+     "Dec 10, 2026",
+     "Nexalin Technology, Inc. Amends Scope of Work with Curavit for Pivotal HALO™ Clarity Insomnia Trial, Revising Study Budget to $1.85 million"
+    ],
+    [
+     "Dec 4, 2026",
+     "Nexalin Technology, Inc. Adjourns Special Meeting of Stockholders to December 18, 2026"
+    ]
+   ],
+   "levels": {
+    "demand_low": 1.5778,
+    "demand_high": 1.6261,
+    "orders": [
+     1.62,
+     1.6,
+     1.58
+    ],
+    "critical": 1.56,
+    "stop": 1.55,
+    "risk": 0.03125000000000016,
+    "wash_low": 1.3365,
+    "wash_high": 1.377,
+    "wash_note": "قاع سابق تحت الدعم",
+    "pivot": 1.6100000143051147,
+    "t1": 2.0299999713897705,
+    "t2": 2.1522200107574463
+   },
+   "p86": {
+    "frame": "يومي",
+    "bar_date": "2026-12-10",
+    "met": [
+     "ma",
+     "rsi",
+     "macd",
+     "support",
+     "accum",
+     "volume",
+     "red",
+     "target"
+    ],
+    "miss": [
+     "retest",
+     "candle",
+     "pressure"
+    ],
+    "checks": {
+     "ma": [
+      true,
+      "كان تحت المتوسطات الثلاثة خلال القاعدة، وبدأ يستعيدها: أغلق فوق MA20 1.42"
+     ],
+     "rsi": [
+      true,
+      "أدنى RSI 25 (الحالي 53)"
+     ],
+     "macd": [
+      true,
+      "الخط فوق الإشارة"
+     ],
+     "support": [
+      true,
+      "المقاومة المخترقة 1.61 صارت دعماً"
+     ],
+     "retest": [
+      false,
+      "ما رجع لاختبار 1.61 بعد أو ما ثبت فوقه"
+     ],
+     "volume": [
+      true,
+      "الاختراق كان بفوليوم أعلى من المعتاد"
+     ],
+     "candle": [
+      false,
+      "ما فيه شمعة ثبات على إعادة الاختبار"
+     ],
+     "accum": [
+      true,
+      "لا ينطبق — اختراق قاعدة نوع سلوك ثاني غير التجميع (ص9)"
+     ],
+     "pressure": [
+      false,
+      "هبط 85% من أعلى 90 يوم، والبيع ما ضعف بعد"
+     ],
+     "red": [
+      true,
+      "ما فيه"
+     ],
+     "target": [
+      true,
+      "هدف 2.03 (+26.9%) أكبر من الخسارة −3.1%"
+     ]
+    }
+   },
+   "not_ready": [
+    "اختبار الدعم وفشل الكسر: ما رجع لاختبار 1.61 بعد أو ما ثبت فوقه (ص86/ص17)",
+    "شمعة انعكاس عند الدعم: ما فيه شمعة ثبات على إعادة الاختبار (ص82/ص86)",
+    "ضغط بيع سابق ثم ضعف الهبوط: هبط 85% من أعلى 90 يوم، والبيع ما ضعف بعد (ص85)",
+    "توه مدبل (من 1.11 إلى 2.48) — «فيه خطوره… غير امن الان» (ص59)"
+   ],
+   "ready_when": "رجوع لاختبار 1.61 والثبات فوقه بشمعة يومية أو 4 ساعات (لا شراء للاختراق نفسه ص20، ص68)، والطلبات Limit عند 1.63–1.58",
+   "flags": [
+    "توه مدبل: من 1.11 إلى 2.48",
+    "سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)"
+   ],
+   "tags": [
+    "تقسيم عكسي حديث 1:30 (2026-08-31) — افتتح بعده 6.28 وأعلى سعر 10.98",
+    "فلووت 1.07M 🔥 (ص8: أقل من 5M قوي وخطر)",
+    "Former Runner: صعد 174% من 4.0 (2026-09-21) إلى 10.98 (2026-10-01)",
+    "قيعان أعلى"
+   ]
+  },
+  {
    "ticker": "EDSA",
    "score": 8.0,
-   "price": 2.2406,
+   "price": 2.28,
    "ext_price": null,
    "name": "Edesa Biotech Inc. Common Shares",
    "type": [
@@ -3443,7 +3895,7 @@
   {
    "ticker": "SLXN",
    "score": 7.5,
-   "price": 1.6899,
+   "price": 1.65,
    "ext_price": null,
    "name": "Silexion Therapeutics Corp",
    "type": [
@@ -3598,7 +4050,7 @@
   {
    "ticker": "VIVS",
    "score": 7.5,
-   "price": 3.56,
+   "price": 3.55,
    "ext_price": null,
    "name": "VivoSim Labs, Inc.",
    "type": [
@@ -3752,7 +4204,7 @@
   {
    "ticker": "TRT",
    "score": 7.5,
-   "price": 4.36,
+   "price": 4.34,
    "ext_price": null,
    "name": "Trio-Tech International",
    "type": [
@@ -3900,7 +4352,7 @@
   {
    "ticker": "HHS",
    "score": 7.5,
-   "price": 4.4057,
+   "price": 4.4093,
    "ext_price": null,
    "name": "Harte Hanks, Inc.",
    "type": [
@@ -4046,7 +4498,7 @@
   {
    "ticker": "SXTP",
    "score": 7.5,
-   "price": 2.93,
+   "price": 2.9207,
    "ext_price": null,
    "name": "60 Degrees Pharmaceuticals, Inc.",
    "type": [
@@ -4198,7 +4650,7 @@
   {
    "ticker": "CJMB",
    "score": 7.0,
-   "price": 0.2634,
+   "price": 0.2654,
    "ext_price": null,
    "name": "Callan JMB Inc.",
    "type": [
@@ -4488,7 +4940,7 @@
   {
    "ticker": "RCON",
    "score": 7.0,
-   "price": 1.0259,
+   "price": 1.015,
    "ext_price": null,
    "name": "Recon Technology, Ltd.",
    "type": [
@@ -4618,8 +5070,7 @@
    "not_ready": [
     "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 35K مقابل متوسط شموع البيع 29K (ص85/ص86)",
     "شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)",
-    "مرور وقت كافٍ بعد شمعة الضخ/التصريف (ص10، ص20)",
-    "السعر صعد 21% فوق الدعم الحرج — لا مطاردة (ص67، ص88)"
+    "مرور وقت كافٍ بعد شمعة الضخ/التصريف (ص10، ص20)"
    ],
    "ready_when": "اختبار منطقة 0.9–0.909 وفشل كسرها (أو سحب سيولة تحت 0.85 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.72–0.81، ص54)",
    "flags": [
@@ -4637,7 +5088,7 @@
   {
    "ticker": "AMST",
    "score": 7.0,
-   "price": 0.425,
+   "price": 0.4299,
    "ext_price": null,
    "name": "Amesite Inc.",
    "type": [
@@ -4923,7 +5374,7 @@
   {
    "ticker": "GDC",
    "score": 7.0,
-   "price": 0.6449,
+   "price": 0.6367,
    "ext_price": null,
    "name": "GD Culture Group Limited",
    "type": [
@@ -5214,7 +5665,7 @@
   {
    "ticker": "ZTG",
    "score": 7.0,
-   "price": 0.2554,
+   "price": 0.2556,
    "ext_price": null,
    "name": "Zenta Group Company Limited",
    "type": [
@@ -5347,152 +5798,9 @@
    ]
   },
   {
-   "ticker": "LNKS",
-   "score": 7.0,
-   "price": 0.54,
-   "ext_price": null,
-   "name": "Linkers Industries Limited",
-   "type": [
-    "فلووت منخفض جداً"
-   ],
-   "setup_ar": "كسر الدعم — ينتظر الاسترداد (سحب سيولة أو فشل)",
-   "status": "WATCH",
-   "data": {
-    "float": 1498032,
-    "shares": 1521351,
-    "last_split": "عكسي 1:250 (2026-04-06)",
-    "split": {
-     "factor": "1:250",
-     "date": "2026-04-06",
-     "reverse": true,
-     "days": 249,
-     "recent": false,
-     "open_after": 2.799999952316284,
-     "high_after": 3.549999952316284
-    },
-    "country_ar": "ماليزي",
-    "industry": "Electrical Equipment & Parts",
-    "short_available": null,
-    "runner": {
-     "pct": 4.853658536585366,
-     "from": 71.75,
-     "from_date": "2025-12-31",
-     "to": 420.0,
-     "to_date": "2026-01-30",
-     "is_runner": true
-    }
-   },
-   "news": [
-    [
-     "Apr 10, 2026",
-     "Linkers Industries Stock Climbs 11% After Fully Exercising All Series B Warrants"
-    ],
-    [
-     "Mar 13, 2025",
-     "Linkers Industries Limited Receives Nasdaq Minimum Bid Price Deficiency Letter"
-    ]
-   ],
-   "levels": {
-    "demand_low": 0.55,
-    "demand_high": 0.558,
-    "orders": [
-     0.558,
-     0.554,
-     0.5501
-    ],
-    "critical": 0.529,
-    "stop": 0.5289,
-    "risk": 0.045364298177005005,
-    "wash_low": 0.4752,
-    "wash_high": 0.4896,
-    "wash_note": "قاع سابق تحت الدعم",
-    "pivot": 0.550000011920929,
-    "t1": 0.5669999718666077,
-    "t2": 0.6711999952793122
-   },
-   "p86": {
-    "frame": "يومي",
-    "bar_date": "2026-12-10",
-    "met": [
-     "support",
-     "accum",
-     "pressure",
-     "red"
-    ],
-    "miss": [
-     "ma",
-     "rsi",
-     "macd",
-     "retest",
-     "volume",
-     "candle",
-     "target"
-    ],
-    "checks": {
-     "ma": [
-      false,
-      "كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.6798 فوق السعر)"
-     ],
-     "rsi": [
-      false,
-      "أدنى RSI 39 (الحالي 39)"
-     ],
-     "macd": [
-      false,
-      "سلبي — ما بدأ يتحسن"
-     ],
-     "support": [
-      true,
-      "منطقة 0.55–0.558 لمسها 4 مرات خلال 26 يوم"
-     ],
-     "retest": [
-      false,
-      "آخر إغلاق تحت الدعم 0.55"
-     ],
-     "volume": [
-      false,
-      "آخر شمعة حمراء — فوليومها 64K مقابل متوسط شموع البيع 778K"
-     ],
-     "candle": [
-      false,
-      "آخر شمعة يومية أغلقت تحت الدعم"
-     ],
-     "accum": [
-      true,
-      "قاع الاختبار الأخير 0.529 أعلى من اللي قبله 0.48، والشموع تتقلص"
-     ],
-     "pressure": [
-      true,
-      "هبط 84% من أعلى 90 يوم، والبيع ضعف"
-     ],
-     "red": [
-      true,
-      "ما فيه"
-     ],
-     "target": [
-      false,
-      "تحت مقاومة مباشرة 0.567 (+2.3%) والخسارة −4.5%"
-     ]
-    }
-   },
-   "not_ready": [
-    "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.6798 فوق السعر) (ص66/ص82/ص84/ص86)",
-    "RSI وصل 23–27: أدنى RSI 39 (الحالي 39) (ص65/ص86)",
-    "MACD يتحسن أو تقاطع: سلبي — ما بدأ يتحسن (ص85/ص86)",
-    "اختبار الدعم وفشل الكسر: آخر إغلاق تحت الدعم 0.55 (ص86/ص17)"
-   ],
-   "ready_when": "اختبار منطقة 0.55–0.558 وفشل كسرها (أو سحب سيولة تحت 0.529 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.44–0.495، ص54)",
-   "flags": [],
-   "tags": [
-    "فلووت 1.50M 🔥 (ص8: أقل من 5M قوي وخطر)",
-    "Former Runner: صعد 485% من 71.75 (2025-12-31) إلى 420.0 (2026-01-30)",
-    "فوليوم البيع يضعف"
-   ]
-  },
-  {
    "ticker": "MNDR",
    "score": 7.0,
-   "price": 0.8248,
+   "price": 0.819,
    "ext_price": null,
    "name": "Mobile-health Network Solutions",
    "type": [
@@ -5640,87 +5948,82 @@
    ]
   },
   {
-   "ticker": "MEDS",
-   "score": 6.5,
-   "price": 1.25,
+   "ticker": "LNKS",
+   "score": 7.0,
+   "price": 0.6007,
    "ext_price": null,
-   "name": "DataMEDS AI, Inc.",
+   "name": "Linkers Industries Limited",
    "type": [
-    "طبي — الخبر يحرّكه",
     "فلووت منخفض جداً"
    ],
    "setup_ar": "كسر الدعم — ينتظر الاسترداد (سحب سيولة أو فشل)",
    "status": "WATCH",
    "data": {
-    "float": 4225629,
-    "shares": 5724857,
-    "last_split": "عكسي 1:50 (2026-05-26)",
+    "float": 1498032,
+    "shares": 1521351,
+    "last_split": "عكسي 1:250 (2026-04-06)",
     "split": {
-     "factor": "1:50",
-     "date": "2026-05-26",
+     "factor": "1:250",
+     "date": "2026-04-06",
      "reverse": true,
-     "days": 199,
-     "recent": true,
-     "open_after": 3.9100000858306885,
-     "high_after": 12.3100004196167
+     "days": 249,
+     "recent": false,
+     "open_after": 2.799999952316284,
+     "high_after": 3.549999952316284
     },
-    "country_ar": "أمريكي",
-    "industry": "Medical Distribution",
+    "country_ar": "ماليزي",
+    "industry": "Electrical Equipment & Parts",
     "short_available": null,
     "runner": {
-     "pct": 13.957472919539018,
-     "from": 0.8230000138282776,
-     "from_date": "2026-08-31",
-     "to": 12.3100004196167,
-     "to_date": "2026-09-16",
+     "pct": 4.853658536585366,
+     "from": 71.75,
+     "from_date": "2025-12-31",
+     "to": 420.0,
+     "to_date": "2026-01-30",
      "is_runner": true
     }
    },
    "news": [
     [
-     "Dec 10, 2026",
-     "Apimeds (APUS) Subsidiary MindWave To Build Blockchain-Based Drug Tracking Platform For DataMEDS"
+     "Apr 10, 2026",
+     "Linkers Industries Stock Climbs 11% After Fully Exercising All Series B Warrants"
     ],
     [
-     "Dec 1, 2026",
-     "Morning Market Movers: JEM, LICN, TDIC, FCUV See Big Swings"
-    ],
-    [
-     "Dec 1, 2026",
-     "DataMEDS AI(MEDS)Converts $21.13M Convertible Debt Into Preferred Stock To Strengthen Balance Sheet"
+     "Mar 13, 2025",
+     "Linkers Industries Limited Receives Nasdaq Minimum Bid Price Deficiency Letter"
     ]
    ],
    "levels": {
-    "demand_low": 1.255,
-    "demand_high": 1.2675,
+    "demand_low": 0.55,
+    "demand_high": 0.558,
     "orders": [
-     1.26,
-     1.26,
-     1.26
+     0.558,
+     0.554,
+     0.5501
     ],
-    "critical": 1.13,
-    "stop": 1.12,
-    "risk": 0.11111111111111104,
-    "wash_low": 1.1187,
-    "wash_high": 1.1526,
+    "critical": 0.529,
+    "stop": 0.5289,
+    "risk": 0.045364298177005005,
+    "wash_low": 0.4752,
+    "wash_high": 0.4896,
     "wash_note": "قاع سابق تحت الدعم",
-    "pivot": 1.2549999952316284,
-    "t1": 1.2699999809265137,
-    "t2": 1.3739999532699585
+    "pivot": 0.550000011920929,
+    "t1": 0.5669999718666077,
+    "t2": 0.6711999952793122
    },
    "p86": {
     "frame": "يومي",
     "bar_date": "2026-12-10",
     "met": [
-     "ma",
-     "rsi",
-     "macd",
      "support",
      "accum",
      "pressure",
      "red"
     ],
     "miss": [
+     "ma",
+     "rsi",
+     "macd",
      "retest",
      "volume",
      "candle",
@@ -5728,28 +6031,28 @@
     ],
     "checks": {
      "ma": [
-      true,
-      "كان تحت المتوسطات الثلاثة خلال القاعدة، وبدأ يستعيدها: أغلق فوق MA20 1.17"
+      false,
+      "كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.6798 فوق السعر)"
      ],
      "rsi": [
-      true,
-      "أدنى RSI 25 (الحالي 45)"
+      false,
+      "أدنى RSI 39 (الحالي 39)"
      ],
      "macd": [
-      true,
-      "الخط فوق الإشارة"
+      false,
+      "سلبي — ما بدأ يتحسن"
      ],
      "support": [
       true,
-      "منطقة 1.25–1.27 لمسها 2 مرات خلال 24 يوم"
+      "منطقة 0.55–0.558 لمسها 4 مرات خلال 26 يوم"
      ],
      "retest": [
       false,
-      "آخر إغلاق تحت الدعم 1.25"
+      "آخر إغلاق تحت الدعم 0.55"
      ],
      "volume": [
       false,
-      "آخر شمعة حمراء — فوليومها 722K مقابل متوسط شموع البيع 10052K"
+      "آخر شمعة حمراء — فوليومها 64K مقابل متوسط شموع البيع 778K"
      ],
      "candle": [
       false,
@@ -5757,11 +6060,11 @@
      ],
      "accum": [
       true,
-      "قاع الاختبار الأخير 1.13 أعلى من اللي قبله 0.493، والشموع تتقلص"
+      "قاع الاختبار الأخير 0.529 أعلى من اللي قبله 0.48، والشموع تتقلص"
      ],
      "pressure": [
       true,
-      "هبط 90% من أعلى 90 يوم، والبيع ضعف"
+      "هبط 84% من أعلى 90 يوم، والبيع ضعف"
      ],
      "red": [
       true,
@@ -5769,32 +6072,28 @@
      ],
      "target": [
       false,
-      "تحت مقاومة مباشرة 1.27 (+0.8%) والخسارة −11.1%"
+      "تحت مقاومة مباشرة 0.567 (+2.3%) والخسارة −4.5%"
      ]
     }
    },
    "not_ready": [
-    "اختبار الدعم وفشل الكسر: آخر إغلاق تحت الدعم 1.25 (ص86/ص17)",
-    "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 722K مقابل متوسط شموع البيع 10052K (ص85/ص86)",
-    "شمعة انعكاس عند الدعم: آخر شمعة يومية أغلقت تحت الدعم (ص82/ص86)",
-    "محفز أو هدف علوي: تحت مقاومة مباشرة 1.27 (+0.8%) والخسارة −11.1% (ص66/ص84/ص88)"
+    "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.6798 فوق السعر) (ص66/ص82/ص84/ص86)",
+    "RSI وصل 23–27: أدنى RSI 39 (الحالي 39) (ص65/ص86)",
+    "MACD يتحسن أو تقاطع: سلبي — ما بدأ يتحسن (ص85/ص86)",
+    "اختبار الدعم وفشل الكسر: آخر إغلاق تحت الدعم 0.55 (ص86/ص17)"
    ],
-   "ready_when": "اختبار منطقة 1.25–1.27 وفشل كسرها (أو سحب سيولة تحت 1.13 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.0–1.13، ص54)",
-   "flags": [
-    "توه مدبل: من 0.493 إلى 1.5",
-    "سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)"
-   ],
+   "ready_when": "اختبار منطقة 0.55–0.558 وفشل كسرها (أو سحب سيولة تحت 0.529 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.44–0.495، ص54)",
+   "flags": [],
    "tags": [
-    "تقسيم عكسي حديث 1:50 (2026-05-26) — افتتح بعده 3.91 وأعلى سعر 12.31",
-    "فلووت 4.23M 🔥 (ص8: أقل من 5M قوي وخطر)",
-    "Former Runner: صعد 1396% من 0.823 (2026-08-31) إلى 12.31 (2026-09-16)",
-    "قيعان أعلى"
+    "فلووت 1.50M 🔥 (ص8: أقل من 5M قوي وخطر)",
+    "Former Runner: صعد 485% من 71.75 (2025-12-31) إلى 420.0 (2026-01-30)",
+    "فوليوم البيع يضعف"
    ]
   },
   {
    "ticker": "APVO",
    "score": 6.5,
-   "price": 0.3201,
+   "price": 0.3255,
    "ext_price": null,
    "name": "Aptevo Therapeutics Inc.",
    "type": [
@@ -5942,99 +6241,100 @@
    ]
   },
   {
-   "ticker": "DFNS",
+   "ticker": "MEDS",
    "score": 6.5,
-   "price": 1.0116,
+   "price": 1.21,
    "ext_price": null,
-   "name": "T3 Defense Inc.",
+   "name": "DataMEDS AI, Inc.",
    "type": [
-    "قاع نظيف"
+    "طبي — الخبر يحرّكه",
+    "فلووت منخفض جداً"
    ],
-   "setup_ar": "ارتكاز عند الدعم — بانتظار التأكيد",
+   "setup_ar": "كسر الدعم — ينتظر الاسترداد (سحب سيولة أو فشل)",
    "status": "WATCH",
    "data": {
-    "float": 5118812,
-    "shares": 5655334,
-    "last_split": "عكسي 1:125 (2026-07-20)",
+    "float": 4225629,
+    "shares": 5724857,
+    "last_split": "عكسي 1:50 (2026-05-26)",
     "split": {
-     "factor": "1:125",
-     "date": "2026-07-20",
+     "factor": "1:50",
+     "date": "2026-05-26",
      "reverse": true,
-     "days": 144,
+     "days": 199,
      "recent": true,
-     "open_after": 5.150000095367432,
-     "high_after": 91.0
+     "open_after": 3.9100000858306885,
+     "high_after": 12.3100004196167
     },
     "country_ar": "أمريكي",
-    "industry": "Aerospace & Defense",
+    "industry": "Medical Distribution",
     "short_available": null,
     "runner": {
-     "pct": 23.594594277631987,
-     "from": 3.700000047683716,
-     "from_date": "2026-07-24",
-     "to": 91.0,
-     "to_date": "2026-07-30",
+     "pct": 13.957472919539018,
+     "from": 0.8230000138282776,
+     "from_date": "2026-08-31",
+     "to": 12.3100004196167,
+     "to_date": "2026-09-16",
      "is_runner": true
     }
    },
    "news": [
     [
-     "Dec 11, 2026",
-     "Stocks Rebound Higher as Oil Prices Plunge"
+     "Dec 10, 2026",
+     "Apimeds (APUS) Subsidiary MindWave To Build Blockchain-Based Drug Tracking Platform For DataMEDS"
     ],
     [
-     "Dec 11, 2026",
-     "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears"
+     "Dec 1, 2026",
+     "Morning Market Movers: JEM, LICN, TDIC, FCUV See Big Swings"
     ],
     [
-     "Dec 11, 2026",
-     "Reminder: Public Storage's Preferred Share Series O Goes Ex-Dividend Soon"
+     "Dec 1, 2026",
+     "DataMEDS AI(MEDS)Converts $21.13M Convertible Debt Into Preferred Stock To Strengthen Balance Sheet"
     ]
    ],
    "levels": {
-    "demand_low": 1.1,
-    "demand_high": 1.111,
+    "demand_low": 1.255,
+    "demand_high": 1.2675,
     "orders": [
-     1.11,
-     1.11,
-     1.11
+     1.26,
+     1.26,
+     1.26
     ],
-    "critical": 0.91,
-    "stop": 0.9099,
-    "risk": 0.18027027027027032,
-    "wash_low": 0.935,
-    "wash_high": 0.99,
-    "wash_note": "10–15% تحت الدعم (ص54)",
-    "pivot": 1.100000023841858,
-    "t1": 1.1299999952316284,
-    "t2": 1.2999999523162842
+    "critical": 1.13,
+    "stop": 1.12,
+    "risk": 0.11111111111111104,
+    "wash_low": 1.1187,
+    "wash_high": 1.1526,
+    "wash_note": "قاع سابق تحت الدعم",
+    "pivot": 1.2549999952316284,
+    "t1": 1.2699999809265137,
+    "t2": 1.3739999532699585
    },
    "p86": {
     "frame": "يومي",
     "bar_date": "2026-12-10",
     "met": [
+     "ma",
      "rsi",
      "macd",
      "support",
-     "retest",
-     "candle",
+     "accum",
      "pressure",
      "red"
     ],
     "miss": [
-     "ma",
-     "accum",
+     "retest",
      "volume",
+     "candle",
      "target"
     ],
     "checks": {
      "ma": [
-      false,
-      "كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.36 فوق السعر)"
+      true,
+      "كان تحت المتوسطات الثلاثة خلال القاعدة، وبدأ يستعيدها: أغلق فوق MA20 1.17"
      ],
      "rsi": [
       true,
-      "أدنى RSI 23 (الحالي 29)"
+      "أدنى RSI 25 (الحالي 45)"
      ],
      "macd": [
       true,
@@ -6042,27 +6342,27 @@
      ],
      "support": [
       true,
-      "منطقة 1.1–1.11 لمسها 2 مرات خلال 10 يوم"
+      "منطقة 1.25–1.27 لمسها 2 مرات خلال 24 يوم"
      ],
      "retest": [
-      true,
-      "سحب سيولة تحت الدعم ثم استرداده (الاختبار 2)"
+      false,
+      "آخر إغلاق تحت الدعم 1.25"
      ],
      "volume": [
       false,
-      "فوليومها 640K مقابل متوسط شموع البيع 6163K"
+      "آخر شمعة حمراء — فوليومها 737K مقابل متوسط شموع البيع 10052K"
      ],
      "candle": [
-      true,
-      "مطرقة (Hammer) عند الدعم"
+      false,
+      "آخر شمعة يومية أغلقت تحت الدعم"
      ],
      "accum": [
-      false,
-      "قاع الاختبار الأخير 0.91 مو أعلى من اللي قبله 1.1، والشموع ما تقلصت"
+      true,
+      "قاع الاختبار الأخير 1.13 أعلى من اللي قبله 0.493، والشموع تتقلص"
      ],
      "pressure": [
       true,
-      "هبط 98% من أعلى 90 يوم، والبيع ضعف"
+      "هبط 90% من أعلى 90 يوم، والبيع ضعف"
      ],
      "red": [
       true,
@@ -6070,24 +6370,26 @@
      ],
      "target": [
       false,
-      "تحت مقاومة مباشرة 1.13 (+1.8%) والخسارة −18.0%"
+      "تحت مقاومة مباشرة 1.27 (+0.8%) والخسارة −11.1%"
      ]
     }
    },
    "not_ready": [
-    "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.36 فوق السعر) (ص66/ص82/ص84/ص86)",
-    "تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 0.91 مو أعلى من اللي قبله 1.1، والشموع ما تقلصت (ص12/ص13)",
-    "فوليوم يتحسن مع الارتداد: فوليومها 640K مقابل متوسط شموع البيع 6163K (ص85/ص86)",
-    "محفز أو هدف علوي: تحت مقاومة مباشرة 1.13 (+1.8%) والخسارة −18.0% (ص66/ص84/ص88)"
+    "اختبار الدعم وفشل الكسر: آخر إغلاق تحت الدعم 1.25 (ص86/ص17)",
+    "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 737K مقابل متوسط شموع البيع 10052K (ص85/ص86)",
+    "شمعة انعكاس عند الدعم: آخر شمعة يومية أغلقت تحت الدعم (ص82/ص86)",
+    "محفز أو هدف علوي: تحت مقاومة مباشرة 1.27 (+0.8%) والخسارة −11.1% (ص66/ص84/ص88)"
    ],
-   "ready_when": "اختبار منطقة 1.1–1.11 وفشل كسرها (أو سحب سيولة تحت 0.91 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.88–0.99، ص54)",
+   "ready_when": "اختبار منطقة 1.25–1.27 وفشل كسرها (أو سحب سيولة تحت 1.13 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.0–1.13، ص54)",
    "flags": [
-    "شمعة ضخ/تصريف قبل 7 يوم (طار إلى 1.81 وأغلق 1.53 بفوليوم 28x)"
+    "توه مدبل: من 0.493 إلى 1.5",
+    "سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)"
    ],
    "tags": [
-    "تقسيم عكسي حديث 1:125 (2026-07-20) — افتتح بعده 5.15 وأعلى سعر 91.0",
-    "Former Runner: صعد 2359% من 3.7 (2026-07-24) إلى 91.0 (2026-07-30)",
-    "قاع الفترة (قاع سنة)"
+    "تقسيم عكسي حديث 1:50 (2026-05-26) — افتتح بعده 3.91 وأعلى سعر 12.31",
+    "فلووت 4.23M 🔥 (ص8: أقل من 5M قوي وخطر)",
+    "Former Runner: صعد 1396% من 0.823 (2026-08-31) إلى 12.31 (2026-09-16)",
+    "قيعان أعلى"
    ]
   },
   {
@@ -6242,9 +6544,158 @@
    ]
   },
   {
+   "ticker": "DFNS",
+   "score": 6.5,
+   "price": 1.005,
+   "ext_price": null,
+   "name": "T3 Defense Inc.",
+   "type": [
+    "قاع نظيف"
+   ],
+   "setup_ar": "ارتكاز عند الدعم — بانتظار التأكيد",
+   "status": "WATCH",
+   "data": {
+    "float": 5118812,
+    "shares": 5655334,
+    "last_split": "عكسي 1:125 (2026-07-20)",
+    "split": {
+     "factor": "1:125",
+     "date": "2026-07-20",
+     "reverse": true,
+     "days": 144,
+     "recent": true,
+     "open_after": 5.150000095367432,
+     "high_after": 91.0
+    },
+    "country_ar": "أمريكي",
+    "industry": "Aerospace & Defense",
+    "short_available": null,
+    "runner": {
+     "pct": 23.594594277631987,
+     "from": 3.700000047683716,
+     "from_date": "2026-07-24",
+     "to": 91.0,
+     "to_date": "2026-07-30",
+     "is_runner": true
+    }
+   },
+   "news": [
+    [
+     "Dec 11, 2026",
+     "Stocks Rebound Higher as Oil Prices Plunge"
+    ],
+    [
+     "Dec 11, 2026",
+     "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears"
+    ],
+    [
+     "Dec 11, 2026",
+     "Reminder: Public Storage's Preferred Share Series O Goes Ex-Dividend Soon"
+    ]
+   ],
+   "levels": {
+    "demand_low": 1.1,
+    "demand_high": 1.111,
+    "orders": [
+     1.11,
+     1.11,
+     1.11
+    ],
+    "critical": 0.91,
+    "stop": 0.9099,
+    "risk": 0.18027027027027032,
+    "wash_low": 0.935,
+    "wash_high": 0.99,
+    "wash_note": "10–15% تحت الدعم (ص54)",
+    "pivot": 1.100000023841858,
+    "t1": 1.1299999952316284,
+    "t2": 1.2999999523162842
+   },
+   "p86": {
+    "frame": "يومي",
+    "bar_date": "2026-12-10",
+    "met": [
+     "rsi",
+     "macd",
+     "support",
+     "retest",
+     "candle",
+     "pressure",
+     "red"
+    ],
+    "miss": [
+     "ma",
+     "accum",
+     "volume",
+     "target"
+    ],
+    "checks": {
+     "ma": [
+      false,
+      "كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.36 فوق السعر)"
+     ],
+     "rsi": [
+      true,
+      "أدنى RSI 23 (الحالي 29)"
+     ],
+     "macd": [
+      true,
+      "الخط فوق الإشارة"
+     ],
+     "support": [
+      true,
+      "منطقة 1.1–1.11 لمسها 2 مرات خلال 10 يوم"
+     ],
+     "retest": [
+      true,
+      "سحب سيولة تحت الدعم ثم استرداده (الاختبار 2)"
+     ],
+     "volume": [
+      false,
+      "فوليومها 653K مقابل متوسط شموع البيع 6163K"
+     ],
+     "candle": [
+      true,
+      "مطرقة (Hammer) عند الدعم"
+     ],
+     "accum": [
+      false,
+      "قاع الاختبار الأخير 0.91 مو أعلى من اللي قبله 1.1، والشموع ما تقلصت"
+     ],
+     "pressure": [
+      true,
+      "هبط 98% من أعلى 90 يوم، والبيع ضعف"
+     ],
+     "red": [
+      true,
+      "ما فيه"
+     ],
+     "target": [
+      false,
+      "تحت مقاومة مباشرة 1.13 (+1.8%) والخسارة −18.0%"
+     ]
+    }
+   },
+   "not_ready": [
+    "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.36 فوق السعر) (ص66/ص82/ص84/ص86)",
+    "تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 0.91 مو أعلى من اللي قبله 1.1، والشموع ما تقلصت (ص12/ص13)",
+    "فوليوم يتحسن مع الارتداد: فوليومها 653K مقابل متوسط شموع البيع 6163K (ص85/ص86)",
+    "محفز أو هدف علوي: تحت مقاومة مباشرة 1.13 (+1.8%) والخسارة −18.0% (ص66/ص84/ص88)"
+   ],
+   "ready_when": "اختبار منطقة 1.1–1.11 وفشل كسرها (أو سحب سيولة تحت 0.91 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.88–0.99، ص54)",
+   "flags": [
+    "شمعة ضخ/تصريف قبل 7 يوم (طار إلى 1.81 وأغلق 1.53 بفوليوم 28x)"
+   ],
+   "tags": [
+    "تقسيم عكسي حديث 1:125 (2026-07-20) — افتتح بعده 5.15 وأعلى سعر 91.0",
+    "Former Runner: صعد 2359% من 3.7 (2026-07-24) إلى 91.0 (2026-07-30)",
+    "قاع الفترة (قاع سنة)"
+   ]
+  },
+  {
    "ticker": "FCUV",
    "score": 6.5,
-   "price": 3.66,
+   "price": 3.7028,
    "ext_price": null,
    "name": "Focus Universal Inc.",
    "type": [
@@ -6542,7 +6993,7 @@
   {
    "ticker": "FEMY",
    "score": 6.5,
-   "price": 1.25,
+   "price": 1.225,
    "ext_price": null,
    "name": "Femasys Inc.",
    "type": [
@@ -6692,7 +7143,7 @@
   {
    "ticker": "HCAI",
    "score": 6.5,
-   "price": 2.36,
+   "price": 2.43,
    "ext_price": null,
    "name": "Huachen AI Parking Management Technology Holding Co., Ltd",
    "type": [
@@ -6845,7 +7296,7 @@
   {
    "ticker": "CRE",
    "score": 6.5,
-   "price": 2.965,
+   "price": 2.82,
    "ext_price": null,
    "name": "Cre8 Enterprise Limited",
    "type": [
@@ -7136,157 +7587,9 @@
    ]
   },
   {
-   "ticker": "CLRO",
-   "score": 6.5,
-   "price": 3.805,
-   "ext_price": null,
-   "name": "ClearOne, Inc.",
-   "type": [
-    "فلووت منخفض جداً"
-   ],
-   "setup_ar": "ارتكاز عند الدعم — بانتظار التأكيد",
-   "status": "WATCH",
-   "data": {
-    "float": 374905,
-    "shares": 3675411,
-    "last_split": "عكسي 1:15 (2025-06-10)",
-    "split": {
-     "factor": "1:15",
-     "date": "2025-06-10",
-     "reverse": true,
-     "days": 549,
-     "recent": false
-    },
-    "country_ar": "أمريكي",
-    "industry": "Communication Equipment",
-    "short_available": null,
-    "runner": {
-     "pct": 5.066176406781361,
-     "from": 2.7200000286102295,
-     "from_date": "2026-06-24",
-     "to": 16.5,
-     "to_date": "2026-07-07",
-     "is_runner": true
-    }
-   },
-   "news": [
-    [
-     "Nov 17, 2026",
-     "ClearOne, Inc. Enters into Subscription Agreements for $2,755,540 Private Placement and Completes Debt Conversion"
-    ],
-    [
-     "Jul 2, 2026",
-     "Vivani Subsidiary Cortigent To Merge With ClearOne, Creating Nasdaq-Listed Cortigent Holdings"
-    ],
-    [
-     "Oct 9, 2025",
-     "The Zacks Analyst Blog Highlights SAP, Novartis, Philip Morris International, ImmuCell and ClearOne"
-    ]
-   ],
-   "levels": {
-    "demand_low": 3.59,
-    "demand_high": 3.7,
-    "orders": [
-     3.7,
-     3.64,
-     3.59
-    ],
-    "critical": 3.59,
-    "stop": 3.58,
-    "risk": 0.017383348581884638,
-    "wash_low": 3.3066,
-    "wash_high": 3.4068,
-    "wash_note": "قاع سابق تحت الدعم",
-    "pivot": 3.5899999141693115,
-    "t1": 3.8541998863220215,
-    "t2": 4.098000020980835
-   },
-   "p86": {
-    "frame": "يومي",
-    "bar_date": "2026-12-10",
-    "met": [
-     "support",
-     "retest",
-     "pressure",
-     "red",
-     "target"
-    ],
-    "miss": [
-     "ma",
-     "rsi",
-     "macd",
-     "accum",
-     "volume",
-     "candle"
-    ],
-    "checks": {
-     "ma": [
-      false,
-      "كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 4.29 فوق السعر)"
-     ],
-     "rsi": [
-      false,
-      "أدنى RSI 27 (الحالي 44)"
-     ],
-     "macd": [
-      false,
-      "سلبي — ما بدأ يتحسن"
-     ],
-     "support": [
-      true,
-      "منطقة 3.59–3.7 لمسها 6 مرات خلال 39 يوم"
-     ],
-     "retest": [
-      true,
-      "رجع للدعم وما انكسر (الاختبار 6)"
-     ],
-     "volume": [
-      false,
-      "آخر شمعة حمراء — فوليومها 56K مقابل متوسط شموع البيع 109K"
-     ],
-     "candle": [
-      false,
-      "آخر شمعة يومية مو انعكاس"
-     ],
-     "accum": [
-      false,
-      "قاع الاختبار الأخير 3.64 مو أعلى من اللي قبله 3.68، والشموع تتقلص"
-     ],
-     "pressure": [
-      true,
-      "هبط 74% من أعلى 90 يوم، والبيع ضعف"
-     ],
-     "red": [
-      true,
-      "ما فيه"
-     ],
-     "target": [
-      true,
-      "هدف 3.85 (+5.8%) أكبر من الخسارة −1.7%"
-     ]
-    }
-   },
-   "not_ready": [
-    "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 4.29 فوق السعر) (ص66/ص82/ص84/ص86)",
-    "RSI وصل 23–27: أدنى RSI 27 (الحالي 44) (ص65/ص86)",
-    "MACD يتحسن أو تقاطع: سلبي — ما بدأ يتحسن (ص85/ص86)",
-    "تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 3.64 مو أعلى من اللي قبله 3.68، والشموع تتقلص (ص12/ص13)"
-   ],
-   "ready_when": "اختبار منطقة 3.59–3.7 وفشل كسرها (أو سحب سيولة تحت 3.59 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (2.87–3.23، ص54)",
-   "flags": [
-    "شمعة ضخ/تصريف قبل 15 يوم (طار إلى 8.65 وأغلق 6.9 بفوليوم 177x)"
-   ],
-   "tags": [
-    "فلووت 0.37M 🔥 (ص8: أقل من 5M قوي وخطر)",
-    "Former Runner: صعد 507% من 2.72 (2026-06-24) إلى 16.5 (2026-07-07)",
-    "قيعان أعلى",
-    "فوليوم البيع يضعف"
-   ]
-  },
-  {
    "ticker": "STI",
    "score": 6.5,
-   "price": 2.81,
+   "price": 2.775,
    "ext_price": null,
    "name": "Solidion Technology, Inc.",
    "type": [
@@ -7428,6 +7731,154 @@
     "Former Runner: صعد 952% من 4.37 (2026-05-19) إلى 46.0 (2026-06-05)",
     "قيعان أعلى",
     "قاع الفترة (قاع سنة)"
+   ]
+  },
+  {
+   "ticker": "CLRO",
+   "score": 6.5,
+   "price": 3.99,
+   "ext_price": null,
+   "name": "ClearOne, Inc.",
+   "type": [
+    "فلووت منخفض جداً"
+   ],
+   "setup_ar": "ارتكاز عند الدعم — بانتظار التأكيد",
+   "status": "WATCH",
+   "data": {
+    "float": 374905,
+    "shares": 3675411,
+    "last_split": "عكسي 1:15 (2025-06-10)",
+    "split": {
+     "factor": "1:15",
+     "date": "2025-06-10",
+     "reverse": true,
+     "days": 549,
+     "recent": false
+    },
+    "country_ar": "أمريكي",
+    "industry": "Communication Equipment",
+    "short_available": null,
+    "runner": {
+     "pct": 5.066176406781361,
+     "from": 2.7200000286102295,
+     "from_date": "2026-06-24",
+     "to": 16.5,
+     "to_date": "2026-07-07",
+     "is_runner": true
+    }
+   },
+   "news": [
+    [
+     "Nov 17, 2026",
+     "ClearOne, Inc. Enters into Subscription Agreements for $2,755,540 Private Placement and Completes Debt Conversion"
+    ],
+    [
+     "Jul 2, 2026",
+     "Vivani Subsidiary Cortigent To Merge With ClearOne, Creating Nasdaq-Listed Cortigent Holdings"
+    ],
+    [
+     "Oct 9, 2025",
+     "The Zacks Analyst Blog Highlights SAP, Novartis, Philip Morris International, ImmuCell and ClearOne"
+    ]
+   ],
+   "levels": {
+    "demand_low": 3.59,
+    "demand_high": 3.7,
+    "orders": [
+     3.7,
+     3.64,
+     3.59
+    ],
+    "critical": 3.59,
+    "stop": 3.58,
+    "risk": 0.017383348581884638,
+    "wash_low": 3.3066,
+    "wash_high": 3.4068,
+    "wash_note": "قاع سابق تحت الدعم",
+    "pivot": 3.5899999141693115,
+    "t1": 3.930000066757202,
+    "t2": 4.098000020980835
+   },
+   "p86": {
+    "frame": "يومي",
+    "bar_date": "2026-12-10",
+    "met": [
+     "support",
+     "retest",
+     "pressure",
+     "red",
+     "target"
+    ],
+    "miss": [
+     "ma",
+     "rsi",
+     "macd",
+     "accum",
+     "volume",
+     "candle"
+    ],
+    "checks": {
+     "ma": [
+      false,
+      "كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 4.29 فوق السعر)"
+     ],
+     "rsi": [
+      false,
+      "أدنى RSI 27 (الحالي 44)"
+     ],
+     "macd": [
+      false,
+      "سلبي — ما بدأ يتحسن"
+     ],
+     "support": [
+      true,
+      "منطقة 3.59–3.7 لمسها 6 مرات خلال 39 يوم"
+     ],
+     "retest": [
+      true,
+      "رجع للدعم وما انكسر (الاختبار 6)"
+     ],
+     "volume": [
+      false,
+      "آخر شمعة حمراء — فوليومها 56K مقابل متوسط شموع البيع 109K"
+     ],
+     "candle": [
+      false,
+      "آخر شمعة يومية مو انعكاس"
+     ],
+     "accum": [
+      false,
+      "قاع الاختبار الأخير 3.64 مو أعلى من اللي قبله 3.68، والشموع تتقلص"
+     ],
+     "pressure": [
+      true,
+      "هبط 74% من أعلى 90 يوم، والبيع ضعف"
+     ],
+     "red": [
+      true,
+      "ما فيه"
+     ],
+     "target": [
+      true,
+      "هدف 3.93 (+7.9%) أكبر من الخسارة −1.7%"
+     ]
+    }
+   },
+   "not_ready": [
+    "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 4.29 فوق السعر) (ص66/ص82/ص84/ص86)",
+    "RSI وصل 23–27: أدنى RSI 27 (الحالي 44) (ص65/ص86)",
+    "MACD يتحسن أو تقاطع: سلبي — ما بدأ يتحسن (ص85/ص86)",
+    "تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 3.64 مو أعلى من اللي قبله 3.68، والشموع تتقلص (ص12/ص13)"
+   ],
+   "ready_when": "اختبار منطقة 3.59–3.7 وفشل كسرها (أو سحب سيولة تحت 3.59 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (2.87–3.23، ص54)",
+   "flags": [
+    "شمعة ضخ/تصريف قبل 15 يوم (طار إلى 8.65 وأغلق 6.9 بفوليوم 177x)"
+   ],
+   "tags": [
+    "فلووت 0.37M 🔥 (ص8: أقل من 5M قوي وخطر)",
+    "Former Runner: صعد 507% من 2.72 (2026-06-24) إلى 16.5 (2026-07-07)",
+    "قيعان أعلى",
+    "فوليوم البيع يضعف"
    ]
   },
   {
@@ -7576,9 +8027,141 @@
    ]
   },
   {
+   "ticker": "RKTO",
+   "score": 6.0,
+   "price": 0.2504,
+   "ext_price": null,
+   "name": "Rocket One Inc. Common Stock",
+   "type": [
+    "طبي — الخبر يحرّكه",
+    "بعد ارتداد أول — ينتظر Retest",
+    "قاع نظيف"
+   ],
+   "setup_ar": "ارتكاز عند الدعم — بانتظار التأكيد",
+   "status": "WATCH",
+   "data": {
+    "float": null,
+    "shares": null,
+    "last_split": null,
+    "split": {},
+    "country_ar": "أمريكي",
+    "industry": "Biotechnology: Pharmaceutical Preparations",
+    "short_available": null,
+    "runner": {
+     "pct": 3.537036945054564,
+     "from": 0.5400000214576721,
+     "from_date": "2026-05-19",
+     "to": 2.450000047683716,
+     "to_date": "2026-06-02",
+     "is_runner": true
+    }
+   },
+   "news": [],
+   "levels": {
+    "demand_low": 0.24,
+    "demand_high": 0.2424,
+    "orders": [
+     0.2423,
+     0.2412,
+     0.24
+    ],
+    "critical": 0.24,
+    "stop": 0.2399,
+    "risk": 0.005252246026261227,
+    "wash_low": 0.204,
+    "wash_high": 0.216,
+    "wash_note": "10–15% تحت الدعم (ص54)",
+    "pivot": 0.23999999463558197,
+    "t1": 0.3294999897480011,
+    "t2": 0.34776666661103567
+   },
+   "p86": {
+    "frame": "يومي",
+    "bar_date": "2026-12-10",
+    "met": [
+     "ma",
+     "rsi",
+     "macd",
+     "support",
+     "retest",
+     "pressure",
+     "red",
+     "target"
+    ],
+    "miss": [
+     "accum",
+     "volume",
+     "candle"
+    ],
+    "checks": {
+     "ma": [
+      true,
+      "كان تحت المتوسطات الثلاثة خلال القاعدة، وبدأ يستعيدها: أغلق فوق MA20 0.3064"
+     ],
+     "rsi": [
+      true,
+      "أدنى RSI 16 (الحالي 44)"
+     ],
+     "macd": [
+      true,
+      "الهيستوجرام يتحسن"
+     ],
+     "support": [
+      true,
+      "منطقة 0.24–0.2424 لمسها 2 مرات خلال 10 يوم"
+     ],
+     "retest": [
+      true,
+      "رجع للدعم وما انكسر (الاختبار 2)"
+     ],
+     "volume": [
+      false,
+      "فوليومها 2560K مقابل متوسط شموع البيع 14019K"
+     ],
+     "candle": [
+      false,
+      "آخر شمعة بعيدة عن منطقة الدعم"
+     ],
+     "accum": [
+      false,
+      "قاع الاختبار الأخير 0.244 أعلى من اللي قبله 0.24، والشموع ما تقلصت"
+     ],
+     "pressure": [
+      true,
+      "هبط 65% من أعلى 90 يوم، والبيع ضعف"
+     ],
+     "red": [
+      true,
+      "ما فيه"
+     ],
+     "target": [
+      true,
+      "هدف 0.3295 (+36.6%) أكبر من الخسارة −0.5%"
+     ]
+    }
+   },
+   "not_ready": [
+    "تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 0.244 أعلى من اللي قبله 0.24، والشموع ما تقلصت (ص12/ص13)",
+    "فوليوم يتحسن مع الارتداد: فوليومها 2560K مقابل متوسط شموع البيع 14019K (ص85/ص86)",
+    "شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)",
+    "نزل اليوم إلى 0.2282 تحت الدعم الحرج 0.24 — يا سحب سيولة يا كسر: ينتظر إغلاق الشمعة (يومي/4 ساعات) فوق الدعم، والوقف يصير تحت قاع السحب (ص17)"
+   ],
+   "ready_when": "اختبار منطقة 0.24–0.2424 وفشل كسرها (أو سحب سيولة تحت 0.24 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.192–0.216، ص54)",
+   "flags": [
+    "الفلووت وعدد الأسهم غير معروفين — تحقق يدوياً قبل أي دخول (أسهم فيصل ≤8M)",
+    "سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)",
+    "سعر منخفض جداً — سبريد واسع"
+   ],
+   "tags": [
+    "Former Runner: صعد 354% من 0.54 (2026-05-19) إلى 2.45 (2026-06-02)",
+    "قيعان أعلى",
+    "قاع الفترة (قاع سنة)"
+   ]
+  },
+  {
    "ticker": "RKDA",
    "score": 6.0,
-   "price": 0.1698,
+   "price": 0.1659,
    "ext_price": null,
    "name": "Arcadia Biosciences, Inc.",
    "type": [
@@ -7723,7 +8306,7 @@
   {
    "ticker": "BBLG",
    "score": 6.0,
-   "price": 0.2602,
+   "price": 0.2605,
    "ext_price": null,
    "name": "Bone Biologics Corporation",
    "type": [
@@ -7856,7 +8439,7 @@
     "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.281 فوق السعر) (ص66/ص82/ص84/ص86)",
     "فوليوم يتحسن مع الارتداد: فوليومها 43K مقابل متوسط شموع البيع 134K (ص85/ص86)",
     "محفز أو هدف علوي: تحت مقاومة مباشرة 0.278 (+6.0%) والخسارة −10.8% (ص66/ص84/ص88)",
-    "السعر الآن 0.2602 تحت منطقة الطلبات 0.2611 — ينتظر استردادها (ص17، ص57)"
+    "السعر الآن 0.2605 تحت منطقة الطلبات 0.2611 — ينتظر استردادها (ص17، ص57)"
    ],
    "ready_when": "اختبار منطقة 0.261–0.2636 وفشل كسرها (أو سحب سيولة تحت 0.234 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.2088–0.2349، ص54)",
    "flags": [
@@ -7872,7 +8455,7 @@
   {
    "ticker": "MTEK",
    "score": 6.0,
-   "price": 0.2196,
+   "price": 0.2189,
    "ext_price": null,
    "name": "Maris-Tech Ltd.",
    "type": [
@@ -8015,7 +8598,7 @@
   {
    "ticker": "MTEN",
    "score": 6.0,
-   "price": 0.9504,
+   "price": 0.9751,
    "ext_price": null,
    "name": "Mingteng International Corporation Inc.",
    "type": [
@@ -8160,7 +8743,7 @@
   {
    "ticker": "INHD",
    "score": 6.0,
-   "price": 1.62,
+   "price": 1.6,
    "ext_price": null,
    "name": "Inno Holdings Inc.",
    "type": [
@@ -8307,150 +8890,6 @@
     "Former Runner: صعد 4194% من 1.01 (2026-05-28) إلى 43.37 (2026-06-08)",
     "فوليوم البيع يضعف",
     "قاع الفترة (قاع سنة)"
-   ]
-  },
-  {
-   "ticker": "BGDE",
-   "score": 6.0,
-   "price": 1.9274,
-   "ext_price": null,
-   "name": "Big Digital Energy, Inc.",
-   "type": [
-    "فلووت منخفض جداً"
-   ],
-   "setup_ar": "كسر الدعم — ينتظر الاسترداد (سحب سيولة أو فشل)",
-   "status": "WATCH",
-   "data": {
-    "float": 3675465,
-    "shares": 6419242,
-    "last_split": "عكسي 1:20 (2025-11-21)",
-    "split": {
-     "factor": "1:20",
-     "date": "2025-11-21",
-     "reverse": true,
-     "days": 385,
-     "recent": false
-    },
-    "country_ar": "أمريكي",
-    "industry": "Capital Markets",
-    "short_available": null,
-    "runner": {
-     "pct": 3.999999859753781,
-     "from": 1.7000000476837158,
-     "from_date": "2026-04-02",
-     "to": 8.5,
-     "to_date": "2026-04-27",
-     "is_runner": true
-    }
-   },
-   "news": [
-    [
-     "Nov 19, 2026",
-     "Mawson Infrastructure Group Inc. Announces CFO William Regan to Step Down Effective January 4, 2027"
-    ],
-    [
-     "Nov 6, 2026",
-     "Mawson Infrastructure Group Inc. Reports Q3 2026 Revenue of $8.7 million and Announces Hood County LOI"
-    ],
-    [
-     "Nov 6, 2026",
-     "Big Digital (BGDE) Q3 2026 Earnings Call Transcript"
-    ]
-   ],
-   "levels": {
-    "demand_low": 1.93,
-    "demand_high": 1.9493,
-    "orders": [
-     1.94,
-     1.94,
-     1.93
-    ],
-    "critical": 1.75,
-    "stop": 1.74,
-    "risk": 0.10154905335628221,
-    "wash_low": 1.7325,
-    "wash_high": 1.785,
-    "wash_note": "قاع سابق تحت الدعم",
-    "pivot": 1.9299999475479126,
-    "t1": 1.9900000095367432,
-    "t2": 2.3679999828338625
-   },
-   "p86": {
-    "frame": "يومي",
-    "bar_date": "2026-12-10",
-    "met": [
-     "rsi",
-     "macd",
-     "support",
-     "red"
-    ],
-    "miss": [
-     "ma",
-     "retest",
-     "accum",
-     "volume",
-     "candle",
-     "pressure",
-     "target"
-    ],
-    "checks": {
-     "ma": [
-      false,
-      "كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 2.37 فوق السعر)"
-     ],
-     "rsi": [
-      true,
-      "أدنى RSI 24 (الحالي 36)"
-     ],
-     "macd": [
-      true,
-      "الخط فوق الإشارة"
-     ],
-     "support": [
-      true,
-      "منطقة 1.93–1.95 لمسها 2 مرات خلال 11 يوم"
-     ],
-     "retest": [
-      false,
-      "آخر إغلاق تحت الدعم 1.93"
-     ],
-     "volume": [
-      false,
-      "آخر شمعة حمراء — فوليومها 85K مقابل متوسط شموع البيع 230K"
-     ],
-     "candle": [
-      false,
-      "آخر شمعة يومية أغلقت تحت الدعم"
-     ],
-     "accum": [
-      false,
-      "قاع الاختبار الأخير 1.75 مو أعلى من اللي قبله 1.93، والشموع ما تقلصت"
-     ],
-     "pressure": [
-      false,
-      "هبط 76% من أعلى 90 يوم، والبيع ما ضعف بعد"
-     ],
-     "red": [
-      true,
-      "ما فيه"
-     ],
-     "target": [
-      false,
-      "تحت مقاومة مباشرة 1.99 (+2.8%) والخسارة −10.2%"
-     ]
-    }
-   },
-   "not_ready": [
-    "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 2.37 فوق السعر) (ص66/ص82/ص84/ص86)",
-    "اختبار الدعم وفشل الكسر: آخر إغلاق تحت الدعم 1.93 (ص86/ص17)",
-    "تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 1.75 مو أعلى من اللي قبله 1.93، والشموع ما تقلصت (ص12/ص13)",
-    "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 85K مقابل متوسط شموع البيع 230K (ص85/ص86)"
-   ],
-   "ready_when": "اختبار منطقة 1.93–1.95 وفشل كسرها (أو سحب سيولة تحت 1.75 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.54–1.74، ص54)",
-   "flags": [],
-   "tags": [
-    "فلووت 3.68M 🔥 (ص8: أقل من 5M قوي وخطر)",
-    "Former Runner: صعد 400% من 1.7 (2026-04-02) إلى 8.5 (2026-04-27)"
    ]
   },
   {
@@ -8605,9 +9044,153 @@
    ]
   },
   {
+   "ticker": "BGDE",
+   "score": 6.0,
+   "price": 1.87,
+   "ext_price": null,
+   "name": "Big Digital Energy, Inc.",
+   "type": [
+    "فلووت منخفض جداً"
+   ],
+   "setup_ar": "كسر الدعم — ينتظر الاسترداد (سحب سيولة أو فشل)",
+   "status": "WATCH",
+   "data": {
+    "float": 3675465,
+    "shares": 6419242,
+    "last_split": "عكسي 1:20 (2025-11-21)",
+    "split": {
+     "factor": "1:20",
+     "date": "2025-11-21",
+     "reverse": true,
+     "days": 385,
+     "recent": false
+    },
+    "country_ar": "أمريكي",
+    "industry": "Capital Markets",
+    "short_available": null,
+    "runner": {
+     "pct": 3.999999859753781,
+     "from": 1.7000000476837158,
+     "from_date": "2026-04-02",
+     "to": 8.5,
+     "to_date": "2026-04-27",
+     "is_runner": true
+    }
+   },
+   "news": [
+    [
+     "Nov 19, 2026",
+     "Mawson Infrastructure Group Inc. Announces CFO William Regan to Step Down Effective January 4, 2027"
+    ],
+    [
+     "Nov 6, 2026",
+     "Mawson Infrastructure Group Inc. Reports Q3 2026 Revenue of $8.7 million and Announces Hood County LOI"
+    ],
+    [
+     "Nov 6, 2026",
+     "Big Digital (BGDE) Q3 2026 Earnings Call Transcript"
+    ]
+   ],
+   "levels": {
+    "demand_low": 1.93,
+    "demand_high": 1.9493,
+    "orders": [
+     1.94,
+     1.94,
+     1.93
+    ],
+    "critical": 1.75,
+    "stop": 1.74,
+    "risk": 0.10154905335628221,
+    "wash_low": 1.7325,
+    "wash_high": 1.785,
+    "wash_note": "قاع سابق تحت الدعم",
+    "pivot": 1.9299999475479126,
+    "t1": 1.9900000095367432,
+    "t2": 2.3679999828338625
+   },
+   "p86": {
+    "frame": "يومي",
+    "bar_date": "2026-12-10",
+    "met": [
+     "rsi",
+     "macd",
+     "support",
+     "red"
+    ],
+    "miss": [
+     "ma",
+     "retest",
+     "accum",
+     "volume",
+     "candle",
+     "pressure",
+     "target"
+    ],
+    "checks": {
+     "ma": [
+      false,
+      "كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 2.37 فوق السعر)"
+     ],
+     "rsi": [
+      true,
+      "أدنى RSI 24 (الحالي 36)"
+     ],
+     "macd": [
+      true,
+      "الخط فوق الإشارة"
+     ],
+     "support": [
+      true,
+      "منطقة 1.93–1.95 لمسها 2 مرات خلال 11 يوم"
+     ],
+     "retest": [
+      false,
+      "آخر إغلاق تحت الدعم 1.93"
+     ],
+     "volume": [
+      false,
+      "آخر شمعة حمراء — فوليومها 85K مقابل متوسط شموع البيع 230K"
+     ],
+     "candle": [
+      false,
+      "آخر شمعة يومية أغلقت تحت الدعم"
+     ],
+     "accum": [
+      false,
+      "قاع الاختبار الأخير 1.75 مو أعلى من اللي قبله 1.93، والشموع ما تقلصت"
+     ],
+     "pressure": [
+      false,
+      "هبط 76% من أعلى 90 يوم، والبيع ما ضعف بعد"
+     ],
+     "red": [
+      true,
+      "ما فيه"
+     ],
+     "target": [
+      false,
+      "تحت مقاومة مباشرة 1.99 (+2.8%) والخسارة −10.2%"
+     ]
+    }
+   },
+   "not_ready": [
+    "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 2.37 فوق السعر) (ص66/ص82/ص84/ص86)",
+    "اختبار الدعم وفشل الكسر: آخر إغلاق تحت الدعم 1.93 (ص86/ص17)",
+    "تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 1.75 مو أعلى من اللي قبله 1.93، والشموع ما تقلصت (ص12/ص13)",
+    "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 85K مقابل متوسط شموع البيع 230K (ص85/ص86)"
+   ],
+   "ready_when": "اختبار منطقة 1.93–1.95 وفشل كسرها (أو سحب سيولة تحت 1.75 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.54–1.74، ص54)",
+   "flags": [],
+   "tags": [
+    "فلووت 3.68M 🔥 (ص8: أقل من 5M قوي وخطر)",
+    "Former Runner: صعد 400% من 1.7 (2026-04-02) إلى 8.5 (2026-04-27)"
+   ]
+  },
+  {
    "ticker": "CVKD",
    "score": 6.0,
-   "price": 1.925,
+   "price": 1.92,
    "ext_price": null,
    "name": "Cadrenal Therapeutics, Inc.",
    "type": [
@@ -8757,7 +9340,7 @@
   {
    "ticker": "WKHS",
    "score": 5.5,
-   "price": 2.41,
+   "price": 2.4363,
    "ext_price": null,
    "name": "Workhorse Group, Inc.",
    "type": [
@@ -8907,7 +9490,7 @@
   {
    "ticker": "PRFX",
    "score": 5.5,
-   "price": 1.17,
+   "price": 1.15,
    "ext_price": null,
    "name": "PRF Technologies Ltd.",
    "type": [
@@ -9058,7 +9641,7 @@
   {
    "ticker": "QCLS",
    "score": 5.5,
-   "price": 0.3034,
+   "price": 0.3066,
    "ext_price": null,
    "name": "Q/C Technologies, Inc.",
    "type": [
@@ -9209,7 +9792,7 @@
   {
    "ticker": "ZNB",
    "score": 5.5,
-   "price": 0.1948,
+   "price": 0.1934,
    "ext_price": null,
    "name": "Zeta Network Group",
    "type": [
@@ -9316,7 +9899,7 @@
      ],
      "volume": [
       false,
-      "آخر شمعة حمراء — فوليومها 436K مقابل متوسط شموع البيع 1600K"
+      "آخر شمعة حمراء — فوليومها 461K مقابل متوسط شموع البيع 1600K"
      ],
      "candle": [
       false,
@@ -9344,7 +9927,7 @@
     "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.3565 فوق السعر) (ص66/ص82/ص84/ص86)",
     "اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)",
     "تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع تتقلص (ص12/ص13)",
-    "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 436K مقابل متوسط شموع البيع 1600K (ص85/ص86)"
+    "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 461K مقابل متوسط شموع البيع 1600K (ص85/ص86)"
    ],
    "ready_when": "اختبار منطقة 0.19–0.1919 وفشل كسرها (أو سحب سيولة تحت 0.19 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.152–0.171، ص54)",
    "flags": [
@@ -9362,7 +9945,7 @@
   {
    "ticker": "DAIC",
    "score": 5.5,
-   "price": 0.3707,
+   "price": 0.3751,
    "ext_price": null,
    "name": "CID HoldCo, Inc.",
    "type": [
@@ -9513,7 +10096,7 @@
   {
    "ticker": "BIRD",
    "score": 5.5,
-   "price": 0.9311,
+   "price": 0.9151,
    "ext_price": null,
    "name": "Smartbird, Inc",
    "type": [
@@ -9713,7 +10296,7 @@
     "wash_high": 0.2499,
     "wash_note": "قاع سابق تحت الدعم",
     "pivot": 0.2549999952316284,
-    "t1": 0.2986010015010834,
+    "t1": 0.2994000017642975,
     "t2": 0.3100000023841858
    },
    "p86": {
@@ -9777,7 +10360,7 @@
      ],
      "target": [
       true,
-      "هدف 0.2986 (+16.5%) أكبر من الخسارة −13.8%"
+      "هدف 0.2994 (+16.8%) أكبر من الخسارة −13.8%"
      ]
     }
    },
@@ -9800,7 +10383,7 @@
   {
    "ticker": "MYSE",
    "score": 5.0,
-   "price": 0.6863,
+   "price": 0.666,
    "ext_price": null,
    "name": "Myseum.AI, Inc.",
    "type": [
@@ -9905,7 +10488,7 @@
      ],
      "volume": [
       false,
-      "آخر شمعة حمراء — فوليومها 1999K مقابل متوسط شموع البيع 759K"
+      "آخر شمعة حمراء — فوليومها 2169K مقابل متوسط شموع البيع 759K"
      ],
      "candle": [
       false,
@@ -9931,7 +10514,7 @@
    },
    "not_ready": [
     "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.8888 فوق السعر) (ص66/ص82/ص84/ص86)",
-    "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 1999K مقابل متوسط شموع البيع 759K (ص85/ص86)",
+    "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 2169K مقابل متوسط شموع البيع 759K (ص85/ص86)",
     "شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)",
     "توه مدبل (من 0.64 إلى 1.59) — «فيه خطوره… غير امن الان» (ص59)"
    ],
@@ -9947,7 +10530,7 @@
   {
    "ticker": "ICCM",
    "score": 5.0,
-   "price": 0.775,
+   "price": 0.787,
    "ext_price": null,
    "name": "IceCure Medical Ltd",
    "type": [
@@ -10055,7 +10638,7 @@
      ],
      "volume": [
       false,
-      "آخر شمعة حمراء — فوليومها 77759K مقابل متوسط شموع البيع 281K"
+      "آخر شمعة حمراء — فوليومها 77997K مقابل متوسط شموع البيع 281K"
      ],
      "candle": [
       false,
@@ -10081,7 +10664,7 @@
    },
    "not_ready": [
     "تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 0.97 أعلى من اللي قبله 0.65، والشموع ما تقلصت (ص12/ص13)",
-    "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 77759K مقابل متوسط شموع البيع 281K (ص85/ص86)",
+    "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 77997K مقابل متوسط شموع البيع 281K (ص85/ص86)",
     "شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)",
     "توه مدبل (من 0.72 إلى 1.53) — «فيه خطوره… غير امن الان» (ص59)"
    ],
@@ -10089,7 +10672,7 @@
    "flags": [
     "توه مدبل: من 0.72 إلى 1.53",
     "شمعة ضخ/تصريف حديثة (سلوك قروبات وهم)",
-    "شمعة ضخ/تصريف قبل 0 يوم (طار إلى 1.85 وأغلق 1.06 بفوليوم 750x)",
+    "شمعة ضخ/تصريف قبل 0 يوم (طار إلى 1.85 وأغلق 1.06 بفوليوم 752x)",
     "اختراق وهمي سابق (Bull Trap — ص19، ص57)"
    ],
    "tags": [
@@ -10102,7 +10685,7 @@
   {
    "ticker": "USEA",
    "score": 5.0,
-   "price": 3.2801,
+   "price": 3.27,
    "ext_price": null,
    "name": "United Maritime Corporation",
    "type": [
@@ -10238,7 +10821,7 @@
   {
    "ticker": "FLWS",
    "score": 5.0,
-   "price": 1.3821,
+   "price": 1.375,
    "ext_price": null,
    "name": "1-800-FLOWERS.COM, Inc.",
    "type": [
@@ -10376,7 +10959,7 @@
   {
    "ticker": "ACET",
    "score": 5.0,
-   "price": 2.11,
+   "price": 2.1124,
    "ext_price": null,
    "name": "Adicet Bio, Inc.",
    "type": [
@@ -10666,9 +11249,149 @@
    ]
   },
   {
+   "ticker": "NOMA",
+   "score": 4.5,
+   "price": 1.3014,
+   "ext_price": null,
+   "name": "Nomadar Corp.",
+   "type": [
+    "بعد ارتداد أول — ينتظر Retest"
+   ],
+   "setup_ar": "سحب سيولة ثم استرداد الدعم",
+   "status": "WATCH",
+   "data": {
+    "float": 6425531,
+    "shares": 15754868,
+    "last_split": null,
+    "split": {},
+    "country_ar": "أمريكي",
+    "industry": "Leisure",
+    "short_available": null,
+    "runner": {
+     "pct": 1.3815461341073316,
+     "from": 0.8019999861717224,
+     "from_date": "2026-11-13",
+     "to": 1.909999966621399,
+     "to_date": "2026-11-16",
+     "is_runner": true
+    }
+   },
+   "news": [
+    [
+     "Dec 11, 2026",
+     "Friday's Biotech And Healthcare Stock Movers: SCLX +30%, XTLB +29%, ALMS +23%, ARTV +17%, COSM +14%"
+    ],
+    [
+     "Dec 11, 2026",
+     "Stocks Rebound Higher as Oil Prices Plunge"
+    ],
+    [
+     "Dec 11, 2026",
+     "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears"
+    ]
+   ],
+   "levels": {
+    "demand_low": 1.305,
+    "demand_high": 1.318,
+    "orders": [
+     1.31,
+     1.31,
+     1.31
+    ],
+    "critical": 0.802,
+    "stop": 0.8019,
+    "risk": 0.3878625954198474,
+    "wash_low": 1.2474,
+    "wash_high": 1.2852,
+    "wash_note": "قاع سابق تحت الدعم",
+    "pivot": 1.3049999475479126,
+    "t1": 1.4184200000762939,
+    "t2": 1.5
+   },
+   "p86": {
+    "frame": "يومي",
+    "bar_date": "2026-12-10",
+    "met": [
+     "ma",
+     "rsi",
+     "macd",
+     "support",
+     "accum",
+     "pressure",
+     "red"
+    ],
+    "miss": [
+     "retest",
+     "volume",
+     "candle",
+     "target"
+    ],
+    "checks": {
+     "ma": [
+      true,
+      "كان تحت المتوسطات الثلاثة خلال القاعدة، وبدأ يستعيدها: أغلق فوق MA20 1.25"
+     ],
+     "rsi": [
+      true,
+      "أدنى RSI 26 (الحالي 52)"
+     ],
+     "macd": [
+      true,
+      "الخط فوق الإشارة"
+     ],
+     "support": [
+      true,
+      "منطقة 1.3–1.32 لمسها 1 مرات خلال 24 يوم"
+     ],
+     "retest": [
+      false,
+      "كسر الدعم 1.3 وبقي تحته (ص17: ليس سحب سيولة بل ضعف)"
+     ],
+     "volume": [
+      false,
+      "فوليومها 23K مقابل متوسط شموع البيع 36K"
+     ],
+     "candle": [
+      false,
+      "آخر شمعة بعيدة عن منطقة الدعم"
+     ],
+     "accum": [
+      true,
+      "لا ينطبق — سحب سيولة نوع سلوك ثاني غير التجميع (ص9)"
+     ],
+     "pressure": [
+      true,
+      "هبط 59% من أعلى 90 يوم، والبيع ضعف"
+     ],
+     "red": [
+      true,
+      "ما فيه"
+     ],
+     "target": [
+      false,
+      "تحت مقاومة مباشرة 1.42 (+8.3%) والخسارة −38.8%"
+     ]
+    }
+   },
+   "not_ready": [
+    "اختبار الدعم وفشل الكسر: كسر الدعم 1.3 وبقي تحته (ص17: ليس سحب سيولة بل ضعف) (ص86/ص17)",
+    "فوليوم يتحسن مع الارتداد: فوليومها 23K مقابل متوسط شموع البيع 36K (ص85/ص86)",
+    "شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)",
+    "محفز أو هدف علوي: تحت مقاومة مباشرة 1.42 (+8.3%) والخسارة −38.8% (ص66/ص84/ص88)"
+   ],
+   "ready_when": "اختبار منطقة 1.3–1.32 وفشل كسرها (أو سحب سيولة تحت 0.802 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.04–1.17، ص54)",
+   "flags": [
+    "شمعة ضخ/تصريف قبل 17 يوم (طار إلى 1.91 وأغلق 1.03 بفوليوم 1460x)"
+   ],
+   "tags": [
+    "Former Runner: صعد 138% من 0.802 (2026-11-13) إلى 1.91 (2026-11-16)",
+    "قيعان أعلى"
+   ]
+  },
+  {
    "ticker": "BRFH",
    "score": 4.5,
-   "price": 0.5801,
+   "price": 0.6298,
    "ext_price": null,
    "name": "Barfresh Food Group, Inc.",
    "type": [
@@ -10812,149 +11535,9 @@
    ]
   },
   {
-   "ticker": "NOMA",
-   "score": 4.5,
-   "price": 1.4,
-   "ext_price": null,
-   "name": "Nomadar Corp.",
-   "type": [
-    "بعد ارتداد أول — ينتظر Retest"
-   ],
-   "setup_ar": "سحب سيولة ثم استرداد الدعم",
-   "status": "WATCH",
-   "data": {
-    "float": 6425531,
-    "shares": 15754868,
-    "last_split": null,
-    "split": {},
-    "country_ar": "أمريكي",
-    "industry": "Leisure",
-    "short_available": null,
-    "runner": {
-     "pct": 1.3815461341073316,
-     "from": 0.8019999861717224,
-     "from_date": "2026-11-13",
-     "to": 1.909999966621399,
-     "to_date": "2026-11-16",
-     "is_runner": true
-    }
-   },
-   "news": [
-    [
-     "Dec 11, 2026",
-     "Friday's Biotech And Healthcare Stock Movers: SCLX +30%, XTLB +29%, ALMS +23%, ARTV +17%, COSM +14%"
-    ],
-    [
-     "Dec 11, 2026",
-     "Stocks Rebound Higher as Oil Prices Plunge"
-    ],
-    [
-     "Dec 11, 2026",
-     "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears"
-    ]
-   ],
-   "levels": {
-    "demand_low": 1.305,
-    "demand_high": 1.318,
-    "orders": [
-     1.31,
-     1.31,
-     1.31
-    ],
-    "critical": 0.802,
-    "stop": 0.8019,
-    "risk": 0.3878625954198474,
-    "wash_low": 1.0276,
-    "wash_high": 1.0588,
-    "wash_note": "قاع سابق تحت الدعم",
-    "pivot": 1.3049999475479126,
-    "t1": 1.4184200000762939,
-    "t2": 1.5
-   },
-   "p86": {
-    "frame": "يومي",
-    "bar_date": "2026-12-10",
-    "met": [
-     "ma",
-     "rsi",
-     "macd",
-     "support",
-     "accum",
-     "pressure",
-     "red"
-    ],
-    "miss": [
-     "retest",
-     "volume",
-     "candle",
-     "target"
-    ],
-    "checks": {
-     "ma": [
-      true,
-      "كان تحت المتوسطات الثلاثة خلال القاعدة، وبدأ يستعيدها: أغلق فوق MA20 1.25"
-     ],
-     "rsi": [
-      true,
-      "أدنى RSI 26 (الحالي 52)"
-     ],
-     "macd": [
-      true,
-      "الخط فوق الإشارة"
-     ],
-     "support": [
-      true,
-      "منطقة 1.3–1.32 لمسها 1 مرات خلال 24 يوم"
-     ],
-     "retest": [
-      false,
-      "كسر الدعم 1.3 وبقي تحته (ص17: ليس سحب سيولة بل ضعف)"
-     ],
-     "volume": [
-      false,
-      "فوليومها 23K مقابل متوسط شموع البيع 36K"
-     ],
-     "candle": [
-      false,
-      "آخر شمعة بعيدة عن منطقة الدعم"
-     ],
-     "accum": [
-      true,
-      "لا ينطبق — سحب سيولة نوع سلوك ثاني غير التجميع (ص9)"
-     ],
-     "pressure": [
-      true,
-      "هبط 59% من أعلى 90 يوم، والبيع ضعف"
-     ],
-     "red": [
-      true,
-      "ما فيه"
-     ],
-     "target": [
-      false,
-      "تحت مقاومة مباشرة 1.42 (+8.3%) والخسارة −38.8%"
-     ]
-    }
-   },
-   "not_ready": [
-    "اختبار الدعم وفشل الكسر: كسر الدعم 1.3 وبقي تحته (ص17: ليس سحب سيولة بل ضعف) (ص86/ص17)",
-    "فوليوم يتحسن مع الارتداد: فوليومها 23K مقابل متوسط شموع البيع 36K (ص85/ص86)",
-    "شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)",
-    "محفز أو هدف علوي: تحت مقاومة مباشرة 1.42 (+8.3%) والخسارة −38.8% (ص66/ص84/ص88)"
-   ],
-   "ready_when": "اختبار منطقة 1.3–1.32 وفشل كسرها (أو سحب سيولة تحت 0.802 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.04–1.17، ص54)",
-   "flags": [
-    "شمعة ضخ/تصريف قبل 17 يوم (طار إلى 1.91 وأغلق 1.03 بفوليوم 1460x)"
-   ],
-   "tags": [
-    "Former Runner: صعد 138% من 0.802 (2026-11-13) إلى 1.91 (2026-11-16)",
-    "قيعان أعلى"
-   ]
-  },
-  {
    "ticker": "ZYN",
    "score": 4.5,
-   "price": 0.28,
+   "price": 0.2694,
    "ext_price": null,
    "name": "PTL Limited",
    "type": [
@@ -11052,7 +11635,7 @@
      ],
      "volume": [
       false,
-      "فوليومها 2652K مقابل متوسط شموع البيع 6271K"
+      "فوليومها 2682K مقابل متوسط شموع البيع 6271K"
      ],
      "candle": [
       false,
@@ -11079,7 +11662,7 @@
    "not_ready": [
     "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 5.21 فوق السعر) (ص66/ص82/ص84/ص86)",
     "دعم/قاع واضح: منطقة 0.234–0.2363 لمسها 2 مرات خلال 4 يوم — ما تكوّنت قاعدة بعد (أقل من أسبوع) (ص86)",
-    "فوليوم يتحسن مع الارتداد: فوليومها 2652K مقابل متوسط شموع البيع 6271K (ص85/ص86)",
+    "فوليوم يتحسن مع الارتداد: فوليومها 2682K مقابل متوسط شموع البيع 6271K (ص85/ص86)",
     "شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)"
    ],
    "ready_when": "اختبار منطقة 0.234–0.2363 وفشل كسرها (أو سحب سيولة تحت 0.234 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.1872–0.2106، ص54)",
@@ -11095,9 +11678,159 @@
    ]
   },
   {
+   "ticker": "SVRE",
+   "score": 4.5,
+   "price": 0.667,
+   "ext_price": null,
+   "name": "SaverOne 2014 Ltd.",
+   "type": [
+    "فلووت منخفض جداً"
+   ],
+   "setup_ar": "ارتكاز عند الدعم — بانتظار التأكيد",
+   "status": "WATCH",
+   "data": {
+    "float": 607869,
+    "shares": 2499835,
+    "last_split": "عكسي 1:4 (2026-02-25)",
+    "split": {
+     "factor": "1:4",
+     "date": "2026-02-25",
+     "reverse": true,
+     "days": 289,
+     "recent": false,
+     "open_after": 2.569999933242798,
+     "high_after": 6.300000190734863
+    },
+    "country_ar": "إسرائيلي",
+    "industry": "Scientific & Technical Instruments",
+    "short_available": null,
+    "runner": {
+     "pct": 3.184210666659138,
+     "from": 0.3799999952316284,
+     "from_date": "2026-11-17",
+     "to": 1.590000033378601,
+     "to_date": "2026-11-25",
+     "is_runner": true
+    }
+   },
+   "news": [
+    [
+     "Nov 27, 2026",
+     "Weekly Buzz: RDNT, COGT Win FDA Nod; SNY Buys INSM; GSK, DWTX Hit Goals; RCUS Halts Phase 3 Trial"
+    ],
+    [
+     "Nov 25, 2026",
+     "SaverOne Signs Preliminary Deal To Acquire Pain Treatment Developer Drew Therapeutics; Shares Rise"
+    ],
+    [
+     "Jun 18, 2025",
+     "SaverOne 2014 Ltd. Secures 14th Patent for Innovative Mobile Device Detection Technology in Vehicles"
+    ]
+   ],
+   "levels": {
+    "demand_low": 0.818,
+    "demand_high": 0.8262,
+    "orders": [
+     0.8261,
+     0.8221,
+     0.8181
+    ],
+    "critical": 0.818,
+    "stop": 0.8179,
+    "risk": 0.005108867534363463,
+    "wash_low": 0.6953,
+    "wash_high": 0.7362,
+    "wash_note": "10–15% تحت الدعم (ص54)",
+    "pivot": 0.8180000185966492,
+    "t1": 0.8950500041246414,
+    "t2": 0.9940000176429749
+   },
+   "p86": {
+    "frame": "يومي",
+    "bar_date": "2026-12-10",
+    "met": [
+     "macd",
+     "support",
+     "retest",
+     "accum",
+     "pressure",
+     "red",
+     "target"
+    ],
+    "miss": [
+     "ma",
+     "rsi",
+     "volume",
+     "candle"
+    ],
+    "checks": {
+     "ma": [
+      false,
+      "كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.8951 فوق السعر)"
+     ],
+     "rsi": [
+      false,
+      "أدنى RSI 27 (الحالي 46)"
+     ],
+     "macd": [
+      true,
+      "الخط فوق الإشارة"
+     ],
+     "support": [
+      true,
+      "منطقة 0.818–0.8262 لمسها 2 مرات خلال 30 يوم"
+     ],
+     "retest": [
+      true,
+      "رجع للدعم وما انكسر (الاختبار 2)"
+     ],
+     "volume": [
+      false,
+      "آخر شمعة حمراء — فوليومها 33K مقابل متوسط شموع البيع 288K"
+     ],
+     "candle": [
+      false,
+      "آخر شمعة بعيدة عن منطقة الدعم"
+     ],
+     "accum": [
+      true,
+      "قاع الاختبار الأخير 0.818 أعلى من اللي قبله 0.38، والشموع تتقلص"
+     ],
+     "pressure": [
+      true,
+      "هبط 78% من أعلى 90 يوم، والبيع ضعف"
+     ],
+     "red": [
+      true,
+      "ما فيه"
+     ],
+     "target": [
+      true,
+      "هدف 0.8951 (+8.9%) أكبر من الخسارة −0.5%"
+     ]
+    }
+   },
+   "not_ready": [
+    "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.8951 فوق السعر) (ص66/ص82/ص84/ص86)",
+    "RSI وصل 23–27: أدنى RSI 27 (الحالي 46) (ص65/ص86)",
+    "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 33K مقابل متوسط شموع البيع 288K (ص85/ص86)",
+    "شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)"
+   ],
+   "ready_when": "اختبار منطقة 0.818–0.8262 وفشل كسرها (أو سحب سيولة تحت 0.818 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.6544–0.7362، ص54)",
+   "flags": [
+    "توه مدبل: من 0.38 إلى 1.26",
+    "شمعة ضخ/تصريف قبل 15 يوم (طار إلى 1.15 وأغلق 0.865 بفوليوم 2327x)"
+   ],
+   "tags": [
+    "فلووت 0.61M 🔥 (ص8: أقل من 5M قوي وخطر)",
+    "Former Runner: صعد 318% من 0.38 (2026-11-17) إلى 1.59 (2026-11-25)",
+    "فوليوم البيع يضعف"
+   ]
+  },
+  {
    "ticker": "GIPR",
    "score": 4.5,
-   "price": 0.1771,
+   "price": 0.1783,
    "ext_price": null,
    "name": "Generation Income Properties, Inc.",
    "type": [
@@ -11203,7 +11936,7 @@
      ],
      "volume": [
       false,
-      "آخر شمعة حمراء — فوليومها 847K مقابل متوسط شموع البيع 1018K"
+      "آخر شمعة حمراء — فوليومها 925K مقابل متوسط شموع البيع 1018K"
      ],
      "candle": [
       true,
@@ -11231,7 +11964,7 @@
     "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.2107 فوق السعر) (ص66/ص82/ص84/ص86)",
     "RSI وصل 23–27: أدنى RSI 32 (الحالي 39) (ص65/ص86)",
     "تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 0.125 مو أعلى من اللي قبله 0.176، والشموع تتقلص (ص12/ص13)",
-    "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 847K مقابل متوسط شموع البيع 1018K (ص85/ص86)"
+    "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 925K مقابل متوسط شموع البيع 1018K (ص85/ص86)"
    ],
    "ready_when": "اختبار منطقة 0.176–0.1778 وفشل كسرها (أو سحب سيولة تحت 0.125 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.1408–0.1584، ص54)",
    "flags": [
@@ -11246,9 +11979,153 @@
    ]
   },
   {
+   "ticker": "AGMB",
+   "score": 4.5,
+   "price": 4.98,
+   "ext_price": null,
+   "name": "AgomAb Therapeutics NV American Depositary Shares",
+   "type": [
+    "طبي — الخبر يحرّكه",
+    "قاع نظيف"
+   ],
+   "setup_ar": "كسر الدعم — ينتظر الاسترداد (سحب سيولة أو فشل)",
+   "status": "WATCH",
+   "data": {
+    "float": null,
+    "shares": null,
+    "last_split": null,
+    "split": {},
+    "country_ar": "Belgium",
+    "industry": "Biotechnology: Biological Products (No Diagnostic Substances)",
+    "short_available": null,
+    "runner": {
+     "pct": 1.0365713936941963,
+     "from": 8.75,
+     "from_date": "2026-06-08",
+     "to": 17.81999969482422,
+     "to_date": "2026-06-29",
+     "is_runner": true
+    }
+   },
+   "news": [
+    [
+     "Dec 3, 2026",
+     "AgomAb Publishes Data Characterizing Ontunisertib For Crohn's Fibrosis; Phase 2b Trial Continues"
+    ],
+    [
+     "Oct 23, 2026",
+     "Friday 10/23 Insider Buying Report: CLF, AGMB"
+    ],
+    [
+     "Oct 14, 2026",
+     "Agomab Doses First Patient In Phase 2b Ontunisertib Trial For Crohn's Disease"
+    ]
+   ],
+   "levels": {
+    "demand_low": 5.39,
+    "demand_high": 5.4439,
+    "orders": [
+     5.44,
+     5.42,
+     5.39
+    ],
+    "critical": 5.06,
+    "stop": 5.05,
+    "risk": 0.06769230769230777,
+    "wash_low": 4.5815,
+    "wash_high": 4.851,
+    "wash_note": "10–15% تحت الدعم (ص54)",
+    "pivot": 5.389999866485596,
+    "t1": 5.809999942779541,
+    "t2": 6.155000042915344
+   },
+   "p86": {
+    "frame": "يومي",
+    "bar_date": "2026-12-10",
+    "met": [
+     "rsi",
+     "support",
+     "pressure",
+     "red",
+     "target"
+    ],
+    "miss": [
+     "ma",
+     "macd",
+     "retest",
+     "accum",
+     "volume",
+     "candle"
+    ],
+    "checks": {
+     "ma": [
+      false,
+      "كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 6.16 فوق السعر)"
+     ],
+     "rsi": [
+      true,
+      "أدنى RSI 23 (الحالي 32)"
+     ],
+     "macd": [
+      false,
+      "سلبي — ما بدأ يتحسن"
+     ],
+     "support": [
+      true,
+      "منطقة 5.39–5.44 لمسها 3 مرات خلال 13 يوم"
+     ],
+     "retest": [
+      false,
+      "آخر إغلاق تحت الدعم 5.39"
+     ],
+     "volume": [
+      false,
+      "آخر شمعة حمراء — فوليومها 104K مقابل متوسط شموع البيع 82K"
+     ],
+     "candle": [
+      false,
+      "آخر شمعة يومية أغلقت تحت الدعم"
+     ],
+     "accum": [
+      false,
+      "قاع الاختبار الأخير 5.06 مو أعلى من اللي قبله 5.48، والشموع ما تقلصت"
+     ],
+     "pressure": [
+      true,
+      "هبط 69% من أعلى 90 يوم، والبيع ضعف"
+     ],
+     "red": [
+      true,
+      "ما فيه"
+     ],
+     "target": [
+      true,
+      "هدف 5.81 (+7.3%) أكبر من الخسارة −6.8%"
+     ]
+    }
+   },
+   "not_ready": [
+    "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 6.16 فوق السعر) (ص66/ص82/ص84/ص86)",
+    "MACD يتحسن أو تقاطع: سلبي — ما بدأ يتحسن (ص85/ص86)",
+    "اختبار الدعم وفشل الكسر: آخر إغلاق تحت الدعم 5.39 (ص86/ص17)",
+    "تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 5.06 مو أعلى من اللي قبله 5.48، والشموع ما تقلصت (ص12/ص13)"
+   ],
+   "ready_when": "اختبار منطقة 5.39–5.44 وفشل كسرها (أو سحب سيولة تحت 5.06 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (4.31–4.85، ص54)",
+   "flags": [
+    "الفلووت وعدد الأسهم غير معروفين — تحقق يدوياً قبل أي دخول (أسهم فيصل ≤8M)",
+    "سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)"
+   ],
+   "tags": [
+    "Former Runner: صعد 104% من 8.75 (2026-06-08) إلى 17.82 (2026-06-29)",
+    "قيعان أعلى",
+    "فوليوم البيع يضعف",
+    "قاع الفترة (قاع سنة)"
+   ]
+  },
+  {
    "ticker": "BNKK",
    "score": 4.0,
-   "price": 0.9523,
+   "price": 0.96,
    "ext_price": null,
    "name": "Bonk, Inc.",
    "type": [
@@ -11397,7 +12274,7 @@
   {
    "ticker": "EHGO",
    "score": 4.0,
-   "price": 2.28,
+   "price": 2.3002,
    "ext_price": null,
    "name": "Eshallgo International Inc.",
    "type": [
@@ -11546,7 +12423,7 @@
   {
    "ticker": "AIXI",
    "score": 4.0,
-   "price": 1.65,
+   "price": 1.6599,
    "ext_price": null,
    "name": "Xiao-I Corporation",
    "type": [
@@ -11699,7 +12576,7 @@
   {
    "ticker": "BGLC",
    "score": 4.0,
-   "price": 0.5776,
+   "price": 0.5524,
    "ext_price": null,
    "name": "BioNexus Gene Lab Corp.",
    "type": [
@@ -11850,7 +12727,7 @@
   {
    "ticker": "GIXI",
    "score": 3.5,
-   "price": 3.065,
+   "price": 2.97,
    "ext_price": null,
    "name": "Gix Internet Ltd.",
    "type": [
@@ -11997,7 +12874,7 @@
   {
    "ticker": "ECOR",
    "score": 3.5,
-   "price": 4.07,
+   "price": 4.0,
    "ext_price": null,
    "name": "electroCore, Inc.",
    "type": [
@@ -12144,7 +13021,7 @@
   {
    "ticker": "TAOX",
    "score": 3.5,
-   "price": 1.595,
+   "price": 1.58,
    "ext_price": null,
    "name": "TAO Synergies Inc.",
    "type": [
@@ -12278,161 +13155,9 @@
    "tags": []
   },
   {
-   "ticker": "RDHL",
-   "score": 3.0,
-   "price": 0.434,
-   "ext_price": null,
-   "name": "RedHill Biopharma Ltd.",
-   "type": [
-    "طبي — الخبر يحرّكه",
-    "بعد ارتداد أول — ينتظر Retest",
-    "فلووت منخفض جداً"
-   ],
-   "setup_ar": "سحب سيولة ثم استرداد الدعم",
-   "status": "WATCH",
-   "data": {
-    "float": 4201118,
-    "shares": 8887684,
-    "last_split": "عكسي 1:25 (2024-08-20)",
-    "split": {
-     "factor": "1:25",
-     "date": "2024-08-20",
-     "reverse": true,
-     "days": 843,
-     "recent": false
-    },
-    "country_ar": "إسرائيلي",
-    "industry": "Drug Manufacturers - Specialty & Generic",
-    "short_available": null,
-    "runner": {
-     "pct": 1.8070176209108992,
-     "from": 0.5699999928474426,
-     "from_date": "2026-08-18",
-     "to": 1.600000023841858,
-     "to_date": "2026-08-31",
-     "is_runner": true
-    }
-   },
-   "news": [
-    [
-     "Dec 7, 2026",
-     "RedHill Biopharma Terminates All Existing Equity-based Financing Facilities"
-    ],
-    [
-     "Dec 7, 2026",
-     "RedHill Biopharma Terminates All Current Equity-Based Financing Facilities; Reports Cash of Approximately $10.3 Million"
-    ],
-    [
-     "Dec 1, 2026",
-     "RedHill Biopharma Ltd. Announces Publication of Preclinical Data Showing Opaganib Combination Reduces Leukemic Burden by Approximately 50%"
-    ]
-   ],
-   "levels": {
-    "demand_low": 0.38,
-    "demand_high": 0.39,
-    "orders": [
-     0.3899,
-     0.385,
-     0.38
-    ],
-    "critical": 0.353,
-    "stop": 0.3529,
-    "risk": 0.08329725517360816,
-    "wash_low": 0.3495,
-    "wash_high": 0.3601,
-    "wash_note": "قاع سابق تحت الدعم",
-    "pivot": 0.3799999952316284,
-    "t1": 0.4650000035762787,
-    "t2": 0.5099999904632568
-   },
-   "p86": {
-    "frame": "يومي",
-    "bar_date": "2026-12-10",
-    "met": [
-     "ma",
-     "rsi",
-     "macd",
-     "support",
-     "retest",
-     "accum",
-     "pressure",
-     "target"
-    ],
-    "miss": [
-     "volume",
-     "candle",
-     "red"
-    ],
-    "checks": {
-     "ma": [
-      true,
-      "كان تحت المتوسطات الثلاثة خلال القاعدة، وأغلق فوق 30 و50 (ص82)"
-     ],
-     "rsi": [
-      true,
-      "أدنى RSI 24 (الحالي 53)"
-     ],
-     "macd": [
-      true,
-      "الخط فوق الإشارة"
-     ],
-     "support": [
-      true,
-      "منطقة 0.38–0.39 لمسها 4 مرات خلال 32 يوم"
-     ],
-     "retest": [
-      true,
-      "سحب سيولة تحت الدعم ثم استرداده (الاختبار 4)"
-     ],
-     "volume": [
-      false,
-      "فوليومها 6401K مقابل متوسط شموع البيع 16455K"
-     ],
-     "candle": [
-      false,
-      "آخر شمعة يومية مو انعكاس"
-     ],
-     "accum": [
-      true,
-      "لا ينطبق — سحب سيولة نوع سلوك ثاني غير التجميع (ص9)"
-     ],
-     "pressure": [
-      true,
-      "هبط 72% من أعلى 90 يوم، والبيع ضعف"
-     ],
-     "red": [
-      false,
-      "شمعة حمراء طويلة 2026-12-08 عند القاع"
-     ],
-     "target": [
-      true,
-      "هدف 0.465 (+20.8%) أكبر من الخسارة −8.3%"
-     ]
-    }
-   },
-   "not_ready": [
-    "فوليوم يتحسن مع الارتداد: فوليومها 6401K مقابل متوسط شموع البيع 16455K (ص85/ص86)",
-    "شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)",
-    "ما فيه شموع حمراء طويلة قرب القاع: شمعة حمراء طويلة 2026-12-08 عند القاع (ص88)",
-    "توه مدبل (من 0.26 إلى 0.62) — «فيه خطوره… غير امن الان» (ص59)"
-   ],
-   "ready_when": "اختبار منطقة 0.38–0.39 وفشل كسرها (أو سحب سيولة تحت 0.353 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.304–0.342، ص54)",
-   "flags": [
-    "توه مدبل: من 0.26 إلى 0.62",
-    "شمعة ضخ/تصريف قبل 3 يوم (طار إلى 0.71 وأغلق 0.512 بفوليوم 567x)",
-    "رفض عند MA20 (ص64)",
-    "سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)"
-   ],
-   "tags": [
-    "فلووت 4.20M 🔥 (ص8: أقل من 5M قوي وخطر)",
-    "Former Runner: صعد 181% من 0.57 (2026-08-18) إلى 1.6 (2026-08-31)",
-    "قيعان أعلى"
-   ]
-  },
-  {
    "ticker": "ALGS",
    "score": 3.0,
-   "price": 1.5,
+   "price": 1.51,
    "ext_price": null,
    "name": "Aligos Therapeutics, Inc.",
    "type": [
@@ -12581,9 +13306,306 @@
    ]
   },
   {
+   "ticker": "RDHL",
+   "score": 3.0,
+   "price": 0.4544,
+   "ext_price": null,
+   "name": "RedHill Biopharma Ltd.",
+   "type": [
+    "طبي — الخبر يحرّكه",
+    "بعد ارتداد أول — ينتظر Retest",
+    "فلووت منخفض جداً"
+   ],
+   "setup_ar": "سحب سيولة ثم استرداد الدعم",
+   "status": "WATCH",
+   "data": {
+    "float": 4201118,
+    "shares": 8887684,
+    "last_split": "عكسي 1:25 (2024-08-20)",
+    "split": {
+     "factor": "1:25",
+     "date": "2024-08-20",
+     "reverse": true,
+     "days": 843,
+     "recent": false
+    },
+    "country_ar": "إسرائيلي",
+    "industry": "Drug Manufacturers - Specialty & Generic",
+    "short_available": null,
+    "runner": {
+     "pct": 1.8070176209108992,
+     "from": 0.5699999928474426,
+     "from_date": "2026-08-18",
+     "to": 1.600000023841858,
+     "to_date": "2026-08-31",
+     "is_runner": true
+    }
+   },
+   "news": [
+    [
+     "Dec 7, 2026",
+     "RedHill Biopharma Terminates All Existing Equity-based Financing Facilities"
+    ],
+    [
+     "Dec 7, 2026",
+     "RedHill Biopharma Terminates All Current Equity-Based Financing Facilities; Reports Cash of Approximately $10.3 Million"
+    ],
+    [
+     "Dec 1, 2026",
+     "RedHill Biopharma Ltd. Announces Publication of Preclinical Data Showing Opaganib Combination Reduces Leukemic Burden by Approximately 50%"
+    ]
+   ],
+   "levels": {
+    "demand_low": 0.38,
+    "demand_high": 0.39,
+    "orders": [
+     0.3899,
+     0.385,
+     0.38
+    ],
+    "critical": 0.353,
+    "stop": 0.3529,
+    "risk": 0.08329725517360816,
+    "wash_low": 0.3495,
+    "wash_high": 0.3601,
+    "wash_note": "قاع سابق تحت الدعم",
+    "pivot": 0.3799999952316284,
+    "t1": 0.4650000035762787,
+    "t2": 0.5099999904632568
+   },
+   "p86": {
+    "frame": "يومي",
+    "bar_date": "2026-12-10",
+    "met": [
+     "ma",
+     "rsi",
+     "macd",
+     "support",
+     "retest",
+     "accum",
+     "pressure",
+     "target"
+    ],
+    "miss": [
+     "volume",
+     "candle",
+     "red"
+    ],
+    "checks": {
+     "ma": [
+      true,
+      "كان تحت المتوسطات الثلاثة خلال القاعدة، وأغلق فوق 30 و50 (ص82)"
+     ],
+     "rsi": [
+      true,
+      "أدنى RSI 24 (الحالي 53)"
+     ],
+     "macd": [
+      true,
+      "الخط فوق الإشارة"
+     ],
+     "support": [
+      true,
+      "منطقة 0.38–0.39 لمسها 4 مرات خلال 32 يوم"
+     ],
+     "retest": [
+      true,
+      "سحب سيولة تحت الدعم ثم استرداده (الاختبار 4)"
+     ],
+     "volume": [
+      false,
+      "فوليومها 6517K مقابل متوسط شموع البيع 16455K"
+     ],
+     "candle": [
+      false,
+      "آخر شمعة يومية مو انعكاس"
+     ],
+     "accum": [
+      true,
+      "لا ينطبق — سحب سيولة نوع سلوك ثاني غير التجميع (ص9)"
+     ],
+     "pressure": [
+      true,
+      "هبط 72% من أعلى 90 يوم، والبيع ضعف"
+     ],
+     "red": [
+      false,
+      "شمعة حمراء طويلة 2026-12-08 عند القاع"
+     ],
+     "target": [
+      true,
+      "هدف 0.465 (+20.8%) أكبر من الخسارة −8.3%"
+     ]
+    }
+   },
+   "not_ready": [
+    "فوليوم يتحسن مع الارتداد: فوليومها 6517K مقابل متوسط شموع البيع 16455K (ص85/ص86)",
+    "شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)",
+    "ما فيه شموع حمراء طويلة قرب القاع: شمعة حمراء طويلة 2026-12-08 عند القاع (ص88)",
+    "توه مدبل (من 0.26 إلى 0.62) — «فيه خطوره… غير امن الان» (ص59)"
+   ],
+   "ready_when": "اختبار منطقة 0.38–0.39 وفشل كسرها (أو سحب سيولة تحت 0.353 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.304–0.342، ص54)",
+   "flags": [
+    "توه مدبل: من 0.26 إلى 0.62",
+    "شمعة ضخ/تصريف قبل 3 يوم (طار إلى 0.71 وأغلق 0.512 بفوليوم 567x)",
+    "رفض عند MA20 (ص64)",
+    "سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)"
+   ],
+   "tags": [
+    "فلووت 4.20M 🔥 (ص8: أقل من 5M قوي وخطر)",
+    "Former Runner: صعد 181% من 0.57 (2026-08-18) إلى 1.6 (2026-08-31)",
+    "قيعان أعلى"
+   ]
+  },
+  {
+   "ticker": "FOFO",
+   "score": 2.5,
+   "price": 1.88,
+   "ext_price": null,
+   "name": "Hang Feng Technology Innovation Co., Ltd.",
+   "type": [
+    "صيني عالي التذبذب ⚠️",
+    "بعد ارتداد أول — ينتظر Retest",
+    "فلووت منخفض جداً"
+   ],
+   "setup_ar": "سحب سيولة ثم استرداد الدعم",
+   "status": "WATCH",
+   "data": {
+    "float": 3871037,
+    "shares": 3871000,
+    "last_split": null,
+    "split": {},
+    "country_ar": "صيني (هونغ كونغ)",
+    "industry": "Consulting Services",
+    "short_available": null,
+    "runner": {
+     "pct": 3.828571319580078,
+     "from": 1.75,
+     "from_date": "2026-05-28",
+     "to": 8.449999809265137,
+     "to_date": "2026-06-04",
+     "is_runner": true
+    }
+   },
+   "news": [
+    [
+     "Dec 11, 2026",
+     "Friday's Biotech And Healthcare Stock Movers: SCLX +30%, XTLB +29%, ALMS +23%, ARTV +17%, COSM +14%"
+    ],
+    [
+     "Dec 11, 2026",
+     "Stocks Rebound Higher as Oil Prices Plunge"
+    ],
+    [
+     "Dec 11, 2026",
+     "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears"
+    ]
+   ],
+   "levels": {
+    "demand_low": 2.2,
+    "demand_high": 2.222,
+    "orders": [
+     2.22,
+     2.21,
+     2.21
+    ],
+    "critical": 1.78,
+    "stop": 1.77,
+    "risk": 0.20030120481927713,
+    "wash_low": 1.8018,
+    "wash_high": 1.8564,
+    "wash_note": "قاع سابق تحت الدعم",
+    "pivot": 2.200000047683716,
+    "t1": 2.940000057220459,
+    "t2": 2.9800000190734863
+   },
+   "p86": {
+    "frame": "يومي",
+    "bar_date": "2026-12-10",
+    "met": [
+     "ma",
+     "rsi",
+     "macd",
+     "support",
+     "retest",
+     "accum",
+     "volume",
+     "pressure",
+     "red",
+     "target"
+    ],
+    "miss": [
+     "candle"
+    ],
+    "checks": {
+     "ma": [
+      true,
+      "كان تحت المتوسطات الثلاثة خلال القاعدة، وأغلق فوق 30 و50 (ص82)"
+     ],
+     "rsi": [
+      true,
+      "أدنى RSI 26 (الحالي 58)"
+     ],
+     "macd": [
+      true,
+      "الخط فوق الإشارة"
+     ],
+     "support": [
+      true,
+      "منطقة 2.2–2.22 لمسها 2 مرات خلال 39 يوم"
+     ],
+     "retest": [
+      true,
+      "سحب سيولة تحت الدعم ثم استرداده (الاختبار 2)"
+     ],
+     "volume": [
+      true,
+      "فوليومها 1175K مقابل متوسط شموع البيع 438K"
+     ],
+     "candle": [
+      false,
+      "آخر شمعة بعيدة عن منطقة الدعم"
+     ],
+     "accum": [
+      true,
+      "لا ينطبق — سحب سيولة نوع سلوك ثاني غير التجميع (ص9)"
+     ],
+     "pressure": [
+      true,
+      "هبط 31% من أعلى 90 يوم، والبيع ضعف"
+     ],
+     "red": [
+      true,
+      "ما فيه"
+     ],
+     "target": [
+      true,
+      "هدف 2.94 (+32.8%) أكبر من الخسارة −20.0%"
+     ]
+    }
+   },
+   "not_ready": [
+    "شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)",
+    "توه مدبل (من 1.23 إلى 2.82) — «فيه خطوره… غير امن الان» (ص59)",
+    "شمعة ضخ/تصريف حديثة — سلوك قروبات الوهم (ص10، ص20)",
+    "الخسارة من متوسط الطلبات للوقف 20% أكبر من 15% (ص54)"
+   ],
+   "ready_when": "اختبار منطقة 2.2–2.22 وفشل كسرها (أو سحب سيولة تحت 1.78 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.76–1.98، ص54)",
+   "flags": [
+    "صيني عالي التذبذب — خطر (ص71)",
+    "توه مدبل: من 1.23 إلى 2.82",
+    "شمعة ضخ/تصريف حديثة (سلوك قروبات وهم)"
+   ],
+   "tags": [
+    "فلووت 3.87M 🔥 (ص8: أقل من 5M قوي وخطر)",
+    "Former Runner: صعد 383% من 1.75 (2026-05-28) إلى 8.45 (2026-06-04)",
+    "قيعان أعلى"
+   ]
+  },
+  {
    "ticker": "MBIO",
    "score": 2.5,
-   "price": 0.228,
+   "price": 0.2219,
    "ext_price": null,
    "name": "Mustang Bio, Inc.",
    "type": [
@@ -12732,7 +13754,7 @@
   {
    "ticker": "POLA",
    "score": 2.0,
-   "price": 0.2472,
+   "price": 0.2464,
    "ext_price": null,
    "name": "Polar Power, Inc.",
    "type": [
@@ -12836,7 +13858,7 @@
      ],
      "volume": [
       false,
-      "آخر شمعة حمراء — فوليومها 1191K مقابل متوسط شموع البيع 67647K"
+      "آخر شمعة حمراء — فوليومها 1289K مقابل متوسط شموع البيع 67647K"
      ],
      "candle": [
       false,
@@ -12862,7 +13884,7 @@
    },
    "not_ready": [
     "تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 0.27 أعلى من اللي قبله 0.17، والشموع ما تقلصت (ص12/ص13)",
-    "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 1191K مقابل متوسط شموع البيع 67647K (ص85/ص86)",
+    "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 1289K مقابل متوسط شموع البيع 67647K (ص85/ص86)",
     "شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)",
     "توه مدبل (من 0.17 إلى 0.41) — «فيه خطوره… غير امن الان» (ص59)"
    ],
@@ -12879,7 +13901,7 @@
   {
    "ticker": "TAOP",
    "score": 2.0,
-   "price": 0.1772,
+   "price": 0.1788,
    "ext_price": null,
    "name": "Taoping Inc.",
    "type": [
@@ -12981,7 +14003,7 @@
      ],
      "volume": [
       false,
-      "آخر شمعة حمراء — فوليومها 1216K مقابل متوسط شموع البيع 158K"
+      "آخر شمعة حمراء — فوليومها 1280K مقابل متوسط شموع البيع 158K"
      ],
      "candle": [
       false,
@@ -13009,7 +14031,7 @@
     "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.2155 فوق السعر) (ص66/ص82/ص84/ص86)",
     "اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)",
     "تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع ما تقلصت (ص12/ص13)",
-    "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 1216K مقابل متوسط شموع البيع 158K (ص85/ص86)"
+    "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 1280K مقابل متوسط شموع البيع 158K (ص85/ص86)"
    ],
    "ready_when": "اختبار منطقة 0.17–0.1717 وفشل كسرها (أو سحب سيولة تحت 0.17 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.136–0.153، ص54)",
    "flags": [
@@ -13028,7 +14050,7 @@
   {
    "ticker": "IMNN",
    "score": 2.0,
-   "price": 0.3249,
+   "price": 0.3022,
    "ext_price": null,
    "name": "Imunon, Inc.",
    "type": [
@@ -13315,295 +14337,9 @@
    ]
   },
   {
-   "ticker": "HMR",
-   "score": 2.0,
-   "price": 1.805,
-   "ext_price": null,
-   "name": "Heidmar Maritime Holdings Corp.",
-   "type": [
-    "بعد ارتداد أول — ينتظر Retest"
-   ],
-   "setup_ar": "ارتكاز عند الدعم — بانتظار التأكيد",
-   "status": "WATCH",
-   "data": {
-    "float": 6075107,
-    "shares": 58991997,
-    "last_split": null,
-    "split": {},
-    "country_ar": "يوناني",
-    "industry": "Marine Shipping",
-    "short_available": null,
-    "runner": {
-     "pct": 1.477777864609238,
-     "from": 0.8999999761581421,
-     "from_date": "2026-11-23",
-     "to": 2.2300000190734863,
-     "to_date": "2026-12-07",
-     "is_runner": true
-    }
-   },
-   "news": [
-    [
-     "Dec 4, 2026",
-     "Are You Looking for a Top Momentum Pick? Why Heidmar Maritime Holdings Corp. (HMR) is a Great Choice"
-    ],
-    [
-     "Dec 3, 2026",
-     "Is Heidmar Maritime Holdings Corp. (HMR) Outperforming Other Transportation Stocks This Year?"
-    ],
-    [
-     "Dec 1, 2026",
-     "Heidmar (HMR) Q3 2026 Earnings Call Transcript"
-    ]
-   ],
-   "levels": {
-    "demand_low": 1.6,
-    "demand_high": 1.65,
-    "orders": [
-     1.64,
-     1.62,
-     1.61
-    ],
-    "critical": 0.9,
-    "stop": 0.8999,
-    "risk": 0.44564681724845995,
-    "wash_low": 1.287,
-    "wash_high": 1.326,
-    "wash_note": "قاع سابق تحت الدعم",
-    "pivot": 1.600000023841858,
-    "t1": 1.840000033378601,
-    "t2": 1.940000057220459
-   },
-   "p86": {
-    "frame": "يومي",
-    "bar_date": "2026-12-10",
-    "met": [
-     "ma",
-     "macd",
-     "support",
-     "red"
-    ],
-    "miss": [
-     "rsi",
-     "retest",
-     "accum",
-     "volume",
-     "candle",
-     "pressure",
-     "target"
-    ],
-    "checks": {
-     "ma": [
-      true,
-      "كان تحت المتوسطات الثلاثة خلال القاعدة، وأغلق فوق 30 و50 (ص82)"
-     ],
-     "rsi": [
-      false,
-      "أدنى RSI 28 (الحالي 62)"
-     ],
-     "macd": [
-      true,
-      "الخط فوق الإشارة"
-     ],
-     "support": [
-      true,
-      "منطقة 1.6–1.65 لمسها 3 مرات خلال 39 يوم"
-     ],
-     "retest": [
-      false,
-      "كسر الدعم 1.6 وبقي تحته (ص17: ليس سحب سيولة بل ضعف)"
-     ],
-     "volume": [
-      false,
-      "فوليومها 357K مقابل متوسط شموع البيع 421K"
-     ],
-     "candle": [
-      false,
-      "آخر شمعة بعيدة عن منطقة الدعم"
-     ],
-     "accum": [
-      false,
-      "قاع الاختبار الأخير 0.9 مو أعلى من اللي قبله 1.65، والشموع ما تقلصت"
-     ],
-     "pressure": [
-      false,
-      "هبط 18% من أعلى 90 يوم، والبيع ما ضعف بعد"
-     ],
-     "red": [
-      true,
-      "ما فيه"
-     ],
-     "target": [
-      false,
-      "تحت مقاومة مباشرة 1.84 (+13.3%) والخسارة −44.6%"
-     ]
-    }
-   },
-   "not_ready": [
-    "RSI وصل 23–27: أدنى RSI 28 (الحالي 62) (ص65/ص86)",
-    "اختبار الدعم وفشل الكسر: كسر الدعم 1.6 وبقي تحته (ص17: ليس سحب سيولة بل ضعف) (ص86/ص17)",
-    "تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 0.9 مو أعلى من اللي قبله 1.65، والشموع ما تقلصت (ص12/ص13)",
-    "فوليوم يتحسن مع الارتداد: فوليومها 357K مقابل متوسط شموع البيع 421K (ص85/ص86)"
-   ],
-   "ready_when": "اختبار منطقة 1.6–1.65 وفشل كسرها (أو سحب سيولة تحت 0.9 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.28–1.44، ص54)",
-   "flags": [
-    "توه مدبل: من 0.9 إلى 1.87"
-   ],
-   "tags": [
-    "Former Runner: صعد 148% من 0.9 (2026-11-23) إلى 2.23 (2026-12-07)",
-    "قيعان أعلى"
-   ]
-  },
-  {
-   "ticker": "FOFO",
-   "score": 1.5,
-   "price": 1.68,
-   "ext_price": null,
-   "name": "Hang Feng Technology Innovation Co., Ltd.",
-   "type": [
-    "صيني عالي التذبذب ⚠️",
-    "بعد ارتداد أول — ينتظر Retest",
-    "فلووت منخفض جداً",
-    "🚩 علم/اختراق بعد قاعدة"
-   ],
-   "setup_ar": "🚩 اختراق مقاومة قريبة بعد قاعدة — بانتظار إعادة الاختبار",
-   "status": "WATCH",
-   "data": {
-    "float": 3871037,
-    "shares": 3871000,
-    "last_split": null,
-    "split": {},
-    "country_ar": "صيني (هونغ كونغ)",
-    "industry": "Consulting Services",
-    "short_available": null,
-    "runner": {
-     "pct": 3.828571319580078,
-     "from": 1.75,
-     "from_date": "2026-05-28",
-     "to": 8.449999809265137,
-     "to_date": "2026-06-04",
-     "is_runner": true
-    }
-   },
-   "news": [
-    [
-     "Dec 11, 2026",
-     "Friday's Biotech And Healthcare Stock Movers: SCLX +30%, XTLB +29%, ALMS +23%, ARTV +17%, COSM +14%"
-    ],
-    [
-     "Dec 11, 2026",
-     "Stocks Rebound Higher as Oil Prices Plunge"
-    ],
-    [
-     "Dec 11, 2026",
-     "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears"
-    ]
-   ],
-   "levels": {
-    "demand_low": 1.6268,
-    "demand_high": 1.6766,
-    "orders": [
-     1.67,
-     1.65,
-     1.63
-    ],
-    "critical": 1.61,
-    "stop": 1.6,
-    "risk": 0.030303030303030068,
-    "wash_low": 1.2177,
-    "wash_high": 1.2546,
-    "wash_note": "قاع سابق تحت الدعم",
-    "pivot": 1.659999966621399,
-    "t1": 2.940000057220459,
-    "t2": 2.9800000190734863
-   },
-   "p86": {
-    "frame": "يومي",
-    "bar_date": "2026-12-10",
-    "met": [
-     "ma",
-     "rsi",
-     "macd",
-     "support",
-     "accum",
-     "volume",
-     "red",
-     "target"
-    ],
-    "miss": [
-     "retest",
-     "candle",
-     "pressure"
-    ],
-    "checks": {
-     "ma": [
-      true,
-      "كان تحت المتوسطات الثلاثة خلال القاعدة، وأغلق فوق 30 و50 (ص82)"
-     ],
-     "rsi": [
-      true,
-      "أدنى RSI 26 (الحالي 58)"
-     ],
-     "macd": [
-      true,
-      "الخط فوق الإشارة"
-     ],
-     "support": [
-      true,
-      "المقاومة المخترقة 1.66 صارت دعماً"
-     ],
-     "retest": [
-      false,
-      "ما رجع لاختبار 1.66 بعد أو ما ثبت فوقه"
-     ],
-     "volume": [
-      true,
-      "الاختراق كان بفوليوم أعلى من المعتاد"
-     ],
-     "candle": [
-      false,
-      "ما فيه شمعة ثبات على إعادة الاختبار"
-     ],
-     "accum": [
-      true,
-      "لا ينطبق — اختراق قاعدة نوع سلوك ثاني غير التجميع (ص9)"
-     ],
-     "pressure": [
-      false,
-      "هبط 31% من أعلى 90 يوم، والبيع ما ضعف بعد"
-     ],
-     "red": [
-      true,
-      "ما فيه"
-     ],
-     "target": [
-      true,
-      "هدف 2.94 (+78.2%) أكبر من الخسارة −3.0%"
-     ]
-    }
-   },
-   "not_ready": [
-    "اختبار الدعم وفشل الكسر: ما رجع لاختبار 1.66 بعد أو ما ثبت فوقه (ص86/ص17)",
-    "شمعة انعكاس عند الدعم: ما فيه شمعة ثبات على إعادة الاختبار (ص82/ص86)",
-    "ضغط بيع سابق ثم ضعف الهبوط: هبط 31% من أعلى 90 يوم، والبيع ما ضعف بعد (ص85)",
-    "توه مدبل (من 1.23 إلى 2.82) — «فيه خطوره… غير امن الان» (ص59)"
-   ],
-   "ready_when": "رجوع لاختبار 1.66 والثبات فوقه بشمعة يومية أو 4 ساعات (لا شراء للاختراق نفسه ص20، ص68)، والطلبات Limit عند 1.68–1.63",
-   "flags": [
-    "صيني عالي التذبذب — خطر (ص71)",
-    "توه مدبل: من 1.23 إلى 2.82",
-    "شمعة ضخ/تصريف حديثة (سلوك قروبات وهم)"
-   ],
-   "tags": [
-    "فلووت 3.87M 🔥 (ص8: أقل من 5M قوي وخطر)",
-    "Former Runner: صعد 383% من 1.75 (2026-05-28) إلى 8.45 (2026-06-04)",
-    "قيعان أعلى"
-   ]
-  },
-  {
    "ticker": "GLXG",
    "score": 1.0,
-   "price": 1.09,
+   "price": 1.0902,
    "ext_price": null,
    "name": "Galaxy Payroll Group Limited",
    "type": [

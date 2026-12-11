@@ -1,4 +1,4 @@
-# قائمة الارتكاز (أسلوب فيصل) — 2026-12-10T18:06 نيويورك
+# قائمة الارتكاز (أسلوب فيصل) — 2026-12-10T19:06 نيويورك
 
 كل الأسهم هنا **متابعة فقط — غير جاهزة للدخول** (ص54، ص70). الإشارة الوحيدة: اكتمال شروط ص86 على اليومي أو 4 ساعات، وبعدها طلبات Limit مقسّمة داخل المنطقة.
 
@@ -15,7 +15,7 @@
 ## $CSAI — فلووت منخفض جداً / قاع نظيف
 - السعر 0.3749 (بري/أفتر 0.368) | ارتداد مؤكد من الدعم
 - البيانات: أمريكي - Software - Infrastructure - قسم 1:30 (2026-07-31) افتتاح 5.92 - اعلى 7.44 - الشورت المتاح: غير متوفر - فلوت 1.21M - عدد الأسهم 1.21M - سبق صعد من 3.53 (2026-08-03) إلى 7.44 (2026-08-10) +111%
-- الأخبار: ONE Gas: 3 Key Takeaways for Long-Term Investors (Dec 10, 2026) | Stocks Fall on AI Funding Concerns (Dec 10, 2026) | Argan, Inc. Announces $100 Million Increase to Share Repurchase Program, Declares Regular Quarterly Cash Dividend of $0.70 Per Common Share (Dec 10, 2026)
+- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Prediction: 2 AI Power Stocks That Will Be Worth More at the End of 2027 Than They Are Today (Dec 10, 2026) | Teva: 3 Key Takeaways for Long-Term Investors (Dec 10, 2026)
 - منطقة الطلب 0.35–0.3535 | طلبات Limit: 0.3534 / 0.3517 / 0.35 | الخروج: إغلاق يومي تحت 0.35 | الأهداف 0.38 / 0.475 | منطقة أعمق (غسل) 0.2975–0.315
 - شروط ص86 (يومي): 8/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.6377 فوق السعر) (ص66/ص82/ص84/ص86)؛ فوليوم يتحسن مع الارتداد: فوليومها 59K مقابل متوسط شموع البيع 147K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)
@@ -52,7 +52,7 @@
 - ⚠️ شمعة ضخ/تصريف قبل 21 يوم (طار إلى 3.3 وأغلق 1.85 بفوليوم 985x)، سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)
 
 ## $YYAI — فلووت منخفض جداً / 🚩 علم/اختراق بعد قاعدة
-- السعر 0.6897 (بري/أفتر 0.7) | 🚩 اختراق مقاومة قريبة بعد قاعدة — بانتظار إعادة الاختبار
+- السعر 0.6897 (بري/أفتر 0.676) | 🚩 اختراق مقاومة قريبة بعد قاعدة — بانتظار إعادة الاختبار
 - البيانات: أمريكي - Software - Infrastructure - قسم 1:20 (2026-08-17) افتتاح 1.42 - اعلى 1.57 - الشورت المتاح: غير متوفر - فلوت 4.57M - عدد الأسهم 4.58M - سبق صعد من 616.0 (2025-12-31) إلى 1536.0 (2026-01-26) +149%
 - الأخبار: Friday 1/23 Insider Buying Report: YYAI, COSM (Jan 23, 2026) | Thursday 1/8 Insider Buying Report: NTLA, YYAI (Jan 8, 2026) | Connexa, JuCoin Ink $500 Mln Deal To Launch New Cryptocurrency Exchange (Aug 25, 2025)
 - منطقة الطلب 0.6556–0.6757 | طلبات Limit: 0.6756 / 0.6656 / 0.6557 | الخروج: إغلاق يومي تحت 0.655 | الأهداف 0.696 / 0.725 | منطقة أعمق (غسل) 0.5643–0.5814
@@ -82,7 +82,7 @@
 ## $DKI — صيني عالي التذبذب ⚠️
 - السعر 1.05 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: صيني (هونغ كونغ) - Electronic Gaming & Multimedia - قسم 1:50 (2026-10-22) افتتاح 2.0 - اعلى 2.6 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 1.01M - سبق صعد من 0.315 (2025-12-31) إلى 59.5 (2026-02-02) +18789%
-- الأخبار: ONE Gas: 3 Key Takeaways for Long-Term Investors (Dec 10, 2026) | Stocks Fall on AI Funding Concerns (Dec 10, 2026) | Argan, Inc. Announces $100 Million Increase to Share Repurchase Program, Declares Regular Quarterly Cash Dividend of $0.70 Per Common Share (Dec 10, 2026)
+- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Prediction: 2 AI Power Stocks That Will Be Worth More at the End of 2027 Than They Are Today (Dec 10, 2026) | Teva: 3 Key Takeaways for Long-Term Investors (Dec 10, 2026)
 - منطقة الطلب 0.961–0.9706 | طلبات Limit: 0.9706 / 0.9658 / 0.9611 | الخروج: إغلاق يومي تحت 0.961 | الأهداف 1.1 / 1.114 | منطقة أعمق (غسل) 0.8395–0.865
 - شروط ص86 (يومي): 8/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.11 فوق السعر) (ص66/ص82/ص84/ص86)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 41K مقابل متوسط شموع البيع 664K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)
@@ -110,7 +110,7 @@
 - ⚠️ شمعة ضخ/تصريف قبل 13 يوم (طار إلى 5.44 وأغلق 4.21 بفوليوم 71x)، سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)
 
 ## $KITT — فلووت منخفض جداً / قاع نظيف
-- السعر 0.6811 (بري/أفتر 0.6815) | سحب سيولة ثم استرداد الدعم
+- السعر 0.6811 (بري/أفتر 0.7381) | سحب سيولة ثم استرداد الدعم
 - البيانات: أمريكي - Aerospace & Defense - قسم 1:6 (2026-09-25) افتتاح 3.23 - اعلى 3.24 - الشورت المتاح: غير متوفر - فلوت 2.28M - عدد الأسهم 2.64M - سبق صعد من 33.22 (2025-12-31) إلى 68.16 (2026-01-28) +105%
 - الأخبار: Nauticus Robotics, Inc. Announces Departure of General Counsel and Secretary Michael A. Ferrier (Dec 7, 2026) | Nauticus Robotics, Inc. Signs Letter of Intent to Acquire Ocean Power Technologies' WAM-V Business Assets (Nov 25, 2026) | Nauticus Robotics (KITT) Q3 2026 Earnings Call Transcript (Nov 17, 2026)
 - منطقة الطلب 0.675–0.6818 | طلبات Limit: 0.6817 / 0.6784 / 0.6751 | الخروج: إغلاق يومي تحت 0.65 | الأهداف 0.7098 / 0.74 | منطقة أعمق (غسل) 0.5738–0.6075
@@ -168,7 +168,7 @@
 - ⚠️ شمعة ضخ/تصريف قبل 19 يوم (طار إلى 16 وأغلق 10.1 بفوليوم 940x)
 
 ## $WBUY — بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً / 🚩 علم/اختراق بعد قاعدة
-- السعر 0.5386 (بري/أفتر 0.52) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
+- السعر 0.5386 (بري/أفتر 0.54) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
 - البيانات: سنغافوري - Internet Retail - قسم 1:120 (2025-04-10) - الشورت المتاح: غير متوفر - فلوت 2.47M - عدد الأسهم 5.20M - سبق صعد من 0.623 (2026-07-20) إلى 1.39 (2026-07-23) +123%
 - الأخبار: Webuy Global Ltd. Successfully Reinstated on Nasdaq Capital Market Following Compliance Achievement (May 8, 2025) | Webuy Global Ltd. Provides Update on Nasdaq Listing Status and Strategic Growth Initiatives (Feb 13, 2025) | Webuy Global Ltd. Faces Nasdaq Delisting Due to Non-Compliance with Minimum Bid Price Rule (Jan 28, 2025)
 - منطقة الطلب 0.4655–0.4797 | طلبات Limit: 0.4797 / 0.4726 / 0.4655 | الخروج: إغلاق يومي تحت 0.457 | الأهداف 0.58 / 0.7 | منطقة أعمق (غسل) 0.4257–0.4386
@@ -178,9 +178,9 @@
 - ⚠️ شمعة ضخ/تصريف قبل 17 يوم (طار إلى 0.79 وأغلق 0.528 بفوليوم 55x)
 
 ## $GYGY — طرح جديد/تاريخ قصير / فلووت منخفض جداً / قاع نظيف
-- السعر 0.235 (بري/أفتر 0.25) | سحب سيولة ثم استرداد الدعم
+- السعر 0.235 (بري/أفتر 0.2415) | سحب سيولة ثم استرداد الدعم
 - البيانات: أمريكي - Software - Infrastructure - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 4.41M - عدد الأسهم 14.4M - سبق صعد من 1.7 (2026-08-18) إلى 4.09 (2026-08-20) +141%
-- الأخبار: Quanex Building Products Corporation Announces Fourth Quarter and Full Year 2026 Results (Dec 10, 2026) | Mitek Systems, Inc. Reports Record Fiscal 2026 Revenue of Over $200 Million (Dec 10, 2026) | Alico, Inc. Declares First Quarter of Fiscal Year 2027 Cash Dividend of $0.05 Per Share (Dec 10, 2026)
+- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Prediction: 2 AI Power Stocks That Will Be Worth More at the End of 2027 Than They Are Today (Dec 10, 2026) | Teva: 3 Key Takeaways for Long-Term Investors (Dec 10, 2026)
 - منطقة الطلب 0.23–0.2323 | طلبات Limit: 0.2323 / 0.2312 / 0.2301 | الخروج: إغلاق يومي تحت 0.2131 | الأهداف 0.25 / 0.2953 | منطقة أعمق (غسل) 0.1955–0.207
 - شروط ص86 (يومي): 9/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، فوليوم يتحسن مع الارتداد
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.2953 فوق السعر) (ص66/ص82/ص84/ص86)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 822K مقابل متوسط شموع البيع 286K (ص85/ص86)
@@ -257,7 +257,7 @@
 - متى يكون جاهزاً: اختبار منطقة 2.81–2.84 وفشل كسرها (أو سحب سيولة تحت 2.72 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (2.25–2.53، ص54)
 
 ## $TRT — نموذج W
-- السعر 4.42 (بري/أفتر 4.42) | نموذج W قيد التكوين
+- السعر 4.42 (بري/أفتر 4.34) | نموذج W قيد التكوين
 - البيانات: أمريكي - Semiconductor Equipment & Materials - تقسيم عادي 2:1 (2026-01-05) افتتاح 6.32 - اعلى 21.38 - الشورت المتاح: غير متوفر - فلوت 7.72M - عدد الأسهم 10.3M - سبق صعد من 5.35 (2026-03-30) إلى 19.1 (2026-04-24) +257%
 - الأخبار: TRT vs. DAIO: Which Semiconductor Equipment Stock Is a Better Buy Now? (Dec 1, 2026) | TRT Stock Dips Post Q1 Earnings Despite Revenue Growth and AI Boom (Nov 19, 2026) | Trio-Tech International Reports First Quarter of Fiscal 2027 Revenue of $19.9 million (Nov 13, 2026)
 - منطقة الطلب 3.82–4.233 | طلبات Limit: 4.23 / 4.02 / 3.82 | الخروج: إغلاق يومي تحت 3.82 | الأهداف 4.5 / 4.683 | منطقة أعمق (غسل) 3.247–3.438
@@ -267,7 +267,7 @@
 - ⚠️ رفض عند MA20 (ص64)
 
 ## $VIVS — طبي — الخبر يحرّكه / فلووت منخفض جداً / 🚩 علم/اختراق بعد قاعدة
-- السعر 3.94 (بري/أفتر 3.89) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
+- السعر 3.94 (بري/أفتر 3.99) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
 - البيانات: أمريكي - Biotechnology - قسم 1:20 (2026-12-07) افتتاح 4.31 - اعلى 4.31 - الشورت المتاح: غير متوفر - فلوت 0.99M - عدد الأسهم 1.01M - سبق صعد من 2.4 (2026-11-10) إلى 7.6 (2026-11-20) +217%
 - الأخبار: VivoSim Labs (VIVS) Plans 2027 Activation Of Enhanced AI Models For Preclinical Drug Testing (Dec 8, 2026) | VivoSim Labs, Inc. Announces Reverse Stock Split Shares Expected to Begin Trading on a Split-Adjusted Basis on December 7, 2026 (Dec 2, 2026) | Weekly Buzz: SNY, REGN Score Approvals; MIST Cuts Costs; ABBV, LLY, JNJ Strike Deals (Nov 20, 2026)
 - منطقة الطلب 3.332–3.434 | طلبات Limit: 3.43 / 3.38 / 3.34 | الخروج: إغلاق يومي تحت 3.33 | الأهداف 4.01 / 4.2 | منطقة أعمق (غسل) 2.97–3.06
@@ -277,7 +277,7 @@
 - ⚠️ توه مدبل: من 2.4 إلى 6.4، شمعة ضخ/تصريف قبل 13 يوم (طار إلى 7.6 وأغلق 5.2 بفوليوم 200x)، سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)
 
 ## $SLXN — طبي — الخبر يحرّكه / بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً / 🚩 علم/اختراق بعد قاعدة
-- السعر 1.97 (بري/أفتر 1.85) | 🚩 اختراق مقاومة قريبة بعد قاعدة — بانتظار إعادة الاختبار
+- السعر 1.97 (بري/أفتر 1.99) | 🚩 اختراق مقاومة قريبة بعد قاعدة — بانتظار إعادة الاختبار
 - البيانات: إسرائيلي - Biotechnology - قسم 1:24 (2026-11-11) افتتاح 2.8 - اعلى 3.89 - الشورت المتاح: غير متوفر - فلوت 0.21M - عدد الأسهم 0.65M - سبق صعد من 55.44 (2026-05-15) إلى 159.84 (2026-05-20) +188%
 - الأخبار: Tuesday's Biotech And Small-Cap Movers: SENS +21%, NTHI +21%, SLXN +21%, OPTH +21%, CUPR +21% (Dec 8, 2026) | Tuesday's Biotech And Small-Cap Stock Movers: GLAS +95%, BIAF +78%, TPST +60%, ARAY +51%, SLXN +49% (Dec 1, 2026) | Silexion Therapeutics Consensus Price Target Increased 2,300% to $122.40 (Nov 23, 2026)
 - منطقة الطلب 1.627–1.677 | طلبات Limit: 1.67 / 1.65 / 1.63 | الخروج: إغلاق يومي تحت 1.53 | الأهداف 1.98 / 2.06 | منطقة أعمق (غسل) 1.515–1.561
@@ -348,7 +348,7 @@
 ## $AMCI — فلووت منخفض جداً
 - السعر 1.09 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Computer Hardware - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 4.41M - عدد الأسهم 23.9M - سبق صعد من 2.5 (2025-12-12) إلى 15.09 (2025-12-16) +504%
-- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance (Dec 10, 2026) | Quanex Building Products Corporation Announces Fourth Quarter and Full Year 2026 Results (Dec 10, 2026)
+- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Prediction: 2 AI Power Stocks That Will Be Worth More at the End of 2027 Than They Are Today (Dec 10, 2026) | Teva: 3 Key Takeaways for Long-Term Investors (Dec 10, 2026)
 - منطقة الطلب 1.03–1.04 | طلبات Limit: 1.04 / 1.04 / 1.03 | الخروج: إغلاق يومي تحت 0.676 | الأهداف 1.105 / 1.13 | منطقة أعمق (غسل) 0.8755–0.927
 - شروط ص86 (يومي): 6/11 — ناقص: اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، محفز أو هدف علوي
 - لماذا غير جاهز: اختبار الدعم وفشل الكسر: كسر الدعم 1.03 وبقي تحته (ص17: ليس سحب سيولة بل ضعف) (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع تتقلص (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 140K مقابل متوسط شموع البيع 115K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)
@@ -387,7 +387,7 @@
 ## $MNDR — فلووت منخفض جداً
 - السعر 0.8501 | كسر الدعم — ينتظر الاسترداد (سحب سيولة أو فشل)
 - البيانات: سنغافوري - Health Information Services - قسم 1:6 (2026-06-29) افتتاح 3.0 - اعلى 5.67 - الشورت المتاح: غير متوفر - فلوت 0.98M - عدد الأسهم 1.08M - سبق صعد من 0.76 (2026-10-09) إلى 5.67 (2026-10-12) +646%
-- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance (Dec 10, 2026) | Quanex Building Products Corporation Announces Fourth Quarter and Full Year 2026 Results (Dec 10, 2026)
+- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Prediction: 2 AI Power Stocks That Will Be Worth More at the End of 2027 Than They Are Today (Dec 10, 2026) | Teva: 3 Key Takeaways for Long-Term Investors (Dec 10, 2026)
 - منطقة الطلب 0.86–0.87 | طلبات Limit: 0.87 / 0.865 / 0.8601 | الخروج: إغلاق يومي تحت 0.813 | الأهداف 0.8769 / 0.9206 | منطقة أعمق (غسل) 0.7524–0.7752
 - شروط ص86 (يومي): 4/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، RSI وصل 23–27، MACD يتحسن أو تقاطع، اختبار الدعم وفشل الكسر، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، محفز أو هدف علوي
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.9206 فوق السعر) (ص66/ص82/ص84/ص86)؛ RSI وصل 23–27: أدنى RSI 33 (الحالي 47) (ص65/ص86)؛ MACD يتحسن أو تقاطع: سلبي — ما بدأ يتحسن (ص85/ص86)؛ اختبار الدعم وفشل الكسر: كسر الدعم 0.86 وبقي تحته (ص17: ليس سحب سيولة بل ضعف) (ص86/ص17)
@@ -416,7 +416,7 @@
 ## $DFNS — قاع نظيف
 - السعر 1.12 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Aerospace & Defense - قسم 1:125 (2026-07-20) افتتاح 5.15 - اعلى 91.0 - الشورت المتاح: غير متوفر - فلوت 5.12M - عدد الأسهم 5.66M - سبق صعد من 3.7 (2026-07-24) إلى 91.0 (2026-07-30) +2359%
-- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance (Dec 10, 2026) | Quanex Building Products Corporation Announces Fourth Quarter and Full Year 2026 Results (Dec 10, 2026)
+- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Prediction: 2 AI Power Stocks That Will Be Worth More at the End of 2027 Than They Are Today (Dec 10, 2026) | Teva: 3 Key Takeaways for Long-Term Investors (Dec 10, 2026)
 - منطقة الطلب 1.1–1.111 | طلبات Limit: 1.11 / 1.11 / 1.11 | الخروج: إغلاق يومي تحت 0.91 | الأهداف 1.13 / 1.3 | منطقة أعمق (غسل) 0.935–0.99
 - شروط ص86 (يومي): 7/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، محفز أو هدف علوي
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.36 فوق السعر) (ص66/ص82/ص84/ص86)؛ تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 0.91 مو أعلى من اللي قبله 1.1، والشموع ما تقلصت (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: فوليومها 636K مقابل متوسط شموع البيع 6163K (ص85/ص86)؛ محفز أو هدف علوي: تحت مقاومة مباشرة 1.13 (+1.8%) والخسارة −18.0% (ص66/ص84/ص88)
@@ -506,7 +506,7 @@
 ## $SSM — فلووت منخفض جداً
 - السعر 0.6744 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: ألماني - Auto Manufacturers - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 3.58M - عدد الأسهم 3.72M - سبق صعد من 1.05 (2026-09-25) إلى 3.09 (2026-10-02) +194%
-- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance (Dec 10, 2026) | Quanex Building Products Corporation Announces Fourth Quarter and Full Year 2026 Results (Dec 10, 2026)
+- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Prediction: 2 AI Power Stocks That Will Be Worth More at the End of 2027 Than They Are Today (Dec 10, 2026) | Teva: 3 Key Takeaways for Long-Term Investors (Dec 10, 2026)
 - منطقة الطلب 0.647–0.661 | طلبات Limit: 0.661 / 0.654 / 0.6471 | الخروج: إغلاق يومي تحت 0.55 | الأهداف 0.692 / 0.7223 | منطقة أعمق (غسل) 0.55–0.5823
 - شروط ص86 (يومي): 5/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، RSI وصل 23–27، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، محفز أو هدف علوي
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.7223 فوق السعر) (ص66/ص82/ص84/ص86)؛ RSI وصل 23–27: أدنى RSI 29 (الحالي 39) (ص65/ص86)؛ اختبار الدعم وفشل الكسر: كسر الدعم 0.647 وبقي تحته (ص17: ليس سحب سيولة بل ضعف) (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 0.55 مو أعلى من اللي قبله 0.661، والشموع ما تقلصت (ص12/ص13)
@@ -516,7 +516,7 @@
 ## $HTCO — فلووت منخفض جداً
 - السعر 1.13 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: سنغافوري - Marine Shipping - قسم 1:25 (2025-08-08) - الشورت المتاح: غير متوفر - فلوت 4.19M - عدد الأسهم 8.96M - سبق صعد من 6.1 (2026-04-06) إلى 56.59 (2026-04-27) +828%
-- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance (Dec 10, 2026) | Quanex Building Products Corporation Announces Fourth Quarter and Full Year 2026 Results (Dec 10, 2026)
+- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Prediction: 2 AI Power Stocks That Will Be Worth More at the End of 2027 Than They Are Today (Dec 10, 2026) | Teva: 3 Key Takeaways for Long-Term Investors (Dec 10, 2026)
 - منطقة الطلب 1.02–1.03 | طلبات Limit: 1.03 / 1.02 / 1.02 | الخروج: إغلاق يومي تحت 1.02 | الأهداف 1.17 / 1.23 | منطقة أعمق (غسل) 0.891–0.918
 - شروط ص86 (يومي): 5/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، RSI وصل 23–27، MACD يتحسن أو تقاطع، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.32 فوق السعر) (ص66/ص82/ص84/ص86)؛ RSI وصل 23–27: أدنى RSI 29 (الحالي 41) (ص65/ص86)؛ MACD يتحسن أو تقاطع: سلبي — ما بدأ يتحسن (ص85/ص86)؛ تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 1.02 مو أعلى من اللي قبله 1.02، والشموع تتقلص (ص12/ص13)
@@ -525,7 +525,7 @@
 ## $STI — فلووت منخفض جداً / قاع نظيف
 - السعر 2.84 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Electrical Equipment & Parts - قسم 1:50 (2025-05-12) - الشورت المتاح: غير متوفر - فلوت 4.48M - عدد الأسهم 9.41M - سبق صعد من 4.37 (2026-05-19) إلى 46.0 (2026-06-05) +952%
-- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance (Dec 10, 2026) | Quanex Building Products Corporation Announces Fourth Quarter and Full Year 2026 Results (Dec 10, 2026)
+- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Prediction: 2 AI Power Stocks That Will Be Worth More at the End of 2027 Than They Are Today (Dec 10, 2026) | Teva: 3 Key Takeaways for Long-Term Investors (Dec 10, 2026)
 - منطقة الطلب 2.56–2.586 | طلبات Limit: 2.58 / 2.57 / 2.56 | الخروج: إغلاق يومي تحت 2.56 | الأهداف 2.97 / 3.18 | منطقة أعمق (غسل) 2.176–2.304
 - شروط ص86 (يومي): 5/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، ضغط بيع سابق ثم ضعف الهبوط
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 3.2 فوق السعر) (ص66/ص82/ص84/ص86)؛ اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع ما تقلصت (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 87K مقابل متوسط شموع البيع 322K (ص85/ص86)
@@ -534,7 +534,7 @@
 ## $EXYN — طرح جديد/تاريخ قصير / فلووت منخفض جداً / قاع نظيف
 - السعر 0.7306 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Software - Infrastructure - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 4.54M - عدد الأسهم 7.95M - سبق صعد من 1.5 (2026-08-20) إلى 4.32 (2026-08-26) +188%
-- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance (Dec 10, 2026) | Quanex Building Products Corporation Announces Fourth Quarter and Full Year 2026 Results (Dec 10, 2026)
+- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Prediction: 2 AI Power Stocks That Will Be Worth More at the End of 2027 Than They Are Today (Dec 10, 2026) | Teva: 3 Key Takeaways for Long-Term Investors (Dec 10, 2026)
 - منطقة الطلب 0.63–0.6363 | طلبات Limit: 0.6362 / 0.6331 / 0.63 | الخروج: إغلاق يومي تحت 0.63 | الأهداف 0.86 / 1.04 | منطقة أعمق (غسل) 0.5355–0.567
 - شروط ص86 (يومي): 5/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، ضغط بيع سابق ثم ضعف الهبوط
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.31 فوق السعر) (ص66/ص82/ص84/ص86)؛ اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع ما تقلصت (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 44K مقابل متوسط شموع البيع 256K (ص85/ص86)
@@ -719,7 +719,7 @@
 ## $ACET — طبي — الخبر يحرّكه / نموذج W
 - السعر 2.11 | نموذج W قيد التكوين
 - البيانات: أمريكي - Biotechnology - قسم 1:16 (2025-12-30) افتتاح 7.97 - اعلى 9.97 - الشورت المتاح: غير متوفر - فلوت 7.18M - عدد الأسهم 9.36M
-- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance (Dec 10, 2026) | Quanex Building Products Corporation Announces Fourth Quarter and Full Year 2026 Results (Dec 10, 2026)
+- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Prediction: 2 AI Power Stocks That Will Be Worth More at the End of 2027 Than They Are Today (Dec 10, 2026) | Teva: 3 Key Takeaways for Long-Term Investors (Dec 10, 2026)
 - منطقة الطلب 1.9–2.05 | طلبات Limit: 2.05 / 1.98 / 1.9 | الخروج: إغلاق يومي تحت 1.9 | الأهداف 2.27 / 2.36 | منطقة أعمق (غسل) 1.615–1.71
 - شروط ص86 (يومي): 8/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 2.36 فوق السعر) (ص66/ص82/ص84/ص86)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 147K مقابل متوسط شموع البيع 268K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)؛ نموذج W ما اكتمل: كسر خط العنق 2.43 والثبات (ص25)
@@ -749,7 +749,7 @@
 ## $NOMA — بعد ارتداد أول — ينتظر Retest
 - السعر 1.4 | سحب سيولة ثم استرداد الدعم
 - البيانات: أمريكي - Leisure - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 6.43M - عدد الأسهم 15.8M - سبق صعد من 0.802 (2026-11-13) إلى 1.91 (2026-11-16) +138%
-- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance (Dec 10, 2026) | Quanex Building Products Corporation Announces Fourth Quarter and Full Year 2026 Results (Dec 10, 2026)
+- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Prediction: 2 AI Power Stocks That Will Be Worth More at the End of 2027 Than They Are Today (Dec 10, 2026) | Teva: 3 Key Takeaways for Long-Term Investors (Dec 10, 2026)
 - منطقة الطلب 1.305–1.318 | طلبات Limit: 1.31 / 1.31 / 1.31 | الخروج: إغلاق يومي تحت 0.802 | الأهداف 1.418 / 1.5 | منطقة أعمق (غسل) 1.028–1.059
 - شروط ص86 (يومي): 7/11 — ناقص: اختبار الدعم وفشل الكسر، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، محفز أو هدف علوي
 - لماذا غير جاهز: اختبار الدعم وفشل الكسر: كسر الدعم 1.3 وبقي تحته (ص17: ليس سحب سيولة بل ضعف) (ص86/ص17)؛ فوليوم يتحسن مع الارتداد: فوليومها 23K مقابل متوسط شموع البيع 36K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)؛ محفز أو هدف علوي: تحت مقاومة مباشرة 1.42 (+8.3%) والخسارة −38.8% (ص66/ص84/ص88)
@@ -839,7 +839,7 @@
 ## $GIXI — طرح جديد/تاريخ قصير / فلووت منخفض جداً / قاع نظيف
 - السعر 2.68 | كسر الدعم — ينتظر الاسترداد (سحب سيولة أو فشل)
 - البيانات: إسرائيلي - Software - Infrastructure - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 0.62M - عدد الأسهم 2.49M - سبق صعد من 3.56 (2026-10-08) إلى 8.34 (2026-10-12) +134%
-- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance (Dec 10, 2026) | Quanex Building Products Corporation Announces Fourth Quarter and Full Year 2026 Results (Dec 10, 2026)
+- الأخبار: Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears (Dec 10, 2026) | Prediction: 2 AI Power Stocks That Will Be Worth More at the End of 2027 Than They Are Today (Dec 10, 2026) | Teva: 3 Key Takeaways for Long-Term Investors (Dec 10, 2026)
 - منطقة الطلب 2.84–2.868 | طلبات Limit: 2.86 / 2.85 / 2.84 | الخروج: إغلاق يومي تحت 2.68 | الأهداف 3.006 / 3.172 | منطقة أعمق (غسل) 2.414–2.556
 - شروط ص86 (يومي): 5/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، محفز أو هدف علوي
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 3.17 فوق السعر) (ص66/ص82/ص84/ص86)؛ اختبار الدعم وفشل الكسر: آخر إغلاق تحت الدعم 2.84 (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 2.68 مو أعلى من اللي قبله 2.84، والشموع ما تقلصت (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 40K مقابل متوسط شموع البيع 2730K (ص85/ص86)
@@ -937,7 +937,7 @@
 - ⚠️ توه مدبل: من 0.361 إلى 0.869، رفض عند MA20 (ص64)
 
 ## $GLXG — صيني عالي التذبذب ⚠️
-- السعر 1.065 (بري/أفتر 1.07) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 1.065 (بري/أفتر 1.06) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: صيني (هونغ كونغ) - Staffing & Employment Services - قسم 1:10 (2025-09-08) - الشورت المتاح: غير متوفر - فلوت 5.24M - عدد الأسهم 6.36M - سبق صعد من 0.72 (2026-06-08) إلى 4.79 (2026-06-11) +565%
 - الأخبار: Galaxy Payroll Group Limited Received Nasdaq Notification Regarding Minimum Bid Price Deficiency (Dec 3, 2026)
 - منطقة الطلب 0.96–0.9696 | طلبات Limit: 0.9695 / 0.9648 / 0.96 | الخروج: إغلاق يومي تحت 0.9 | الأهداف 1.09 / 1.14 | منطقة أعمق (غسل) 0.9207–0.9456

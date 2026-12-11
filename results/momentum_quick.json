@@ -1,5 +1,5 @@
 {
- "generated_at_et": "2026-12-10T19:17:10.463552-05:00",
+ "generated_at_et": "2026-12-10T19:22:10.464329-05:00",
  "mode": "quick",
  "session": "post",
  "ready": [],
@@ -34,7 +34,7 @@
      "factor": "1:30",
      "date": "2026-07-31",
      "reverse": true,
-     "days": 132,
+     "days": 133,
      "recent": true,
      "open_after": 5.920000076293945,
      "high_after": 7.440000057220459
@@ -83,7 +83,7 @@
      "factor": "71:1000",
      "date": "2026-11-23",
      "reverse": true,
-     "days": 17,
+     "days": 18,
      "recent": true,
      "open_after": 2.3299999237060547,
      "high_after": 2.890000104904175
@@ -132,7 +132,7 @@
      "factor": "1:20",
      "date": "2026-08-17",
      "reverse": true,
-     "days": 115,
+     "days": 116,
      "recent": true,
      "open_after": 1.4199999570846558,
      "high_after": 1.5700000524520874
@@ -181,7 +181,7 @@
      "factor": "1:150",
      "date": "2026-09-28",
      "reverse": true,
-     "days": 73,
+     "days": 74,
      "recent": true,
      "open_after": 4.170000076293945,
      "high_after": 4.409999847412109
@@ -215,7 +215,7 @@
   },
   {
    "ticker": "PAVS",
-   "price": 2.4516,
+   "price": 2.4507,
    "price_label": "أفتر ماركت",
    "note": "اختبار منطقة 2.45–2.47 وفشل كسرها (أو سحب سيولة تحت 2.2 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.96–2.21، ص54)",
    "source": "قائمة الارتكاز (تطبيق الملف)",
@@ -230,7 +230,7 @@
      "factor": "1:100",
      "date": "2026-06-29",
      "reverse": true,
-     "days": 164,
+     "days": 165,
      "recent": true,
      "open_after": 7.400000095367432,
      "high_after": 9.920000076293945
@@ -263,55 +263,6 @@
    "session": "post"
   },
   {
-   "ticker": "KITT",
-   "price": 0.7381,
-   "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 0.675–0.6818 وفشل كسرها (أو سحب سيولة تحت 0.65 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.54–0.6075، ص54)",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "شمعة ضخ/تصريف قبل 12 يوم (طار إلى 0.94 وأغلق 0.719 بفوليوم 21x)",
-   "data": {
-    "float": 2284233,
-    "shares": 2643176,
-    "last_split": "عكسي 1:6 (2026-09-25)",
-    "split": {
-     "factor": "1:6",
-     "date": "2026-09-25",
-     "reverse": true,
-     "days": 76,
-     "recent": true,
-     "open_after": 3.2300000190734863,
-     "high_after": 3.240000009536743
-    },
-    "country_ar": "أمريكي",
-    "industry": "Aerospace & Defense",
-    "short_available": null,
-    "runner": {
-     "pct": 1.0520232561478058,
-     "from": 33.215999603271484,
-     "from_date": "2025-12-31",
-     "to": 68.16000366210938,
-     "to_date": "2026-01-28",
-     "is_runner": true
-    }
-   },
-   "levels": {
-    "demand_low": 0.675,
-    "demand_high": 0.6818,
-    "stop": 0.6499,
-    "breakout": null,
-    "targets": [
-     0.7098,
-     0.74
-    ]
-   },
-   "alert": false,
-   "state": "WAITING",
-   "state_ar": "فوق منطقة الطلب بـ 8% — الطلبات تنتظر 0.675–0.6818 (لا مطاردة)",
-   "session": "post"
-  },
-  {
    "ticker": "MSS",
    "price": 1.15,
    "price_label": "أفتر ماركت",
@@ -328,7 +279,7 @@
      "factor": "1:5",
      "date": "2026-07-22",
      "reverse": true,
-     "days": 141,
+     "days": 142,
      "recent": true,
      "open_after": 2.640000104904175,
      "high_after": 3.6700000762939453
@@ -377,7 +328,7 @@
      "factor": "1:8",
      "date": "2026-08-28",
      "reverse": true,
-     "days": 104,
+     "days": 105,
      "recent": true,
      "open_after": 3.940000057220459,
      "high_after": 4.949999809265137
@@ -410,6 +361,47 @@
    "session": "post"
   },
   {
+   "ticker": "GYGY",
+   "price": 0.2415,
+   "price_label": "أفتر ماركت",
+   "note": "اختبار منطقة 0.23–0.2323 وفشل كسرها (أو سحب سيولة تحت 0.2131 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.184–0.207، ص54)",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "سعر منخفض جداً — سبريد واسع",
+   "data": {
+    "float": 4413451,
+    "shares": 14392000,
+    "last_split": null,
+    "split": {},
+    "country_ar": "أمريكي",
+    "industry": "Software - Infrastructure",
+    "short_available": null,
+    "runner": {
+     "pct": 1.405882375215576,
+     "from": 1.7000000476837158,
+     "from_date": "2026-08-18",
+     "to": 4.090000152587891,
+     "to_date": "2026-08-20",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 0.23,
+    "demand_high": 0.2323,
+    "stop": 0.213,
+    "breakout": null,
+    "targets": [
+     0.25,
+     0.2953
+    ]
+   },
+   "alert": false,
+   "state": "WAITING",
+   "state_ar": "فوق منطقة الطلب بـ 4% — الطلبات تنتظر 0.23–0.2323 (لا مطاردة)",
+   "session": "post"
+  },
+  {
    "ticker": "INLF",
    "price": 1.63,
    "price_label": "أفتر ماركت",
@@ -426,7 +418,7 @@
      "factor": "1:16",
      "date": "2026-11-27",
      "reverse": true,
-     "days": 13,
+     "days": 14,
      "recent": true,
      "open_after": 2.450000047683716,
      "high_after": 2.8499999046325684
@@ -475,7 +467,7 @@
      "factor": "1:12",
      "date": "2026-10-26",
      "reverse": true,
-     "days": 45,
+     "days": 46,
      "recent": true,
      "open_after": 2.7699999809265137,
      "high_after": 3.3929998874664307
@@ -524,7 +516,7 @@
      "factor": "1:12",
      "date": "2026-06-15",
      "reverse": true,
-     "days": 178,
+     "days": 179,
      "recent": true,
      "open_after": 5.25,
      "high_after": 7.550000190734863
@@ -573,7 +565,7 @@
      "factor": "2:1",
      "date": "2026-01-05",
      "reverse": false,
-     "days": 339,
+     "days": 340,
      "recent": false,
      "open_after": 6.320000171661377,
      "high_after": 21.3799991607666
@@ -622,7 +614,7 @@
      "factor": "1:7",
      "date": "2026-12-02",
      "reverse": true,
-     "days": 8,
+     "days": 9,
      "recent": true,
      "open_after": 2.990000009536743,
      "high_after": 4.360000133514404
@@ -671,7 +663,7 @@
      "factor": "1:10",
      "date": "2026-04-30",
      "reverse": true,
-     "days": 224,
+     "days": 225,
      "recent": false,
      "open_after": 4.380000114440918,
      "high_after": 6.099999904632568
@@ -843,7 +835,7 @@
      "factor": "1:12",
      "date": "2023-02-22",
      "reverse": true,
-     "days": 1387,
+     "days": 1388,
      "recent": false
     },
     "country_ar": "أمريكي",
@@ -890,7 +882,7 @@
      "factor": "1:6",
      "date": "2026-06-29",
      "reverse": true,
-     "days": 164,
+     "days": 165,
      "recent": true,
      "open_after": 3.0,
      "high_after": 5.670000076293945
@@ -939,7 +931,7 @@
      "factor": "1:250",
      "date": "2026-04-06",
      "reverse": true,
-     "days": 248,
+     "days": 249,
      "recent": false,
      "open_after": 2.799999952316284,
      "high_after": 3.549999952316284
@@ -988,7 +980,7 @@
      "factor": "1:18",
      "date": "2025-12-30",
      "reverse": true,
-     "days": 345,
+     "days": 346,
      "recent": false,
      "open_after": 9.899999618530273,
      "high_after": 10.699999809265137
@@ -1037,7 +1029,7 @@
      "factor": "1:125",
      "date": "2026-07-20",
      "reverse": true,
-     "days": 143,
+     "days": 144,
      "recent": true,
      "open_after": 5.150000095367432,
      "high_after": 91.0
@@ -1086,7 +1078,7 @@
      "factor": "1:50",
      "date": "2026-05-26",
      "reverse": true,
-     "days": 198,
+     "days": 199,
      "recent": true,
      "open_after": 3.9100000858306885,
      "high_after": 12.3100004196167
@@ -1135,7 +1127,7 @@
      "factor": "1:20",
      "date": "2026-06-08",
      "reverse": true,
-     "days": 185,
+     "days": 186,
      "recent": true,
      "open_after": 5.920000076293945,
      "high_after": 6.284999847412109
@@ -1184,7 +1176,7 @@
      "factor": "1:15",
      "date": "2025-06-10",
      "reverse": true,
-     "days": 548,
+     "days": 549,
      "recent": false
     },
     "country_ar": "أمريكي",
@@ -1313,7 +1305,7 @@
      "factor": "1:6",
      "date": "2025-06-10",
      "reverse": true,
-     "days": 548,
+     "days": 549,
      "recent": false
     },
     "country_ar": "أمريكي",
@@ -1360,7 +1352,7 @@
      "factor": "1:25",
      "date": "2026-06-01",
      "reverse": true,
-     "days": 192,
+     "days": 193,
      "recent": true,
      "open_after": 3.5199999809265137,
      "high_after": 7.150000095367432
@@ -1409,7 +1401,7 @@
      "factor": "1:20",
      "date": "2026-05-04",
      "reverse": true,
-     "days": 220,
+     "days": 221,
      "recent": false,
      "open_after": 1.6200000047683716,
      "high_after": 43.369998931884766
@@ -1458,7 +1450,7 @@
      "factor": "1:5",
      "date": "2026-11-30",
      "reverse": true,
-     "days": 10,
+     "days": 11,
      "recent": true,
      "open_after": 1.0299999713897705,
      "high_after": 1.2599999904632568
@@ -1507,7 +1499,7 @@
      "factor": "1:20",
      "date": "2025-11-21",
      "reverse": true,
-     "days": 384,
+     "days": 385,
      "recent": false
     },
     "country_ar": "أمريكي",
@@ -1554,7 +1546,7 @@
      "factor": "1:20",
      "date": "2023-10-23",
      "reverse": true,
-     "days": 1144,
+     "days": 1145,
      "recent": false
     },
     "country_ar": "سويسري",
@@ -1601,7 +1593,7 @@
      "factor": "1:12",
      "date": "2025-12-08",
      "reverse": true,
-     "days": 367,
+     "days": 368,
      "recent": false,
      "open_after": 6.460000038146973,
      "high_after": 6.769999980926514
@@ -1650,7 +1642,7 @@
      "factor": "1:5",
      "date": "2026-02-06",
      "reverse": true,
-     "days": 307,
+     "days": 308,
      "recent": false,
      "open_after": 3.4000000953674316,
      "high_after": 5.389999866485596
@@ -1699,7 +1691,7 @@
      "factor": "1:100",
      "date": "2025-09-02",
      "reverse": true,
-     "days": 464,
+     "days": 465,
      "recent": false
     },
     "country_ar": "أمريكي",
@@ -1746,7 +1738,7 @@
      "factor": "1:10",
      "date": "2026-11-03",
      "reverse": true,
-     "days": 37,
+     "days": 38,
      "recent": true,
      "open_after": 3.119999885559082,
      "high_after": 4.909999847412109
@@ -1795,7 +1787,7 @@
      "factor": "1:20",
      "date": "2024-09-05",
      "reverse": true,
-     "days": 826,
+     "days": 827,
      "recent": false
     },
     "country_ar": "أمريكي",
@@ -1924,7 +1916,7 @@
      "factor": "1:16",
      "date": "2025-12-30",
      "reverse": true,
-     "days": 345,
+     "days": 346,
      "recent": false,
      "open_after": 7.96999979019165,
      "high_after": 9.970000267028809
@@ -2014,7 +2006,7 @@
      "factor": "1:20",
      "date": "2025-08-05",
      "reverse": true,
-     "days": 492,
+     "days": 493,
      "recent": false
     },
     "country_ar": "أمريكي",
@@ -2046,7 +2038,7 @@
   },
   {
    "ticker": "GIPR",
-   "price": 0.1666,
+   "price": 0.165,
    "price_label": "أفتر ماركت",
    "note": "اختبار منطقة 0.176–0.1778 وفشل كسرها (أو سحب سيولة تحت 0.1246 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.1408–0.1584، ص54)",
    "source": "قائمة الارتكاز (تطبيق الملف)",
@@ -2061,7 +2053,7 @@
      "factor": "1:10",
      "date": "2026-07-10",
      "reverse": true,
-     "days": 153,
+     "days": 154,
      "recent": true,
      "open_after": 1.3899999856948853,
      "high_after": 1.7599999904632568
@@ -2110,7 +2102,7 @@
      "factor": "1:10",
      "date": "2025-04-07",
      "reverse": true,
-     "days": 612,
+     "days": 613,
      "recent": false
     },
     "country_ar": "ماليزي",
@@ -2157,7 +2149,7 @@
      "factor": "1:5",
      "date": "2026-10-21",
      "reverse": true,
-     "days": 50,
+     "days": 51,
      "recent": true,
      "open_after": 2.700000047683716,
      "high_after": 4.46999979019165
@@ -2288,7 +2280,7 @@
      "factor": "1:25",
      "date": "2024-04-05",
      "reverse": true,
-     "days": 979,
+     "days": 980,
      "recent": false
     },
     "country_ar": "أمريكي",
@@ -2335,7 +2327,7 @@
      "factor": "1:15",
      "date": "2023-02-15",
      "reverse": true,
-     "days": 1394,
+     "days": 1395,
      "recent": false
     },
     "country_ar": "أمريكي",
@@ -2382,7 +2374,7 @@
      "factor": "1:50",
      "date": "2025-01-16",
      "reverse": true,
-     "days": 693,
+     "days": 694,
      "recent": false
     },
     "country_ar": "أمريكي",

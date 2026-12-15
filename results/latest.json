@@ -1,24 +1,24 @@
 {
- "generated_at_utc": "2026-12-15T11:35:04.615227+00:00",
- "generated_at_et": "2026-12-15T06:35:04.615227-05:00",
+ "generated_at_utc": "2026-12-15T11:45:04.615359+00:00",
+ "generated_at_et": "2026-12-15T06:45:04.615359-05:00",
  "session": "pre",
  "provider": "yahoo",
  "funnel": {
-  "prefiltered": 1330,
-  "with_data": 1330,
+  "prefiltered": 1329,
+  "with_data": 1329,
   "short_history": 13,
   "price_out": 58,
   "low_volume": 494,
-  "outside_float": 300,
-  "nasdaq": 3423,
-  "all": 5833,
+  "outside_float": 301,
+  "nasdaq": 3421,
+  "all": 5831,
   "h4_bars": 0
  },
  "counts": {
-  "universe": 5833,
-  "analyzed": 765,
+  "universe": 5831,
+  "analyzed": 764,
   "ready": 0,
-  "watch": 100,
+  "watch": 99,
   "momentum": 0,
   "ext_quotes": 60,
   "ext_movers_5pct": 0
@@ -649,8 +649,8 @@
     "last_split": "عكسي 1:120 (2025-04-10)",
     "short_available": null,
     "short_pct_float": 0.0392,
-    "ext_price": 0.6135,
-    "ext_chg": -0.028811114,
+    "ext_price": 0.6346,
+    "ext_chg": 0.0045907937999999995,
     "ext_session": "pre"
    },
    "news": []
@@ -2150,8 +2150,8 @@
     "last_split": "عكسي 1:30 (2026-07-31)",
     "short_available": null,
     "short_pct_float": 0.103199996,
-    "ext_price": 0.388,
-    "ext_chg": -0.07860365708857742,
+    "ext_price": 0.382,
+    "ext_chg": -0.09285205414390874,
     "ext_session": "pre"
    },
    "news": []
@@ -2659,12 +2659,14 @@
     "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.306 فوق السعر) (ص66/ص82/ص84/ص86)",
     "فوليوم يتحسن مع الارتداد: فوليومها 984K مقابل متوسط شموع البيع 1363K (ص85/ص86)",
     "شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)",
+    "السعر في البري 0.174 تحت الوقف — الدعم مكسور حالياً",
     "السعر الآن 0.19 تحت منطقة الطلبات 0.19 — ينتظر استردادها (ص17، ص57)"
    ],
    "flags": [
     "صيني عالي التذبذب — خطر (ص71)",
     "فلوت Yahoo 0.63M غير منطقي مقابل عدد الأسهم 6.60M — الفلتر على عدد الأسهم",
-    "سعر منخفض جداً — سبريد واسع"
+    "سعر منخفض جداً — سبريد واسع",
+    "نزل في البري تحت الوقف (0.174)"
    ],
    "tags": [
     "تقسيم عكسي حديث 1:8 (2026-07-27) — افتتح بعده 2.17 وأعلى سعر 3.27",
@@ -2695,7 +2697,9 @@
     "last_close": 0.1899999976158142,
     "last_date": "2026-12-14",
     "neck": null,
-    "static_wait": [],
+    "static_wait": [
+     "السعر في البري 0.174 تحت الوقف — الدعم مكسور حالياً"
+    ],
     "p86": {
      "checks": {
       "ma": [
@@ -2793,8 +2797,8 @@
     "last_split": "عكسي 1:8 (2026-07-27)",
     "short_available": null,
     "short_pct_float": 0.0218,
-    "ext_price": 0.18,
-    "ext_chg": -0.05759158,
+    "ext_price": 0.1741,
+    "ext_chg": -0.08848169,
     "ext_session": "pre"
    },
    "news": []
@@ -3874,8 +3878,8 @@
     "last_split": "عكسي 1:20 (2026-12-07)",
     "short_available": null,
     "short_pct_float": 0.2318,
-    "ext_price": 3.99,
-    "ext_chg": 0.07547169811320753,
+    "ext_price": 3.9503,
+    "ext_chg": 0.06477088948787069,
     "ext_session": "pre"
    },
    "news": []
@@ -4306,8 +4310,8 @@
     "last_split": "عكسي 1:16 (2026-11-27)",
     "short_available": null,
     "short_pct_float": 0.148,
-    "ext_price": 1.6497,
-    "ext_chg": -0.023846159999999998,
+    "ext_price": 1.644,
+    "ext_chg": -0.027218935000000003,
     "ext_session": "pre"
    },
    "news": []
@@ -8557,12 +8561,12 @@
  "new_alerts": [],
  "ext_probe": {
   "AAPL": {
-   "volume": 107706.0,
-   "price": 331.48
+   "volume": 108993.0,
+   "price": 332.0
   },
   "SNDL": {
    "volume": 1143.0,
-   "price": 1.3685
+   "price": 1.37
   }
  }
 }

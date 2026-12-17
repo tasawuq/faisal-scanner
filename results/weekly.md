@@ -1,9 +1,9 @@
-# قائمة الارتكاز (أسلوب فيصل) — 2026-12-16T18:07 نيويورك
+# قائمة الارتكاز (أسلوب فيصل) — 2026-12-16T19:07 نيويورك
 
 كل الأسهم هنا **متابعة فقط — غير جاهزة للدخول** (ص54، ص70). الإشارة الوحيدة: اكتمال شروط ص86 على اليومي أو 4 ساعات، وبعدها طلبات Limit مقسّمة داخل المنطقة.
 
 ## $SMTK — فلووت منخفض جداً / قاع نظيف
-- السعر 0.958 (بري/أفتر 0.8601) | ارتداد مؤكد من الدعم
+- السعر 0.958 (بري/أفتر 0.887) | ارتداد مؤكد من الدعم
 - البيانات: بريطاني - Semiconductor Equipment & Materials - قسم 1:5 (2026-11-23) افتتاح 1.13 - اعلى 1.32 - الشورت المتاح: غير متوفر - فلوت 0.93M - عدد الأسهم 1.01M - سبق صعد من 50.0 (2026-05-14) إلى 288.75 (2026-06-08) +478%
 - الأخبار: Smartkem, Inc. Merger Partner Ferrox Publishes Project Development Framework for the Tivani Critical Minerals Project (Dec 2, 2026) | SmartKem, Inc. Announces 1-for-5 Reverse Stock Split (Nov 19, 2026) | SmartKem Reports 20 Percent Sales Drop (Aug 12, 2025)
 - منطقة الطلب 0.805–0.8131 | طلبات Limit: 0.813 / 0.809 / 0.8051 | الخروج: إغلاق يومي تحت 0.805 | الأهداف 0.97 / 1.019 | منطقة أعمق (غسل) 0.6843–0.7245
@@ -21,7 +21,7 @@
 - متى يكون جاهزاً: اختبار منطقة 0.82–0.8282 وفشل كسرها (أو سحب سيولة تحت 0.75 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.656–0.738، ص54)
 
 ## $ATPC — طبي — الخبر يحرّكه / بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً / 🚩 علم/اختراق بعد قاعدة
-- السعر 1.67 (بري/أفتر 1.622) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
+- السعر 1.67 (بري/أفتر 1.621) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
 - البيانات: ماليزي - Packaged Foods - قسم 1:50 (2026-02-10) افتتاح 2.26 - اعلى 8.5 - الشورت المتاح: غير متوفر - فلوت 0.43M - عدد الأسهم 1.00M - سبق صعد من 1.98 (2026-05-19) إلى 8.5 (2026-05-28) +329%
 - الأخبار: Agape ATP Corporation Appoints Qijun Lu as Co-Chief Financial Officer (Dec 11, 2026) | Agape ATP Corporation Appoints Tang Long Fei as Co-Chief Executive Officer and Announces Board Changes (Dec 10, 2026) | After-Hours Gainers: Biotech Stocks Climb On Data Anticipation And Momentum Buying (Dec 10, 2025)
 - منطقة الطلب 1.48–1.525 | طلبات Limit: 1.52 / 1.5 / 1.48 | الخروج: إغلاق يومي تحت 1.39 | الأهداف 1.7 / 2.03 | منطقة أعمق (غسل) 1.297–1.336
@@ -61,9 +61,9 @@
 - ⚠️ اختراق وهمي سابق (Bull Trap — ص19، ص57)، سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)
 
 ## $DKI — صيني عالي التذبذب ⚠️
-- السعر 1.01 (بري/أفتر 0.9898) | سحب سيولة ثم استرداد الدعم
+- السعر 1.01 (بري/أفتر 0.9897) | سحب سيولة ثم استرداد الدعم
 - البيانات: صيني (هونغ كونغ) - Electronic Gaming & Multimedia - قسم 1:50 (2026-10-22) افتتاح 2.0 - اعلى 2.6 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 1.01M - سبق صعد من 0.315 (2025-12-31) إلى 59.5 (2026-02-02) +18789%
-- الأخبار: Stocks Edge Higher on Tech Stock Strength (Dec 16, 2026) | EOG Resources, Inc. Announces Compensation Details for Incoming Chief Financial Officer Jeffrey W. Hibbard (Dec 16, 2026) | Fox Corporation Reports Acquisition of Roku, Inc. and Supplemental Segment Information (Dec 16, 2026)
+- الأخبار: Stocks Finish Sharply Higher as AI Sentiment Improves (Dec 16, 2026) | Stocks Edge Higher on Tech Stock Strength (Dec 16, 2026) | Darden Restaurants, Inc. Announces End of Darden Savings Plan Blackout Period on December 15, 2026 (Dec 16, 2026)
 - منطقة الطلب 0.961–0.9706 | طلبات Limit: 0.9706 / 0.9658 / 0.9611 | الخروج: إغلاق يومي تحت 0.9487 | الأهداف 1.02 / 1.06 | منطقة أعمق (غسل) 0.8395–0.865
 - شروط ص86 (يومي): 9/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، فوليوم يتحسن مع الارتداد
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.06 فوق السعر) (ص66/ص82/ص84/ص86)؛ فوليوم يتحسن مع الارتداد: فوليومها 30K مقابل متوسط شموع البيع 421K (ص85/ص86)
@@ -71,7 +71,7 @@
 - ⚠️ صيني عالي التذبذب — خطر (ص71)
 
 ## $LGHL — ارتكاز
-- السعر 0.701 (بري/أفتر 0.7022) | سحب سيولة ثم استرداد الدعم
+- السعر 0.701 (بري/أفتر 0.7) | سحب سيولة ثم استرداد الدعم
 - البيانات: سنغافوري - Capital Markets - قسم 1:20 (2026-09-10) افتتاح 8.21 - اعلى 9.54 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 0.05M - سبق صعد من 39.24 (2026-07-13) إلى 117.8 (2026-07-14) +200%
 - الأخبار: Lion Group Holding Ltd. Enters into Exchange Agreement and Issues New Debenture (Dec 14, 2026) | Lion Group Notes Approval of Creditors’ Scheme of Skyfame Realty (Holdings) Limited (In Liquidation) (Dec 7, 2026)
 - منطقة الطلب 0.7–0.707 | طلبات Limit: 0.7069 / 0.7035 / 0.7 | الخروج: إغلاق يومي تحت 0.66 | الأهداف 0.759 / 0.81 | منطقة أعمق (غسل) 0.5999–0.6181
@@ -93,7 +93,7 @@
 ## $CYAB — فلووت منخفض جداً / قاع نظيف
 - السعر 1.33 (بري/أفتر 1.24) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: إسرائيلي - Software - Infrastructure - قسم 1:30 (2026-11-23) افتتاح 1.7 - اعلى 2.39 - الشورت المتاح: غير متوفر - فلوت 0.87M - عدد الأسهم 1.50M - سبق صعد من 2.4 (2026-11-05) إلى 8.1 (2026-11-16) +238%
-- الأخبار: Stocks Edge Higher on Tech Stock Strength (Dec 16, 2026) | EOG Resources, Inc. Announces Compensation Details for Incoming Chief Financial Officer Jeffrey W. Hibbard (Dec 16, 2026) | Fox Corporation Reports Acquisition of Roku, Inc. and Supplemental Segment Information (Dec 16, 2026)
+- الأخبار: Stocks Finish Sharply Higher as AI Sentiment Improves (Dec 16, 2026) | Stocks Edge Higher on Tech Stock Strength (Dec 16, 2026) | Darden Restaurants, Inc. Announces End of Darden Savings Plan Blackout Period on December 15, 2026 (Dec 16, 2026)
 - منطقة الطلب 1.25–1.28 | طلبات Limit: 1.27 / 1.26 / 1.25 | الخروج: إغلاق يومي تحت 1.25 | الأهداف 1.48 / 1.57 | منطقة أعمق (غسل) 1.062–1.125
 - شروط ص86 (يومي): 8/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.58 فوق السعر) (ص66/ص82/ص84/ص86)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 37K مقابل متوسط شموع البيع 140K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)؛ مرور وقت كافٍ بعد شمعة الضخ/التصريف (ص10، ص20)
@@ -237,18 +237,18 @@
 - ⚠️ شمعة ضخ/تصريف قبل 9 يوم (طار إلى 1.87 وأغلق 1.5 بفوليوم 7x)، رفض عند MA20 (ص64)
 
 ## $STI — فلووت منخفض جداً / قاع نظيف
-- السعر 2.56 (بري/أفتر 2.62) | سحب سيولة ثم استرداد الدعم
+- السعر 2.56 (بري/أفتر 2.598) | سحب سيولة ثم استرداد الدعم
 - البيانات: أمريكي - Electrical Equipment & Parts - قسم 1:50 (2025-05-12) - الشورت المتاح: غير متوفر - فلوت 4.48M - عدد الأسهم 9.41M - سبق صعد من 4.37 (2026-05-19) إلى 46.0 (2026-06-05) +952%
-- الأخبار: Stocks Edge Higher on Tech Stock Strength (Dec 16, 2026) | EOG Resources, Inc. Announces Compensation Details for Incoming Chief Financial Officer Jeffrey W. Hibbard (Dec 16, 2026) | Fox Corporation Reports Acquisition of Roku, Inc. and Supplemental Segment Information (Dec 16, 2026)
+- الأخبار: Why Credo Technology Stock Soared on Wednesday (Dec 16, 2026) | Stocks Finish Sharply Higher as AI Sentiment Improves (Dec 16, 2026) | Stocks Edge Higher on Tech Stock Strength (Dec 16, 2026)
 - منطقة الطلب 2.56–2.586 | طلبات Limit: 2.58 / 2.57 / 2.56 | الخروج: إغلاق يومي تحت 2.5 | الأهداف 2.745 / 3.013 | منطقة أعمق (غسل) 2.176–2.304
 - شروط ص86 (يومي): 8/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 3.01 فوق السعر) (ص66/ص82/ص84/ص86)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 157K مقابل متوسط شموع البيع 236K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)؛ السعر الآن 2.56 تحت منطقة الطلبات 2.56 — ينتظر استردادها (ص17، ص57)
 - متى يكون جاهزاً: اختبار منطقة 2.56–2.59 وفشل كسرها (أو سحب سيولة تحت 2.5 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (2.05–2.3، ص54)
 
 ## $GYGY — طرح جديد/تاريخ قصير / فلووت منخفض جداً
-- السعر 0.231 (بري/أفتر 0.215) | سحب سيولة ثم استرداد الدعم
+- السعر 0.231 (بري/أفتر 0.2153) | سحب سيولة ثم استرداد الدعم
 - البيانات: أمريكي - Software - Infrastructure - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 4.41M - عدد الأسهم 14.4M - سبق صعد من 1.7 (2026-08-18) إلى 4.09 (2026-08-20) +141%
-- الأخبار: Stocks Edge Higher on Tech Stock Strength (Dec 16, 2026) | EOG Resources, Inc. Announces Compensation Details for Incoming Chief Financial Officer Jeffrey W. Hibbard (Dec 16, 2026) | Fox Corporation Reports Acquisition of Roku, Inc. and Supplemental Segment Information (Dec 16, 2026)
+- الأخبار: Why Credo Technology Stock Soared on Wednesday (Dec 16, 2026) | Stocks Finish Sharply Higher as AI Sentiment Improves (Dec 16, 2026) | Stocks Edge Higher on Tech Stock Strength (Dec 16, 2026)
 - منطقة الطلب 0.23–0.2323 | طلبات Limit: 0.2323 / 0.2312 / 0.2301 | الخروج: إغلاق يومي تحت 0.21 | الأهداف 0.24 / 0.2726 | منطقة أعمق (غسل) 0.2079–0.2142
 - شروط ص86 (يومي): 8/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، فوليوم يتحسن مع الارتداد، محفز أو هدف علوي
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.2726 فوق السعر) (ص66/ص82/ص84/ص86)؛ فوليوم يتحسن مع الارتداد: فوليومها 166K مقابل متوسط شموع البيع 277K (ص85/ص86)؛ محفز أو هدف علوي: تحت مقاومة مباشرة 0.24 (+3.8%) والخسارة −9.2% (ص66/ص84/ص88)
@@ -256,7 +256,7 @@
 - ⚠️ سعر منخفض جداً — سبريد واسع
 
 ## $MOBX — بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً
-- السعر 1.16 (بري/أفتر 1.21) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 1.16 (بري/أفتر 1.19) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: أمريكي - Semiconductors - قسم 1:7 (2026-11-17) افتتاح 2.77 - اعلى 2.92 - الشورت المتاح: غير متوفر - فلوت 1.59M - عدد الأسهم 3.38M - سبق صعد من 9.17 (2026-02-17) إلى 93.1 (2026-03-06) +915%
 - الأخبار: Mobix Labs, Inc. Enters into Note Amendments with Leviston Resources, LLC (Nov 23, 2026) | Mobix Labs, Inc. Implements One-for-Seven Reverse Stock Split (Nov 20, 2026) | Mobix Labs Secures Six-Figure Production Orders (Nov 5, 2026)
 - منطقة الطلب 1.14–1.151 | طلبات Limit: 1.15 / 1.14 / 1.14 | الخروج: إغلاق يومي تحت 1.14 | الأهداف 1.28 / 1.41 | منطقة أعمق (غسل) 0.969–1.026
@@ -275,7 +275,7 @@
 - متى يكون جاهزاً: اختبار منطقة 1.75–1.77 وفشل كسرها (أو سحب سيولة تحت 1.57 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.4–1.57، ص54)
 
 ## $AMST — فلووت منخفض جداً
-- السعر 0.4493 (بري/أفتر 0.4493) | سحب سيولة ثم استرداد الدعم
+- السعر 0.4493 (بري/أفتر 0.4118) | سحب سيولة ثم استرداد الدعم
 - البيانات: أمريكي - Software - Application - قسم 1:12 (2023-02-22) - الشورت المتاح: غير متوفر - فلوت 4.51M - عدد الأسهم 6.55M - سبق صعد من 0.77 (2026-05-12) إلى 2.67 (2026-05-19) +247%
 - الأخبار: Amesite Inc. Announces Voting Results from Annual Meeting (Dec 10, 2026) | Amesite Inc. Received Nasdaq Deficiency Letter Regarding Stockholders' Equity Requirement (Dec 8, 2026) | Amesite Inc. Announces New NurseMagic® Enterprise Agreement Serving Approximately 2,000 Patients (Nov 17, 2026)
 - منطقة الطلب 0.432–0.4363 | طلبات Limit: 0.4363 / 0.4342 / 0.4321 | الخروج: إغلاق يومي تحت 0.411 | الأهداف 0.463 / 0.47 | منطقة أعمق (غسل) 0.4138–0.4255
@@ -372,7 +372,7 @@
 - متى يكون جاهزاً: اختبار منطقة 0.62–0.6262 وفشل كسرها (أو سحب سيولة تحت 0.62 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.496–0.558، ص54)
 
 ## $CNET — صيني عالي التذبذب ⚠️ / بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً / 🚩 علم/اختراق بعد قاعدة
-- السعر 0.8339 (بري/أفتر 0.7623) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
+- السعر 0.8339 (بري/أفتر 0.7602) | 🚩 اختراق مدروس بعد قاعدة + إعادة اختبار ناجحة
 - البيانات: صيني (هونغ كونغ) - Advertising Agencies - قسم 1:4 (2024-09-30) - الشورت المتاح: غير متوفر - فلوت 3.03M - عدد الأسهم 3.67M - سبق صعد من 0.64 (2026-07-24) إلى 1.86 (2026-07-30) +191%
 - الأخبار: ZW Data Action Technologies Inc. Subsidiary Enters Purchase Agreement for Alpha Three Capital Pte. Ltd. Equity Interests (Dec 14, 2026) | ZW Data Action Technologies Inc. Receives Nasdaq Deficiency Letter Regarding Minimum Bid Price (Dec 11, 2026)
 - منطقة الطلب 0.7056–0.7272 | طلبات Limit: 0.7272 / 0.7164 / 0.7057 | الخروج: إغلاق يومي تحت 0.7 | الأهداف 0.84 / 0.9301 | منطقة أعمق (غسل) 0.6732–0.6936
@@ -444,7 +444,7 @@
 ## $AHMA — فلووت منخفض جداً / قاع نظيف
 - السعر 0.6566 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: إماراتي - Travel Services - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 2.14M - عدد الأسهم 11.0M - سبق صعد من 4.74 (2025-12-31) إلى 39.5 (2026-01-22) +733%
-- الأخبار: Stocks Edge Higher on Tech Stock Strength (Dec 16, 2026) | EOG Resources, Inc. Announces Compensation Details for Incoming Chief Financial Officer Jeffrey W. Hibbard (Dec 16, 2026) | Fox Corporation Reports Acquisition of Roku, Inc. and Supplemental Segment Information (Dec 16, 2026)
+- الأخبار: Optex Systems Holdings, Inc. Reports Fiscal 2026 Revenue of $44.5 million and Appoints Sharie Abbott as CFO (Dec 16, 2026) | KBR, Inc. Board of Directors Approves Spin-Off of Trinzic (Dec 16, 2026) | Fox Factory Holding Corp. Reports Executive Retention Awards (Dec 16, 2026)
 - منطقة الطلب 0.6–0.606 | طلبات Limit: 0.606 / 0.6031 / 0.6001 | الخروج: إغلاق يومي تحت 0.6 | الأهداف 0.6701 / 0.765 | منطقة أعمق (غسل) 0.51–0.54
 - شروط ص86 (يومي): 4/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، RSI وصل 23–27، MACD يتحسن أو تقاطع، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.811 فوق السعر) (ص66/ص82/ص84/ص86)؛ RSI وصل 23–27: أدنى RSI 30 (الحالي 35) (ص65/ص86)؛ MACD يتحسن أو تقاطع: سلبي — ما بدأ يتحسن (ص85/ص86)؛ اختبار الدعم وفشل الكسر: ما صار اختبار ثاني للدعم بعد القاع الأول (ص86/ص17)
@@ -622,7 +622,7 @@
 ## $NWGL — بعد ارتداد أول — ينتظر Retest / نموذج W
 - السعر 3.26 | إعادة اختبار خط العنق بنجاح
 - البيانات: Macau - Lumber & Wood Production - قسم 1:80 (2026-11-06) افتتاح 2.21 - اعلى 9.7 - الشورت المتاح: غير متوفر - فلوت غير معروف - عدد الأسهم 1.62M - سبق صعد من 27.76 (2026-08-18) إلى 158.4 (2026-09-15) +471%
-- الأخبار: Stocks Edge Higher on Tech Stock Strength (Dec 16, 2026) | EOG Resources, Inc. Announces Compensation Details for Incoming Chief Financial Officer Jeffrey W. Hibbard (Dec 16, 2026) | Fox Corporation Reports Acquisition of Roku, Inc. and Supplemental Segment Information (Dec 16, 2026)
+- الأخبار: Stocks Finish Sharply Higher as AI Sentiment Improves (Dec 16, 2026) | Fulton Financial Corporation Appoints Atul Malhotra as Chief Operating Officer and Meg R. Mueller as Chief Risk Officer Effective January 4, 2027 (Dec 16, 2026) | Optex Systems Holdings, Inc. Reports Fiscal 2026 Revenue of $44.5 million and Appoints Sharie Abbott as CFO (Dec 16, 2026)
 - منطقة الطلب 2.94–3.03 | طلبات Limit: 3.03 / 2.98 / 2.94 | الخروج: إغلاق يومي تحت 2.86 | الأهداف 3.51 / 3.82 | منطقة أعمق (غسل) 2.499–2.646
 - شروط ص86 (يومي): 7/11 — ناقص: اختبار الدعم وفشل الكسر، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، ضغط بيع سابق ثم ضعف الهبوط
 - لماذا غير جاهز: اختبار الدعم وفشل الكسر: ما رجع لاختبار 3.0 بعد أو ما ثبت فوقه (ص86/ص17)؛ فوليوم يتحسن مع الارتداد: الاختراق بذيل علوي طويل وإغلاق ضعيف — علامة اختراق وهمي (ص19) (ص85/ص86)؛ شمعة انعكاس عند الدعم: ما فيه شمعة ثبات على إعادة الاختبار (ص82/ص86)؛ ضغط بيع سابق ثم ضعف الهبوط: هبط 98% من أعلى 90 يوم، والبيع ما ضعف بعد (ص85)
@@ -741,7 +741,7 @@
 ## $JDZG — صيني عالي التذبذب ⚠️ / فلووت منخفض جداً / قاع نظيف
 - السعر 1.3 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: صيني - Education & Training Services - قسم 1:20 (2026-12-11) افتتاح 1.57 - اعلى 1.93 - الشورت المتاح: غير متوفر - فلوت 0.26M - عدد الأسهم 0.59M - سبق صعد من 220.0 (2026-05-05) إلى 1340.0 (2026-06-03) +509%
-- الأخبار: Stocks Edge Higher on Tech Stock Strength (Dec 16, 2026) | EOG Resources, Inc. Announces Compensation Details for Incoming Chief Financial Officer Jeffrey W. Hibbard (Dec 16, 2026) | Fox Corporation Reports Acquisition of Roku, Inc. and Supplemental Segment Information (Dec 16, 2026)
+- الأخبار: Stocks Finish Sharply Higher as AI Sentiment Improves (Dec 16, 2026) | XMax Inc. Entered into a Supplemental Agreement on Cash Security Deposit (Dec 16, 2026) | Fulton Financial Corporation Appoints Atul Malhotra as Chief Operating Officer and Meg R. Mueller as Chief Risk Officer Effective January 4, 2027 (Dec 16, 2026)
 - منطقة الطلب 1.2–1.212 | طلبات Limit: 1.21 / 1.21 / 1.21 | الخروج: إغلاق يومي تحت 1.2 | الأهداف 1.35 / 1.788 | منطقة أعمق (غسل) 1.02–1.08
 - شروط ص86 (يومي): 6/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، دعم/قاع واضح، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.79 فوق السعر) (ص66/ص82/ص84/ص86)؛ دعم/قاع واضح: منطقة 1.2–1.21 لمسها 2 مرات خلال 4 يوم — ما تكوّنت قاعدة بعد (أقل من أسبوع) (ص86)؛ تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 1.2 مو أعلى من اللي قبله 1.2، والشموع ما تقلصت (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: فوليومها 79K مقابل متوسط شموع البيع 190K (ص85/ص86)
@@ -751,7 +751,7 @@
 ## $SLGB — صيني عالي التذبذب ⚠️ / فلووت منخفض جداً / قاع نظيف
 - السعر 0.141 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: صيني (هونغ كونغ) - Integrated Freight & Logistics - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 5.00M - عدد الأسهم 29.2M - سبق صعد من 0.924 (2025-12-26) إلى 4.22 (2026-01-28) +357%
-- الأخبار: Stocks Finish Sharply Higher as AI Sentiment Improves (Dec 16, 2026) | Stocks Edge Higher on Tech Stock Strength (Dec 16, 2026) | EOG Resources, Inc. Announces Compensation Details for Incoming Chief Financial Officer Jeffrey W. Hibbard (Dec 16, 2026)
+- الأخبار: Stocks Finish Sharply Higher as AI Sentiment Improves (Dec 16, 2026) | XMax Inc. Entered into a Supplemental Agreement on Cash Security Deposit (Dec 16, 2026) | Fulton Financial Corporation Appoints Atul Malhotra as Chief Operating Officer and Meg R. Mueller as Chief Risk Officer Effective January 4, 2027 (Dec 16, 2026)
 - منطقة الطلب 0.13–0.1313 | طلبات Limit: 0.1312 / 0.1306 / 0.13 | الخروج: إغلاق يومي تحت 0.13 | الأهداف 0.148 / 0.1533 | منطقة أعمق (غسل) 0.1105–0.117
 - شروط ص86 (يومي): 6/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، RSI وصل 23–27، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.1533 فوق السعر) (ص66/ص82/ص84/ص86)؛ RSI وصل 23–27: أدنى RSI 30 (الحالي 41) (ص65/ص86)؛ تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 0.13 مو أعلى من اللي قبله 0.13، والشموع تتقلص (ص12/ص13)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 179K مقابل متوسط شموع البيع 10815K (ص85/ص86)
@@ -840,7 +840,7 @@
 ## $PRFX — طبي — الخبر يحرّكه / فلووت منخفض جداً
 - السعر 1.08 | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: إسرائيلي - Drug Manufacturers - Specialty & Generic - قسم 1:5 (2026-02-06) افتتاح 3.4 - اعلى 5.39 - الشورت المتاح: غير متوفر - فلوت 2.51M - عدد الأسهم 3.50M - سبق صعد من 1.28 (2026-05-21) إلى 5.39 (2026-05-29) +321%
-- الأخبار: PRF Technologies Ltd. Extends Proxy Deadline to Sunday, December 20, 2026 (Dec 15, 2026) | PRF Technologies’ LayerBio Doses First Patient in Phase 2 Clinical Trial of OcuRing™-K (Dec 14, 2026) | PRF Technologies Ltd. Reports Supreme Court Decision on Appeal and Stay Motion (Dec 9, 2026)
+- الأخبار: PRF Technologies Ltd. Issues Board Response to S.H.N. Financial Investments Position Statement (Dec 16, 2026) | PRF Technologies Ltd. Extends Proxy Deadline to Sunday, December 20, 2026 (Dec 15, 2026) | PRF Technologies’ LayerBio Doses First Patient in Phase 2 Clinical Trial of OcuRing™-K (Dec 14, 2026)
 - منطقة الطلب 0.97–0.9797 | طلبات Limit: 0.9797 / 0.9749 / 0.9701 | الخروج: إغلاق يومي تحت 0.46 | الأهداف 1.09 / 1.18 | منطقة أعمق (غسل) 0.9118–0.9394
 - شروط ص86 (يومي): 4/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، MACD يتحسن أو تقاطع، اختبار الدعم وفشل الكسر، تجميع: قيعان أعلى وشموع تتقلص، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، محفز أو هدف علوي
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.1 فوق السعر) (ص66/ص82/ص84/ص86)؛ MACD يتحسن أو تقاطع: سلبي — ما بدأ يتحسن (ص85/ص86)؛ اختبار الدعم وفشل الكسر: كسر الدعم 0.97 وبقي تحته (ص17: ليس سحب سيولة بل ضعف) (ص86/ص17)؛ تجميع: قيعان أعلى وشموع تتقلص: ما فيه قاعين للمقارنة بعد، والشموع تتقلص (ص12/ص13)
@@ -850,7 +850,7 @@
 ## $CABR — طبي — الخبر يحرّكه / بعد ارتداد أول — ينتظر Retest / فلووت منخفض جداً
 - السعر 0.661 | سحب سيولة ثم استرداد الدعم
 - البيانات: أمريكي - Drug Manufacturers - Specialty & Generic - بدون تقسيم مسجل - الشورت المتاح: غير متوفر - فلوت 3.48M - عدد الأسهم 11.5M
-- الأخبار: Stocks Finish Sharply Higher as AI Sentiment Improves (Dec 16, 2026) | Uber’s Co-Founder Just Called Toast an “Abusive Food Tech Company.” Should Investors Worry? (Dec 16, 2026) | Match Group Spends $125 Million a Year on Safety as AI Takes On Dating App Moderation (Dec 16, 2026)
+- الأخبار: Stocks Finish Sharply Higher as AI Sentiment Improves (Dec 16, 2026) | XMax Inc. Entered into a Supplemental Agreement on Cash Security Deposit (Dec 16, 2026) | Fulton Financial Corporation Appoints Atul Malhotra as Chief Operating Officer and Meg R. Mueller as Chief Risk Officer Effective January 4, 2027 (Dec 16, 2026)
 - منطقة الطلب 0.6–0.612 | طلبات Limit: 0.6119 / 0.606 / 0.6001 | الخروج: إغلاق يومي تحت 0.501 | الأهداف 0.668 / 0.706 | منطقة أعمق (غسل) 0.496–0.511
 - شروط ص86 (يومي): 6/11 — ناقص: تحت المتوسطات ثم بدأ يستعيدها، RSI وصل 23–27، فوليوم يتحسن مع الارتداد، شمعة انعكاس عند الدعم، محفز أو هدف علوي
 - لماذا غير جاهز: تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 0.668 فوق السعر) (ص66/ص82/ص84/ص86)؛ RSI وصل 23–27: أدنى RSI 31 (الحالي 44) (ص65/ص86)؛ فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 89K مقابل متوسط شموع البيع 154K (ص85/ص86)؛ شمعة انعكاس عند الدعم: آخر شمعة بعيدة عن منطقة الدعم (ص82/ص86)
@@ -938,7 +938,7 @@
 - ⚠️ شمعة ضخ/تصريف قبل 5 يوم (طار إلى 0.302 وأغلق 0.269 بفوليوم 386x)، سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)، سعر منخفض جداً — سبريد واسع
 
 ## $DOGZ — صيني عالي التذبذب ⚠️
-- السعر 0.5272 (بري/أفتر 0.5272) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 0.5272 (بري/أفتر 0.53) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: صيني - Leisure - قسم 1:20 (2023-11-07) - الشورت المتاح: غير متوفر - فلوت 7.48M - عدد الأسهم 8.55M - سبق صعد من 0.1729 (2026-11-25) إلى 0.94 (2026-12-07) +444%
 - الأخبار: Dogness Intl Corp Class A trading resumes (Jan 3, 2025) | Dogness Intl Corp Class A trading halted, volatility trading pause (Jan 3, 2025)
 - منطقة الطلب 0.5141–0.5192 | طلبات Limit: 0.5192 / 0.5167 / 0.5142 | الخروج: إغلاق يومي تحت 0.5141 | الأهداف 0.5413 / 0.56 | منطقة أعمق (غسل) 0.437–0.4627
@@ -948,7 +948,7 @@
 - ⚠️ صيني عالي التذبذب — خطر (ص71)، توه مدبل: من 0.1729 إلى 0.66، شمعة ضخ/تصريف قبل 7 يوم (طار إلى 0.94 وأغلق 0.791 بفوليوم 24x)
 
 ## $GLXG — صيني عالي التذبذب ⚠️
-- السعر 1.22 (بري/أفتر 1.19) | ارتكاز عند الدعم — بانتظار التأكيد
+- السعر 1.22 (بري/أفتر 1.18) | ارتكاز عند الدعم — بانتظار التأكيد
 - البيانات: صيني (هونغ كونغ) - Staffing & Employment Services - قسم 1:10 (2025-09-08) - الشورت المتاح: غير متوفر - فلوت 5.24M - عدد الأسهم 6.36M - سبق صعد من 0.72 (2026-06-08) إلى 4.79 (2026-06-11) +565%
 - الأخبار: Galaxy Payroll Group Limited Received Nasdaq Notification Regarding Minimum Bid Price Deficiency (Dec 3, 2026)
 - منطقة الطلب 1.03–1.04 | طلبات Limit: 1.04 / 1.04 / 1.03 | الخروج: إغلاق يومي تحت 1.03 | الأهداف 1.232 / 1.29 | منطقة أعمق (غسل) 0.9504–0.9792

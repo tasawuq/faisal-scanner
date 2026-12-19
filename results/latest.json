@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-19T00:32:18.622612+00:00",
- "generated_at_et": "2026-12-18T19:32:18.622612-05:00",
+ "generated_at_utc": "2026-12-19T00:42:18.622749+00:00",
+ "generated_at_et": "2026-12-18T19:42:18.622749-05:00",
  "session": "post",
  "provider": "yahoo",
  "funnel": {
@@ -20,7 +20,7 @@
   "ready": 0,
   "watch": 82,
   "momentum": 0,
-  "ext_quotes": 60,
+  "ext_quotes": 0,
   "ext_movers_5pct": 0
  },
  "ready": [],
@@ -235,10 +235,7 @@
     },
     "last_split": "عكسي 1:30 (2026-07-31)",
     "short_available": null,
-    "short_pct_float": 0.0586,
-    "ext_price": 0.911,
-    "ext_chg": -0.08827059999999999,
-    "ext_session": "post"
+    "short_pct_float": 0.0586
    },
    "news": [
     {
@@ -452,10 +449,7 @@
     "split": {},
     "last_split": null,
     "short_available": null,
-    "short_pct_float": 0.0108,
-    "ext_price": 0.1501,
-    "ext_chg": -0.03782058,
-    "ext_session": "post"
+    "short_pct_float": 0.0108
    },
    "news": []
   },
@@ -654,10 +648,7 @@
     "industry": "Software - Infrastructure",
     "split": {},
     "last_split": null,
-    "short_available": null,
-    "ext_price": 0.22,
-    "ext_chg": -0.05376345,
-    "ext_session": "post"
+    "short_available": null
    },
    "news": []
   },
@@ -1078,10 +1069,7 @@
     },
     "last_split": "عكسي 1:10 (2026-02-10)",
     "short_available": null,
-    "short_pct_float": 0.0062,
-    "ext_price": 1.23,
-    "ext_chg": 0.016528909,
-    "ext_session": "post"
+    "short_pct_float": 0.0062
    },
    "news": []
   },
@@ -1498,10 +1486,7 @@
     "industry": "",
     "split": {},
     "last_split": null,
-    "short_available": null,
-    "ext_price": 0.2851,
-    "ext_chg": -0.065858445,
-    "ext_session": "post"
+    "short_available": null
    },
    "news": [
     {
@@ -8561,6 +8546,7 @@
  ],
  "momentum": [],
  "errors": [
+  "yahoo quotes empty in post — nasdaq fallback 0/60",
   "nasdaq splits: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time"
  ],
  "ext_debug": [],

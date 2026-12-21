@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-21T22:09:42.734496+00:00",
- "generated_at_et": "2026-12-21T17:09:42.734496-05:00",
+ "generated_at_utc": "2026-12-21T22:48:25.520080+00:00",
+ "generated_at_et": "2026-12-21T17:48:25.520080-05:00",
  "session": "post",
  "provider": "yahoo",
  "funnel": {
@@ -20,7 +20,7 @@
   "ready": 0,
   "watch": 96,
   "momentum": 0,
-  "ext_quotes": 60,
+  "ext_quotes": 0,
   "ext_movers_5pct": 0
  },
  "ready": [],
@@ -634,10 +634,7 @@
     },
     "last_split": "عكسي 1:10 (2026-07-20)",
     "short_available": null,
-    "short_pct_float": 0.0222,
-    "ext_price": 1.51,
-    "ext_chg": -0.073619633,
-    "ext_session": "post"
+    "short_pct_float": 0.0222
    },
    "news": []
   },
@@ -838,10 +835,7 @@
     "split": {},
     "last_split": null,
     "short_available": null,
-    "short_pct_float": 0.0184,
-    "ext_price": 0.57,
-    "ext_chg": -0.07166128,
-    "ext_session": "post"
+    "short_pct_float": 0.0184
    },
    "news": []
   },
@@ -1058,10 +1052,7 @@
     },
     "last_split": "عكسي 1:100 (2026-10-26)",
     "short_available": null,
-    "short_pct_float": 0.0555,
-    "ext_price": 1.6335,
-    "ext_chg": 0.04711541,
-    "ext_session": "post"
+    "short_pct_float": 0.0555
    },
    "news": []
   },
@@ -1267,10 +1258,7 @@
     },
     "last_split": "عكسي 1:20 (2026-05-04)",
     "short_available": null,
-    "short_pct_float": 0.0729,
-    "ext_price": 2.19,
-    "ext_chg": 0.0,
-    "ext_session": "post"
+    "short_pct_float": 0.0729
    },
    "news": []
   },
@@ -1668,10 +1656,7 @@
     },
     "last_split": "عكسي 1:25 (2024-04-05)",
     "short_available": null,
-    "short_pct_float": 0.0579,
-    "ext_price": 1.95,
-    "ext_chg": 0.020942452,
-    "ext_session": "post"
+    "short_pct_float": 0.0579
    },
    "news": []
   },
@@ -2504,10 +2489,7 @@
     },
     "last_split": "عكسي 1:40 (2026-10-13)",
     "short_available": null,
-    "short_pct_float": 0.087,
-    "ext_price": 0.8697,
-    "ext_chg": 0.020056340000000002,
-    "ext_session": "post"
+    "short_pct_float": 0.087
    },
    "news": []
   },
@@ -4020,7 +4002,7 @@
     },
     "volume": {
      "score": 0.0,
-     "note": "فوليومها 26K مقابل متوسط شموع البيع 62K"
+     "note": "آخر شمعة حمراء — فوليومها 26K مقابل متوسط شموع البيع 62K"
     },
     "candle": {
      "score": 1.0,
@@ -4065,7 +4047,7 @@
    "waiting_for": [
     "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.38 فوق السعر) (ص66/ص82/ص84/ص86)",
     "تجميع: قيعان أعلى وشموع تتقلص: قاع الاختبار الأخير 1.1 مو أعلى من اللي قبله 1.1، والشموع تتقلص (ص12/ص13)",
-    "فوليوم يتحسن مع الارتداد: فوليومها 26K مقابل متوسط شموع البيع 62K (ص85/ص86)",
+    "فوليوم يتحسن مع الارتداد: آخر شمعة حمراء — فوليومها 26K مقابل متوسط شموع البيع 62K (ص85/ص86)",
     "توه مدبل (من 0.793 إلى 1.98) — «فيه خطوره… غير امن الان» (ص59)",
     "مرور وقت كافٍ بعد شمعة الضخ/التصريف (ص10، ص20)"
    ],
@@ -4132,7 +4114,7 @@
       ],
       "volume": [
        false,
-       "فوليومها 26K مقابل متوسط شموع البيع 62K"
+       "آخر شمعة حمراء — فوليومها 26K مقابل متوسط شموع البيع 62K"
       ],
       "candle": [
        true,
@@ -8459,6 +8441,7 @@
  ],
  "momentum": [],
  "errors": [
+  "yahoo quotes empty in post — nasdaq fallback 0/60",
   "nasdaq splits: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time"
  ],
  "ext_debug": [],

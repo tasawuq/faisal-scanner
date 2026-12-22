@@ -1,5 +1,5 @@
 {
- "generated_at_et": "2026-12-22T17:39:00.014071-05:00",
+ "generated_at_et": "2026-12-22T18:09:54.759884-05:00",
  "mode": "quick",
  "session": "post",
  "ready": [],
@@ -8,65 +8,163 @@
  "debug": {
   "momentum": "off",
   "watch": {
-   "entries": 49,
+   "entries": 48,
    "bars": 0
   }
  },
  "watchlist": [
   {
-   "ticker": "RBNE",
-   "price": 1.1359,
+   "ticker": "SLXN",
+   "price": null,
    "price_label": "أفتر ماركت",
-   "note": "رجوع لاختبار 1.17 والثبات فوقه بشمعة يومية أو 4 ساعات (لا شراء للاختراق نفسه ص20، ص68)، والطلبات Limit عند 1.18–1.15",
+   "note": "اختبار منطقة 1.4–1.41 وفشل كسرها (أو سحب سيولة تحت 1.4 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.12–1.26، ص54)",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "اختراق وهمي سابق (Bull Trap — ص19، ص57)، سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)",
+   "data": {
+    "float": 208051,
+    "shares": 779430,
+    "last_split": "عكسي 1:24 (2026-11-11)",
+    "split": {
+     "factor": "1:24",
+     "date": "2026-11-11",
+     "reverse": true,
+     "days": 41,
+     "recent": true,
+     "open_after": 2.799999952316284,
+     "high_after": 3.8889999389648438
+    },
+    "country_ar": "إسرائيلي",
+    "industry": "Biotechnology",
+    "short_available": null,
+    "runner": {
+     "pct": 1.8831168884785199,
+     "from": 55.439998626708984,
+     "from_date": "2026-05-15",
+     "to": 159.83999633789062,
+     "to_date": "2026-05-20",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 1.4,
+    "demand_high": 1.414,
+    "stop": 1.39,
+    "breakout": null,
+    "targets": [
+     1.5,
+     1.61
+    ]
+   },
+   "state": "NO_DATA",
+   "state_ar": "لا توجد بيانات سعر",
+   "alert": false,
+   "session": "post"
+  },
+  {
+   "ticker": "FMFC",
+   "price": null,
+   "price_label": "أفتر ماركت",
+   "note": "اختبار منطقة 0.9–0.909 وفشل كسرها (أو سحب سيولة تحت 0.75 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.72–0.81، ص54)",
    "source": "قائمة الارتكاز (تطبيق الملف)",
    "added": "",
    "label": "قائمة الارتكاز",
    "warn": "",
    "data": {
-    "float": 1091894,
-    "shares": 1091858,
-    "last_split": "عكسي 1:75 (2026-11-24)",
+    "float": 163080,
+    "shares": 1071700,
+    "last_split": "عكسي 1:40 (2026-10-13)",
     "split": {
-     "factor": "1:75",
-     "date": "2026-11-24",
+     "factor": "1:40",
+     "date": "2026-10-13",
      "reverse": true,
-     "days": 28,
+     "days": 70,
      "recent": true,
-     "open_after": 2.799999952316284,
-     "high_after": 3.3299999237060547
+     "open_after": 4.320000171661377,
+     "high_after": 7.558000087738037
     },
-    "country_ar": "قبرصي",
-    "industry": "Oil & Gas Midstream",
+    "country_ar": "Cambodia",
+    "industry": "Footwear & Accessories",
     "short_available": null,
     "runner": {
-     "pct": 1.8857142857142857,
-     "from": 26.25,
-     "from_date": "2026-10-20",
-     "to": 75.75,
-     "to_date": "2026-10-21",
+     "pct": 4.707317112883524,
+     "from": 8.199999809265137,
+     "from_date": "2026-07-29",
+     "to": 46.79999923706055,
+     "to_date": "2026-07-31",
      "is_runner": true
     }
    },
    "levels": {
-    "demand_low": 1.1456,
-    "demand_high": 1.1807,
-    "stop": 1.12,
+    "demand_low": 0.9,
+    "demand_high": 0.909,
+    "stop": 0.7499,
     "breakout": null,
     "targets": [
-     1.27,
-     1.51
+     0.98,
+     1.01
+    ]
+   },
+   "state": "NO_DATA",
+   "state_ar": "لا توجد بيانات سعر",
+   "alert": false,
+   "session": "post"
+  },
+  {
+   "ticker": "CIIT",
+   "price": 1.58,
+   "price_label": "أفتر ماركت",
+   "note": "رجوع لاختبار 1.45 والثبات فوقه بشمعة يومية أو 4 ساعات (لا شراء للاختراق نفسه ص20، ص68)، والطلبات Limit عند 1.46–1.42",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "صيني عالي التذبذب — خطر (ص71)",
+   "data": {
+    "float": 949280,
+    "shares": 1184039,
+    "last_split": "عكسي 1:10 (2026-07-20)",
+    "split": {
+     "factor": "1:10",
+     "date": "2026-07-20",
+     "reverse": true,
+     "days": 155,
+     "recent": true,
+     "open_after": 3.190000057220459,
+     "high_after": 4.090000152587891
+    },
+    "country_ar": "صيني (هونغ كونغ)",
+    "industry": "Integrated Freight & Logistics",
+    "short_available": null,
+    "runner": {
+     "pct": 3.5145630231956737,
+     "from": 10.300000190734863,
+     "from_date": "2026-06-03",
+     "to": 46.5,
+     "to_date": "2026-06-10",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 1.421,
+    "demand_high": 1.4645,
+    "stop": 1.39,
+    "breakout": null,
+    "targets": [
+     1.54,
+     1.6468
     ]
    },
    "alert": false,
    "state": "WAITING",
-   "state_ar": "تحت منطقة الطلب (1.1456) — ينتظر استرداد أو المنطقة الأعمق",
+   "state_ar": "فوق منطقة الطلب بـ 8% — الطلبات تنتظر 1.421–1.4645 (لا مطاردة)",
    "session": "post"
   },
   {
    "ticker": "CYAB",
    "price": 1.2106,
    "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 1.25–1.28 وفشل كسرها (أو سحب سيولة تحت 1.25 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.0–1.12، ص54)",
+   "note": "اختبار منطقة 1.25–1.28 وفشل كسرها (أو سحب سيولة تحت 1.2 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.0–1.12، ص54)",
    "source": "قائمة الارتكاز (تطبيق الملف)",
    "added": "",
    "label": "قائمة الارتكاز",
@@ -99,16 +197,114 @@
    "levels": {
     "demand_low": 1.25,
     "demand_high": 1.28,
-    "stop": 1.24,
+    "stop": 1.19,
     "breakout": null,
     "targets": [
      1.315,
-     1.484
+     1.467
     ]
    },
    "alert": false,
-   "state": "BELOW_STOP",
-   "state_ar": "تحت وقف القائمة 1.24 — الدعم مكسور، الانتظار أعمق (ص54)",
+   "state": "WAITING",
+   "state_ar": "تحت منطقة الطلب (1.25) — ينتظر استرداد أو المنطقة الأعمق",
+   "session": "post"
+  },
+  {
+   "ticker": "YYAI",
+   "price": 0.7565,
+   "price_label": "أفتر ماركت",
+   "note": "رجوع لاختبار 0.743 والثبات فوقه بشمعة يومية أو 4 ساعات (لا شراء للاختراق نفسه ص20، ص68)، والطلبات Limit عند 0.7504–0.7281",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "",
+   "data": {
+    "float": 4569546,
+    "shares": 4581917,
+    "last_split": "عكسي 1:20 (2026-08-17)",
+    "split": {
+     "factor": "1:20",
+     "date": "2026-08-17",
+     "reverse": true,
+     "days": 127,
+     "recent": true,
+     "open_after": 1.4199999570846558,
+     "high_after": 1.5700000524520874
+    },
+    "country_ar": "أمريكي",
+    "industry": "Software - Infrastructure",
+    "short_available": null,
+    "runner": {
+     "pct": 1.4935064935064934,
+     "from": 616.0,
+     "from_date": "2025-12-31",
+     "to": 1536.0,
+     "to_date": "2026-01-26",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 0.7281,
+    "demand_high": 0.7504,
+    "stop": 0.7001,
+    "breakout": null,
+    "targets": [
+     0.779,
+     0.881
+    ]
+   },
+   "alert": false,
+   "state": "WAITING",
+   "state_ar": "فوق منطقة الطلب بـ 1% — الطلبات تنتظر 0.7281–0.7504 (لا مطاردة)",
+   "session": "post"
+  },
+  {
+   "ticker": "LNKS",
+   "price": null,
+   "price_label": "أفتر ماركت",
+   "note": "رجوع لاختبار 0.591 والثبات فوقه بشمعة يومية أو 4 ساعات (لا شراء للاختراق نفسه ص20، ص68)، والطلبات Limit عند 0.5969–0.5792",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "",
+   "data": {
+    "float": 1498032,
+    "shares": 1521351,
+    "last_split": "عكسي 1:250 (2026-04-06)",
+    "split": {
+     "factor": "1:250",
+     "date": "2026-04-06",
+     "reverse": true,
+     "days": 260,
+     "recent": false,
+     "open_after": 2.799999952316284,
+     "high_after": 3.549999952316284
+    },
+    "country_ar": "ماليزي",
+    "industry": "Electrical Equipment & Parts",
+    "short_available": null,
+    "runner": {
+     "pct": 4.853658536585366,
+     "from": 71.75,
+     "from_date": "2025-12-31",
+     "to": 420.0,
+     "to_date": "2026-01-30",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 0.5792,
+    "demand_high": 0.5969,
+    "stop": 0.5791,
+    "breakout": null,
+    "targets": [
+     0.6083,
+     0.622
+    ]
+   },
+   "state": "NO_DATA",
+   "state_ar": "لا توجد بيانات سعر",
+   "alert": false,
    "session": "post"
   },
   {
@@ -119,7 +315,7 @@
    "source": "قائمة الارتكاز (تطبيق الملف)",
    "added": "",
    "label": "قائمة الارتكاز",
-   "warn": "شمعة ضخ/تصريف قبل 20 يوم (طار إلى 5.44 وأغلق 4.21 بفوليوم 71x)، سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)",
+   "warn": "شمعة ضخ/تصريف قبل 19 يوم (طار إلى 5.61 وأغلق 4.39 بفوليوم 6x)، سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)",
    "data": {
     "float": 457493,
     "shares": 512000,
@@ -151,7 +347,7 @@
     "stop": 2.85,
     "breakout": null,
     "targets": [
-     3.22,
+     3.12,
      3.3333
     ]
    },
@@ -162,9 +358,9 @@
   },
   {
    "ticker": "WHLR",
-   "price": 0.2927,
+   "price": 0.2923,
    "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 0.286–0.2889 وفشل كسرها (أو سحب سيولة تحت 0.286 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.2288–0.2574، ص54)",
+   "note": "اختبار منطقة 0.286–0.2889 وفشل كسرها (أو سحب سيولة تحت 0.262 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.2288–0.2574، ص54)",
    "source": "قائمة الارتكاز (تطبيق الملف)",
    "added": "",
    "label": "قائمة الارتكاز",
@@ -197,10 +393,10 @@
    "levels": {
     "demand_low": 0.286,
     "demand_high": 0.2889,
-    "stop": 0.2859,
+    "stop": 0.2619,
     "breakout": null,
     "targets": [
-     0.321,
+     0.297,
      0.39
     ]
    },
@@ -210,344 +406,52 @@
    "session": "post"
   },
   {
-   "ticker": "KITT",
-   "price": 0.72,
+   "ticker": "XTLB",
+   "price": 1.4,
    "price_label": "أفتر ماركت",
-   "note": "رجوع لاختبار 0.775 والثبات فوقه بشمعة يومية أو 4 ساعات (لا شراء للاختراق نفسه ص20، ص68)، والطلبات Limit عند 0.7827–0.7595",
+   "note": "اختبار منطقة 1.52–1.54 وفشل كسرها (أو سحب سيولة تحت 1.37 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.22–1.37، ص54)",
    "source": "قائمة الارتكاز (تطبيق الملف)",
    "added": "",
    "label": "قائمة الارتكاز",
-   "warn": "شمعة ضخ/تصريف قبل 19 يوم (طار إلى 0.94 وأغلق 0.719 بفوليوم 20x)",
+   "warn": "سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)",
    "data": {
-    "float": 2284233,
-    "shares": 2643176,
-    "last_split": "عكسي 1:6 (2026-09-25)",
-    "split": {
-     "factor": "1:6",
-     "date": "2026-09-25",
-     "reverse": true,
-     "days": 88,
-     "recent": true,
-     "open_after": 3.2300000190734863,
-     "high_after": 3.240000009536743
-    },
-    "country_ar": "أمريكي",
-    "industry": "Aerospace & Defense",
-    "short_available": null,
-    "runner": {
-     "pct": 1.0520232561478058,
-     "from": 33.215999603271484,
-     "from_date": "2025-12-31",
-     "to": 68.16000366210938,
-     "to_date": "2026-01-28",
-     "is_runner": true
-    }
-   },
-   "levels": {
-    "demand_low": 0.7595,
-    "demand_high": 0.7827,
-    "stop": 0.7516,
-    "breakout": null,
-    "targets": [
-     1.03,
-     1.0479
-    ]
-   },
-   "alert": false,
-   "state": "BELOW_STOP",
-   "state_ar": "تحت وقف القائمة 0.7516 — الدعم مكسور، الانتظار أعمق (ص54)",
-   "session": "post"
-  },
-  {
-   "ticker": "SUGP",
-   "price": null,
-   "price_label": "أفتر ماركت",
-   "note": "رجوع لاختبار 0.921 والثبات فوقه بشمعة يومية أو 4 ساعات (لا شراء للاختراق نفسه ص20، ص68)، والطلبات Limit عند 0.9302–0.9026",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "صيني عالي التذبذب — خطر (ص71)",
-   "data": {
-    "float": 1498646,
-    "shares": 1501816,
-    "last_split": "عكسي 1:6 (2026-10-07)",
-    "split": {
-     "factor": "1:6",
-     "date": "2026-10-07",
-     "reverse": true,
-     "days": 76,
-     "recent": true,
-     "open_after": 2.509999990463257,
-     "high_after": 2.7200000286102295
-    },
-    "country_ar": "صيني (هونغ كونغ)",
-    "industry": "Security & Protection Services",
-    "short_available": null,
-    "runner": {
-     "pct": 2.863636512511148,
-     "from": 19.799999237060547,
-     "from_date": "2026-06-04",
-     "to": 76.5,
-     "to_date": "2026-06-16",
-     "is_runner": true
-    }
-   },
-   "levels": {
-    "demand_low": 0.9026,
-    "demand_high": 0.9302,
-    "stop": 0.8933,
-    "breakout": null,
-    "targets": [
-     0.968,
-     0.988
-    ]
-   },
-   "state": "NO_DATA",
-   "state_ar": "لا توجد بيانات سعر",
-   "alert": false,
-   "session": "post"
-  },
-  {
-   "ticker": "LGHL",
-   "price": 0.682,
-   "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 0.606–0.6121 وفشل كسرها (أو سحب سيولة تحت 0.605 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.4848–0.5454، ص54)",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "شمعة ضخ/تصريف قبل 15 يوم (طار إلى 1.19 وأغلق 0.959 بفوليوم 78x)",
-   "data": {
-    "float": null,
-    "shares": 47122,
-    "last_split": "عكسي 1:20 (2026-09-10)",
-    "split": {
-     "factor": "1:20",
-     "date": "2026-09-10",
-     "reverse": true,
-     "days": 103,
-     "recent": true,
-     "open_after": 8.210000038146973,
-     "high_after": 9.539999961853027
-    },
-    "country_ar": "سنغافوري",
-    "industry": "Capital Markets",
-    "short_available": null,
-    "runner": {
-     "pct": 2.002038685344943,
-     "from": 39.2400016784668,
-     "from_date": "2026-07-13",
-     "to": 117.80000305175781,
-     "to_date": "2026-07-14",
-     "is_runner": true
-    }
-   },
-   "levels": {
-    "demand_low": 0.606,
-    "demand_high": 0.6121,
-    "stop": 0.6049,
-    "breakout": null,
-    "targets": [
-     0.684,
-     0.798
-    ]
-   },
-   "alert": false,
-   "state": "WAITING",
-   "state_ar": "فوق منطقة الطلب بـ 11% — الطلبات تنتظر 0.606–0.6121 (لا مطاردة)",
-   "session": "post"
-  },
-  {
-   "ticker": "FCUV",
-   "price": null,
-   "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 3.55–3.59 وفشل كسرها (أو سحب سيولة تحت 3.55 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (2.84–3.19، ص54)",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "شمعة ضخ/تصريف قبل 15 يوم (طار إلى 8.96 وأغلق 5.4 بفوليوم 113x)، اختراق وهمي سابق (Bull Trap — ص19، ص57)",
-   "data": {
-    "float": 825983,
-    "shares": 982012,
-    "last_split": "عكسي 1:4 (2026-06-23)",
+    "float": 2143910,
+    "shares": 4354588,
+    "last_split": "عكسي 1:4 (2026-03-25)",
     "split": {
      "factor": "1:4",
-     "date": "2026-06-23",
+     "date": "2026-03-25",
      "reverse": true,
-     "days": 182,
-     "recent": true,
-     "open_after": 2.180000066757202,
-     "high_after": 23.0
+     "days": 272,
+     "recent": false,
+     "open_after": 2.5199999809265137,
+     "high_after": 4.869999885559082
     },
-    "country_ar": "أمريكي",
-    "industry": "Scientific & Technical Instruments",
+    "country_ar": "إسرائيلي",
+    "industry": "Biotechnology",
     "short_available": null,
     "runner": {
-     "pct": 9.0,
-     "from": 1.7899999618530273,
-     "from_date": "2026-07-29",
-     "to": 17.899999618530273,
-     "to_date": "2026-08-03",
+     "pct": 1.6603774391234114,
+     "from": 2.119999885559082,
+     "from_date": "2026-01-02",
+     "to": 5.639999866485596,
+     "to_date": "2026-01-13",
      "is_runner": true
     }
    },
    "levels": {
-    "demand_low": 3.55,
-    "demand_high": 3.5855,
-    "stop": 3.54,
+    "demand_low": 1.52,
+    "demand_high": 1.54,
+    "stop": 1.36,
     "breakout": null,
     "targets": [
-     3.725,
-     3.7709
-    ]
-   },
-   "state": "NO_DATA",
-   "state_ar": "لا توجد بيانات سعر",
-   "alert": false,
-   "session": "post"
-  },
-  {
-   "ticker": "PWCM",
-   "price": 2.2,
-   "price_label": "أفتر ماركت",
-   "note": "رجوع لاختبار 2.1 والثبات فوقه بشمعة يومية أو 4 ساعات (لا شراء للاختراق نفسه ص20، ص68)، والطلبات Limit عند 2.12–2.06",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "شمعة ضخ/تصريف قبل 15 يوم (طار إلى 3.87 وأغلق 2.88 بفوليوم 154x)",
-   "data": {
-    "float": 419759,
-    "shares": 422510,
-    "last_split": "عكسي 1:6 (2026-12-21)",
-    "split": {
-     "factor": "1:6",
-     "date": "2026-12-21",
-     "reverse": true,
-     "days": 1,
-     "recent": true,
-     "open_after": 1.8799999952316284,
-     "high_after": 2.3299999237060547
-    },
-    "country_ar": "أمريكي",
-    "industry": "Capital Markets",
-    "short_available": null,
-    "runner": {
-     "pct": 1.0156249854480843,
-     "from": 1.9199999570846558,
-     "from_date": "2026-11-20",
-     "to": 3.869999885559082,
-     "to_date": "2026-11-30",
-     "is_runner": true
-    }
-   },
-   "levels": {
-    "demand_low": 2.058,
-    "demand_high": 2.121,
-    "stop": 2.03,
-    "breakout": null,
-    "targets": [
-     2.382,
-     2.484
+     1.57,
+     1.6198
     ]
    },
    "alert": false,
    "state": "WAITING",
-   "state_ar": "فوق منطقة الطلب بـ 4% — الطلبات تنتظر 2.058–2.121 (لا مطاردة)",
-   "session": "post"
-  },
-  {
-   "ticker": "GVH",
-   "price": 0.6487,
-   "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 0.63–0.6363 وفشل كسرها (أو سحب سيولة تحت 0.589 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.504–0.567، ص54)",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "اختراق وهمي سابق (Bull Trap — ص19، ص57)",
-   "data": {
-    "float": 2348636,
-    "shares": 4304176,
-    "last_split": "عكسي 1:200 (2025-07-21)",
-    "split": {
-     "factor": "1:200",
-     "date": "2025-07-21",
-     "reverse": true,
-     "days": 519,
-     "recent": false
-    },
-    "country_ar": "أسترالي",
-    "industry": "Integrated Freight & Logistics",
-    "short_available": null,
-    "runner": {
-     "pct": 2.9263158588198093,
-     "from": 0.949999988079071,
-     "from_date": "2026-03-25",
-     "to": 3.7300000190734863,
-     "to_date": "2026-04-24",
-     "is_runner": true
-    }
-   },
-   "levels": {
-    "demand_low": 0.63,
-    "demand_high": 0.6363,
-    "stop": 0.5889,
-    "breakout": null,
-    "targets": [
-     0.7237,
-     0.7705
-    ]
-   },
-   "alert": false,
-   "state": "WAITING",
-   "state_ar": "فوق منطقة الطلب بـ 2% — الطلبات تنتظر 0.63–0.6363 (لا مطاردة)",
-   "session": "post"
-  },
-  {
-   "ticker": "DKI",
-   "price": null,
-   "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 0.848–0.8565 وفشل كسرها (أو سحب سيولة تحت 0.846 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.6784–0.7632، ص54)",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "صيني عالي التذبذب — خطر (ص71)",
-   "data": {
-    "float": null,
-    "shares": 1012346,
-    "last_split": "عكسي 1:50 (2026-10-22)",
-    "split": {
-     "factor": "1:50",
-     "date": "2026-10-22",
-     "reverse": true,
-     "days": 61,
-     "recent": true,
-     "open_after": 2.0,
-     "high_after": 2.5999999046325684
-    },
-    "country_ar": "صيني (هونغ كونغ)",
-    "industry": "Electronic Gaming & Multimedia",
-    "short_available": null,
-    "runner": {
-     "pct": 187.8888903185594,
-     "from": 0.3149999976158142,
-     "from_date": "2025-12-31",
-     "to": 59.5,
-     "to_date": "2026-02-02",
-     "is_runner": true
-    }
-   },
-   "levels": {
-    "demand_low": 0.848,
-    "demand_high": 0.8565,
-    "stop": 0.8459,
-    "breakout": null,
-    "targets": [
-     0.8835,
-     1.02
-    ]
-   },
-   "state": "NO_DATA",
-   "state_ar": "لا توجد بيانات سعر",
-   "alert": false,
+   "state_ar": "تحت منطقة الطلب (1.52) — ينتظر استرداد أو المنطقة الأعمق",
    "session": "post"
   },
   {
@@ -558,7 +462,7 @@
    "source": "قائمة الارتكاز (تطبيق الملف)",
    "added": "",
    "label": "قائمة الارتكاز",
-   "warn": "شمعة ضخ/تصريف قبل 20 يوم (طار إلى 1.69 وأغلق 1.1 بفوليوم 884x)",
+   "warn": "شمعة ضخ/تصريف قبل 21 يوم (طار إلى 1.69 وأغلق 1.1 بفوليوم 946x)",
    "data": {
     "float": 385272,
     "shares": 2350442,
@@ -591,7 +495,56 @@
     "breakout": null,
     "targets": [
      0.9,
-     0.9724
+     0.9682
+    ]
+   },
+   "state": "NO_DATA",
+   "state_ar": "لا توجد بيانات سعر",
+   "alert": false,
+   "session": "post"
+  },
+  {
+   "ticker": "FCUV",
+   "price": null,
+   "price_label": "أفتر ماركت",
+   "note": "اختبار منطقة 3.35–3.4 وفشل كسرها (أو سحب سيولة تحت 3.35 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (2.68–3.01، ص54)",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "شمعة ضخ/تصريف قبل 16 يوم (طار إلى 8.96 وأغلق 5.4 بفوليوم 113x)، اختراق وهمي سابق (Bull Trap — ص19، ص57)",
+   "data": {
+    "float": 825983,
+    "shares": 982012,
+    "last_split": "عكسي 1:4 (2026-06-23)",
+    "split": {
+     "factor": "1:4",
+     "date": "2026-06-23",
+     "reverse": true,
+     "days": 182,
+     "recent": true,
+     "open_after": 2.180000066757202,
+     "high_after": 23.0
+    },
+    "country_ar": "أمريكي",
+    "industry": "Scientific & Technical Instruments",
+    "short_available": null,
+    "runner": {
+     "pct": 9.0,
+     "from": 1.7899999618530273,
+     "from_date": "2026-07-29",
+     "to": 17.899999618530273,
+     "to_date": "2026-08-03",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 3.35,
+    "demand_high": 3.4,
+    "stop": 3.34,
+    "breakout": null,
+    "targets": [
+     3.661,
+     3.795
     ]
    },
    "state": "NO_DATA",
@@ -632,7 +585,7 @@
     "breakout": null,
     "targets": [
      0.6785,
-     0.765
+     0.756
     ]
    },
    "alert": false,
@@ -641,101 +594,293 @@
    "session": "post"
   },
   {
-   "ticker": "NXAT",
-   "price": 0.3001,
+   "ticker": "ORKT",
+   "price": 1.12,
    "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 0.33–0.3333 وفشل كسرها (أو سحب سيولة تحت 0.269 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.264–0.297، ص54)",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "شمعة ضخ/تصريف قبل 6 يوم (طار إلى 0.411 وأغلق 0.343 بفوليوم 228x)، سعر منخفض جداً — سبريد واسع",
-   "data": {
-    "float": 1353790,
-    "shares": 3236567,
-    "last_split": "عكسي 1:30 (2026-08-03)",
-    "split": {
-     "factor": "1:30",
-     "date": "2026-08-03",
-     "reverse": true,
-     "days": 141,
-     "recent": true,
-     "open_after": 2.5,
-     "high_after": 3.549999952316284
-    },
-    "country_ar": "جزر كايمان",
-    "industry": "Conglomerates",
-    "short_available": null,
-    "runner": {
-     "pct": 3.439461828872262,
-     "from": 0.22300000488758087,
-     "from_date": "2026-11-19",
-     "to": 0.9900000095367432,
-     "to_date": "2026-11-27",
-     "is_runner": true
-    }
-   },
-   "levels": {
-    "demand_low": 0.33,
-    "demand_high": 0.3333,
-    "stop": 0.2689,
-    "breakout": null,
-    "targets": [
-     0.367,
-     0.392
-    ]
-   },
-   "alert": false,
-   "state": "WAITING",
-   "state_ar": "تحت منطقة الطلب (0.33) — ينتظر استرداد أو المنطقة الأعمق",
-   "session": "post"
-  },
-  {
-   "ticker": "YYAI",
-   "price": 0.7565,
-   "price_label": "أفتر ماركت",
-   "note": "رجوع لاختبار 0.743 والثبات فوقه بشمعة يومية أو 4 ساعات (لا شراء للاختراق نفسه ص20، ص68)، والطلبات Limit عند 0.7504–0.7281",
+   "note": "رجوع لاختبار 1.0 والثبات فوقه بشمعة يومية أو 4 ساعات (لا شراء للاختراق نفسه ص20، ص68)، والطلبات Limit عند 1.01–0.98",
    "source": "قائمة الارتكاز (تطبيق الملف)",
    "added": "",
    "label": "قائمة الارتكاز",
    "warn": "",
    "data": {
-    "float": 4569546,
-    "shares": 4581917,
-    "last_split": "عكسي 1:20 (2026-08-17)",
+    "float": 1947033,
+    "shares": 5022202,
+    "last_split": "عكسي 1:4 (2025-09-29)",
     "split": {
-     "factor": "1:20",
-     "date": "2026-08-17",
+     "factor": "1:4",
+     "date": "2025-09-29",
      "reverse": true,
-     "days": 127,
-     "recent": true,
-     "open_after": 1.4199999570846558,
-     "high_after": 1.5700000524520874
+     "days": 449,
+     "recent": false
     },
-    "country_ar": "أمريكي",
-    "industry": "Software - Infrastructure",
+    "country_ar": "سنغافوري",
+    "industry": "Software - Application",
     "short_available": null,
     "runner": {
-     "pct": 1.4935064935064934,
-     "from": 616.0,
-     "from_date": "2025-12-31",
-     "to": 1536.0,
-     "to_date": "2026-01-26",
+     "pct": 1.8687196554870762,
+     "from": 0.6169999837875366,
+     "from_date": "2025-12-30",
+     "to": 1.7699999809265137,
+     "to_date": "2026-01-30",
      "is_runner": true
     }
    },
    "levels": {
-    "demand_low": 0.7281,
-    "demand_high": 0.7504,
-    "stop": 0.728,
+    "demand_low": 0.98,
+    "demand_high": 1.01,
+    "stop": 0.9699,
     "breakout": null,
     "targets": [
-     0.779,
-     0.881
+     1.06,
+     1.11
     ]
    },
    "alert": false,
    "state": "WAITING",
-   "state_ar": "فوق منطقة الطلب بـ 1% — الطلبات تنتظر 0.7281–0.7504 (لا مطاردة)",
+   "state_ar": "فوق منطقة الطلب بـ 11% — الطلبات تنتظر 0.98–1.01 (لا مطاردة)",
+   "session": "post"
+  },
+  {
+   "ticker": "DKI",
+   "price": null,
+   "price_label": "أفتر ماركت",
+   "note": "اختبار منطقة 0.848–0.8565 وفشل كسرها (أو سحب سيولة تحت 0.8245 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.6784–0.7632، ص54)",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "صيني عالي التذبذب — خطر (ص71)",
+   "data": {
+    "float": null,
+    "shares": 1012346,
+    "last_split": "عكسي 1:50 (2026-10-22)",
+    "split": {
+     "factor": "1:50",
+     "date": "2026-10-22",
+     "reverse": true,
+     "days": 61,
+     "recent": true,
+     "open_after": 2.0,
+     "high_after": 2.5999999046325684
+    },
+    "country_ar": "صيني (هونغ كونغ)",
+    "industry": "Electronic Gaming & Multimedia",
+    "short_available": null,
+    "runner": {
+     "pct": 187.8888903185594,
+     "from": 0.3149999976158142,
+     "from_date": "2025-12-31",
+     "to": 59.5,
+     "to_date": "2026-02-02",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 0.848,
+    "demand_high": 0.8565,
+    "stop": 0.8244,
+    "breakout": null,
+    "targets": [
+     0.8835,
+     1.02
+    ]
+   },
+   "state": "NO_DATA",
+   "state_ar": "لا توجد بيانات سعر",
+   "alert": false,
+   "session": "post"
+  },
+  {
+   "ticker": "MTEN",
+   "price": 0.92,
+   "price_label": "أفتر ماركت",
+   "note": "اختبار منطقة 0.882–0.899 وفشل كسرها (أو سحب سيولة تحت 0.882 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.7056–0.7938، ص54)",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "صيني عالي التذبذب — خطر (ص71)، شمعة ضخ/تصريف قبل 17 يوم (طار إلى 2.21 وأغلق 1.11 بفوليوم 108x)، اختراق وهمي سابق (Bull Trap — ص19، ص57)",
+   "data": {
+    "float": 1080568,
+    "shares": 1527882,
+    "last_split": "عكسي 1:5 (2026-11-30)",
+    "split": {
+     "factor": "1:5",
+     "date": "2026-11-30",
+     "reverse": true,
+     "days": 22,
+     "recent": true,
+     "open_after": 1.0299999713897705,
+     "high_after": 1.2599999904632568
+    },
+    "country_ar": "صيني",
+    "industry": "Metal Fabrication",
+    "short_available": null,
+    "runner": {
+     "pct": 10.899999618530273,
+     "from": 4.0,
+     "from_date": "2026-05-21",
+     "to": 47.599998474121094,
+     "to_date": "2026-06-09",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 0.882,
+    "demand_high": 0.899,
+    "stop": 0.8819,
+    "breakout": null,
+    "targets": [
+     0.967,
+     1.0476
+    ]
+   },
+   "alert": false,
+   "state": "WAITING",
+   "state_ar": "فوق منطقة الطلب بـ 2% — الطلبات تنتظر 0.882–0.899 (لا مطاردة)",
+   "session": "post"
+  },
+  {
+   "ticker": "QCLS",
+   "price": 0.2697,
+   "price_label": "أفتر ماركت",
+   "note": "اختبار منطقة 0.258–0.265 وفشل كسرها (أو سحب سيولة تحت 0.21 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.2064–0.2322، ص54)",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "سعر منخفض جداً — سبريد واسع",
+   "data": {
+    "float": 3179796,
+    "shares": 13361473,
+    "last_split": "عكسي 1:100 (2025-09-02)",
+    "split": {
+     "factor": "1:100",
+     "date": "2025-09-02",
+     "reverse": true,
+     "days": 476,
+     "recent": false
+    },
+    "country_ar": "أمريكي",
+    "industry": "Computer Hardware",
+    "short_available": null,
+    "runner": {
+     "pct": 4.1428575077835506,
+     "from": 0.41999998688697815,
+     "from_date": "2026-09-15",
+     "to": 2.1600000858306885,
+     "to_date": "2026-09-16",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 0.258,
+    "demand_high": 0.265,
+    "stop": 0.2099,
+    "breakout": null,
+    "targets": [
+     0.27,
+     0.29
+    ]
+   },
+   "alert": false,
+   "state": "WAITING",
+   "state_ar": "فوق منطقة الطلب بـ 2% — الطلبات تنتظر 0.258–0.265 (لا مطاردة)",
+   "session": "post"
+  },
+  {
+   "ticker": "AIXI",
+   "price": 1.57,
+   "price_label": "أفتر ماركت",
+   "note": "اختبار منطقة 1.48–1.51 وفشل كسرها (أو سحب سيولة تحت 1.48 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.18–1.33، ص54)",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "صيني عالي التذبذب — خطر (ص71)، شمعة ضخ/تصريف قبل 14 يوم (طار إلى 2.97 وأغلق 2.34 بفوليوم 300x)",
+   "data": {
+    "float": 557400,
+    "shares": 565211,
+    "last_split": "عكسي 1:7 (2026-09-08)",
+    "split": {
+     "factor": "1:7",
+     "date": "2026-09-08",
+     "reverse": true,
+     "days": 105,
+     "recent": true,
+     "open_after": 3.259999990463257,
+     "high_after": 3.8399999141693115
+    },
+    "country_ar": "صيني",
+    "industry": "Software - Application",
+    "short_available": null,
+    "runner": {
+     "pct": 32.456789135042634,
+     "from": 11.34000015258789,
+     "from_date": "2026-04-01",
+     "to": 379.3999938964844,
+     "to_date": "2026-04-07",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 1.48,
+    "demand_high": 1.51,
+    "stop": 1.47,
+    "breakout": null,
+    "targets": [
+     1.59,
+     1.64
+    ]
+   },
+   "alert": false,
+   "state": "WAITING",
+   "state_ar": "فوق منطقة الطلب بـ 4% — الطلبات تنتظر 1.48–1.51 (لا مطاردة)",
+   "session": "post"
+  },
+  {
+   "ticker": "VEEA",
+   "price": 2.29,
+   "price_label": "أفتر ماركت",
+   "note": "اختبار منطقة 2.22–2.3 وفشل كسرها (أو سحب سيولة تحت 2.22 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.78–2.0، ص54)",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "شمعة ضخ/تصريف قبل 11 يوم (طار إلى 9.94 وأغلق 7.19 بفوليوم 99x)",
+   "data": {
+    "float": 2330169,
+    "shares": 4071515,
+    "last_split": "عكسي 1:20 (2026-08-31)",
+    "split": {
+     "factor": "1:20",
+     "date": "2026-08-31",
+     "reverse": true,
+     "days": 113,
+     "recent": true,
+     "open_after": 1.340000033378601,
+     "high_after": 9.9399995803833
+    },
+    "country_ar": "أمريكي",
+    "industry": "Information Technology Services",
+    "short_available": null,
+    "runner": {
+     "pct": 5.62686559197419,
+     "from": 1.340000033378601,
+     "from_date": "2026-08-31",
+     "to": 8.880000114440918,
+     "to_date": "2026-09-17",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 2.22,
+    "demand_high": 2.3,
+    "stop": 2.21,
+    "breakout": null,
+    "targets": [
+     2.45,
+     2.72
+    ]
+   },
+   "alert": false,
+   "state": "IN_ZONE",
+   "state_ar": "داخل منطقة الطلب 2.22–2.3 — متابعة فقط؛ الإشارة عند اكتمال شروط ص86 بشمعة يومية أو 4 ساعات",
    "session": "post"
   },
   {
@@ -776,8 +921,8 @@
     "stop": 2.24,
     "breakout": null,
     "targets": [
-     2.5985,
-     2.6888
+     2.6265,
+     2.75
     ]
    },
    "alert": false,
@@ -786,39 +931,233 @@
    "session": "post"
   },
   {
-   "ticker": "GELS",
-   "price": null,
+   "ticker": "INHD",
+   "price": 1.83,
    "price_label": "أفتر ماركت",
-   "note": "رجوع لاختبار 0.22 والثبات فوقه بشمعة يومية أو 4 ساعات (لا شراء للاختراق نفسه ص20، ص68)، والطلبات Limit عند 0.2222–0.2156",
+   "note": "رجوع لاختبار 1.85 والثبات فوقه بشمعة يومية أو 4 ساعات (لا شراء للاختراق نفسه ص20، ص68)، والطلبات Limit عند 1.87–1.81",
    "source": "قائمة الارتكاز (تطبيق الملف)",
    "added": "",
    "label": "قائمة الارتكاز",
-   "warn": "سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)، سعر منخفض جداً — سبريد واسع",
+   "warn": "صيني عالي التذبذب — خطر (ص71)",
    "data": {
-    "float": 5978383,
-    "shares": 11508177,
-    "last_split": null,
-    "split": {},
-    "country_ar": "أسترالي",
-    "industry": "Drug Manufacturers - Specialty & Generic",
+    "float": 2495451,
+    "shares": 3104581,
+    "last_split": "عكسي 1:20 (2026-05-04)",
+    "split": {
+     "factor": "1:20",
+     "date": "2026-05-04",
+     "reverse": true,
+     "days": 232,
+     "recent": false,
+     "open_after": 1.6200000047683716,
+     "high_after": 43.369998931884766
+    },
+    "country_ar": "صيني (هونغ كونغ)",
+    "industry": "Steel",
     "short_available": null,
     "runner": {
-     "pct": 4.193798498563598,
-     "from": 0.3869999945163727,
-     "from_date": "2026-05-20",
-     "to": 2.009999990463257,
-     "to_date": "2026-06-11",
+     "pct": 41.940593407324926,
+     "from": 1.0099999904632568,
+     "from_date": "2026-05-28",
+     "to": 43.369998931884766,
+     "to_date": "2026-06-08",
      "is_runner": true
     }
    },
    "levels": {
-    "demand_low": 0.2156,
-    "demand_high": 0.2222,
-    "stop": 0.2139,
+    "demand_low": 1.813,
+    "demand_high": 1.8685,
+    "stop": 1.72,
     "breakout": null,
     "targets": [
-     0.226,
-     0.24
+     2.047,
+     2.11
+    ]
+   },
+   "alert": false,
+   "state": "IN_ZONE",
+   "state_ar": "داخل منطقة الطلب 1.813–1.8685 — متابعة فقط؛ الإشارة عند اكتمال شروط ص86 بشمعة يومية أو 4 ساعات",
+   "session": "post"
+  },
+  {
+   "ticker": "SCYX",
+   "price": null,
+   "price_label": "أفتر ماركت",
+   "note": "رجوع لاختبار 2.77 والثبات فوقه بشمعة يومية أو 4 ساعات (لا شراء للاختراق نفسه ص20، ص68)، والطلبات Limit عند 2.8–2.71",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)",
+   "data": {
+    "float": 6509065,
+    "shares": 9953155,
+    "last_split": "عكسي 1:8 (2026-06-01)",
+    "split": {
+     "factor": "1:8",
+     "date": "2026-06-01",
+     "reverse": true,
+     "days": 204,
+     "recent": true,
+     "open_after": 5.610000133514404,
+     "high_after": 6.090000152587891
+    },
+    "country_ar": "أمريكي",
+    "industry": "Drug Manufacturers - Specialty & Generic",
+    "short_available": null,
+    "runner": {
+     "pct": 0.7252125217979084,
+     "from": 3.5299999713897705,
+     "from_date": "2026-07-28",
+     "to": 6.090000152587891,
+     "to_date": "2026-08-26",
+     "is_runner": false
+    }
+   },
+   "levels": {
+    "demand_low": 2.7146,
+    "demand_high": 2.7977,
+    "stop": 2.68,
+    "breakout": null,
+    "targets": [
+     3.069,
+     3.23
+    ]
+   },
+   "state": "NO_DATA",
+   "state_ar": "لا توجد بيانات سعر",
+   "alert": false,
+   "session": "post"
+  },
+  {
+   "ticker": "CNET",
+   "price": null,
+   "price_label": "أفتر ماركت",
+   "note": "رجوع لاختبار 0.72 والثبات فوقه بشمعة يومية أو 4 ساعات (لا شراء للاختراق نفسه ص20، ص68)، والطلبات Limit عند 0.7272–0.7056",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "صيني عالي التذبذب — خطر (ص71)",
+   "data": {
+    "float": 3026160,
+    "shares": 3668429,
+    "last_split": "عكسي 1:4 (2024-09-30)",
+    "split": {
+     "factor": "1:4",
+     "date": "2024-09-30",
+     "reverse": true,
+     "days": 813,
+     "recent": false
+    },
+    "country_ar": "صيني (هونغ كونغ)",
+    "industry": "Advertising Agencies",
+    "short_available": null,
+    "runner": {
+     "pct": 1.9062500873114931,
+     "from": 0.6399999856948853,
+     "from_date": "2026-07-24",
+     "to": 1.8600000143051147,
+     "to_date": "2026-07-30",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 0.7056,
+    "demand_high": 0.7272,
+    "stop": 0.6999,
+    "breakout": null,
+    "targets": [
+     0.805,
+     0.83
+    ]
+   },
+   "state": "NO_DATA",
+   "state_ar": "لا توجد بيانات سعر",
+   "alert": false,
+   "session": "post"
+  },
+  {
+   "ticker": "OLB",
+   "price": null,
+   "price_label": "أفتر ماركت",
+   "note": "اختبار منطقة 2.35–2.37 وفشل كسرها (أو سحب سيولة تحت 2.2 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.88–2.11، ص54)",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "توه مدبل: من 2.35 إلى 8.37، شمعة ضخ/تصريف حديثة (سلوك قروبات وهم)، شمعة ضخ/تصريف قبل 4 يوم (طار إلى 8.37 وأغلق 5.61 بفوليوم 793x)، اختراق وهمي سابق (Bull Trap — ص19، ص57)",
+   "data": {
+    "float": 722295,
+    "shares": 1247970,
+    "last_split": "عكسي 1:25 (2026-12-21)",
+    "split": {
+     "factor": "1:25",
+     "date": "2026-12-21",
+     "reverse": true,
+     "days": 1,
+     "recent": true,
+     "open_after": 2.8499999046325684,
+     "high_after": 2.8499999046325684
+    },
+    "country_ar": "أمريكي",
+    "industry": "Software - Infrastructure",
+    "short_available": null,
+    "runner": {
+     "pct": 4.76,
+     "from": 7.8125,
+     "from_date": "2026-02-12",
+     "to": 45.0,
+     "to_date": "2026-02-17",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 2.3475,
+    "demand_high": 2.371,
+    "stop": 2.19,
+    "breakout": null,
+    "targets": [
+     2.6599,
+     3.075
+    ]
+   },
+   "state": "NO_DATA",
+   "state_ar": "لا توجد بيانات سعر",
+   "alert": false,
+   "session": "post"
+  },
+  {
+   "ticker": "GIXI",
+   "price": null,
+   "price_label": "أفتر ماركت",
+   "note": "اختبار منطقة 2.84–2.87 وفشل كسرها (أو سحب سيولة تحت 2.45 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (2.27–2.56، ص54)",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "شمعة ضخ/تصريف قبل 13 يوم (طار إلى 5.95 وأغلق 4.1 بفوليوم 577x)",
+   "data": {
+    "float": 621756,
+    "shares": 2492351,
+    "last_split": null,
+    "split": {},
+    "country_ar": "إسرائيلي",
+    "industry": "Software - Infrastructure",
+    "short_available": null,
+    "runner": {
+     "pct": 1.3426967097297955,
+     "from": 3.559999942779541,
+     "from_date": "2026-10-08",
+     "to": 8.34000015258789,
+     "to_date": "2026-10-12",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 2.84,
+    "demand_high": 2.8684,
+    "stop": 2.44,
+    "breakout": null,
+    "targets": [
+     2.965,
+     3.016
     ]
    },
    "state": "NO_DATA",
@@ -834,7 +1173,7 @@
    "source": "قائمة الارتكاز (تطبيق الملف)",
    "added": "",
    "label": "قائمة الارتكاز",
-   "warn": "رفض عند MA20 (ص64)، سعر منخفض جداً — سبريد واسع",
+   "warn": "سعر منخفض جداً — سبريد واسع",
    "data": {
     "float": 7044366,
     "shares": 7274682,
@@ -867,7 +1206,7 @@
     "breakout": null,
     "targets": [
      0.178,
-     0.1896
+     0.188
     ]
    },
    "alert": false,
@@ -876,129 +1215,266 @@
    "session": "post"
   },
   {
-   "ticker": "GIXI",
-   "price": null,
+   "ticker": "GYGY",
+   "price": 0.2199,
    "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 2.84–2.87 وفشل كسرها (أو سحب سيولة تحت 2.45 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (2.27–2.56، ص54)",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "شمعة ضخ/تصريف قبل 12 يوم (طار إلى 5.95 وأغلق 4.1 بفوليوم 577x)",
-   "data": {
-    "float": 621756,
-    "shares": 2492351,
-    "last_split": null,
-    "split": {},
-    "country_ar": "إسرائيلي",
-    "industry": "Software - Infrastructure",
-    "short_available": null,
-    "runner": {
-     "pct": 1.3426967097297955,
-     "from": 3.559999942779541,
-     "from_date": "2026-10-08",
-     "to": 8.34000015258789,
-     "to_date": "2026-10-12",
-     "is_runner": true
-    }
-   },
-   "levels": {
-    "demand_low": 2.84,
-    "demand_high": 2.8684,
-    "stop": 2.44,
-    "breakout": null,
-    "targets": [
-     3.023,
-     3.22
-    ]
-   },
-   "state": "NO_DATA",
-   "state_ar": "لا توجد بيانات سعر",
-   "alert": false,
-   "session": "post"
-  },
-  {
-   "ticker": "VEEA",
-   "price": 2.29,
-   "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 2.34–2.36 وفشل كسرها (أو سحب سيولة تحت 2.3 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.87–2.11، ص54)",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "شمعة ضخ/تصريف قبل 10 يوم (طار إلى 9.94 وأغلق 7.19 بفوليوم 99x)",
-   "data": {
-    "float": 2330169,
-    "shares": 4071515,
-    "last_split": "عكسي 1:20 (2026-08-31)",
-    "split": {
-     "factor": "1:20",
-     "date": "2026-08-31",
-     "reverse": true,
-     "days": 113,
-     "recent": true,
-     "open_after": 1.340000033378601,
-     "high_after": 9.9399995803833
-    },
-    "country_ar": "أمريكي",
-    "industry": "Information Technology Services",
-    "short_available": null,
-    "runner": {
-     "pct": 5.62686559197419,
-     "from": 1.340000033378601,
-     "from_date": "2026-08-31",
-     "to": 8.880000114440918,
-     "to_date": "2026-09-17",
-     "is_runner": true
-    }
-   },
-   "levels": {
-    "demand_low": 2.34,
-    "demand_high": 2.3634,
-    "stop": 2.29,
-    "breakout": null,
-    "targets": [
-     2.575,
-     2.72
-    ]
-   },
-   "alert": false,
-   "state": "WAITING",
-   "state_ar": "تحت منطقة الطلب (2.34) — ينتظر استرداد أو المنطقة الأعمق",
-   "session": "post"
-  },
-  {
-   "ticker": "MRM",
-   "price": null,
-   "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 0.285–0.2878 وفشل كسرها (أو سحب سيولة تحت 0.28 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.228–0.2565، ص54)",
+   "note": "اختبار منطقة 0.21–0.2121 وفشل كسرها (أو سحب سيولة تحت 0.2057 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.168–0.189، ص54)",
    "source": "قائمة الارتكاز (تطبيق الملف)",
    "added": "",
    "label": "قائمة الارتكاز",
    "warn": "سعر منخفض جداً — سبريد واسع",
    "data": {
-    "float": 5691854,
-    "shares": 7901950,
+    "float": 4413451,
+    "shares": 14388000,
     "last_split": null,
     "split": {},
-    "country_ar": "ياباني",
-    "industry": "Personal Services",
+    "country_ar": "أمريكي",
+    "industry": "Software - Infrastructure",
     "short_available": null,
     "runner": {
-     "pct": 1.2081448128552386,
-     "from": 0.22100000083446503,
-     "from_date": "2026-11-19",
-     "to": 0.4880000054836273,
-     "to_date": "2026-11-25",
+     "pct": 1.405882375215576,
+     "from": 1.7000000476837158,
+     "from_date": "2026-08-18",
+     "to": 4.090000152587891,
+     "to_date": "2026-08-20",
      "is_runner": true
     }
    },
    "levels": {
-    "demand_low": 0.285,
-    "demand_high": 0.2878,
-    "stop": 0.2799,
+    "demand_low": 0.21,
+    "demand_high": 0.2121,
+    "stop": 0.2056,
     "breakout": null,
     "targets": [
-     0.298,
-     0.31
+     0.23,
+     0.24
+    ]
+   },
+   "alert": false,
+   "state": "WAITING",
+   "state_ar": "فوق منطقة الطلب بـ 4% — الطلبات تنتظر 0.21–0.2121 (لا مطاردة)",
+   "session": "post"
+  },
+  {
+   "ticker": "TDIC",
+   "price": 1.411,
+   "price_label": "أفتر ماركت",
+   "note": "اختبار منطقة 1.46–1.51 وفشل كسرها (أو سحب سيولة تحت 1.37 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.17–1.31، ص54)",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "صيني عالي التذبذب — خطر (ص71)، شمعة ضخ/تصريف قبل 14 يوم (طار إلى 2.7 وأغلق 2.33 بفوليوم 131x)، اختراق وهمي سابق (Bull Trap — ص19، ص57)",
+   "data": {
+    "float": 710466,
+    "shares": 4905583,
+    "last_split": "عكسي 1:25 (2026-06-15)",
+    "split": {
+     "factor": "1:25",
+     "date": "2026-06-15",
+     "reverse": true,
+     "days": 190,
+     "recent": true,
+     "open_after": 6.440000057220459,
+     "high_after": 10.5
+    },
+    "country_ar": "صيني (هونغ كونغ)",
+    "industry": "Advertising Agencies",
+    "short_available": null,
+    "runner": {
+     "pct": 50.724137931034484,
+     "from": 14.5,
+     "from_date": "2026-04-14",
+     "to": 750.0,
+     "to_date": "2026-05-13",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 1.46,
+    "demand_high": 1.51,
+    "stop": 1.36,
+    "breakout": null,
+    "targets": [
+     1.522,
+     1.6026
+    ]
+   },
+   "alert": false,
+   "state": "WAITING",
+   "state_ar": "تحت منطقة الطلب (1.46) — ينتظر استرداد أو المنطقة الأعمق",
+   "session": "post"
+  },
+  {
+   "ticker": "AMSS",
+   "price": 0.1199,
+   "price_label": "أفتر ماركت",
+   "note": "اختبار منطقة 0.11–0.1111 وفشل كسرها (أو سحب سيولة تحت 0.1034 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.088–0.099، ص54)",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "حركة السعر متقطعة (7 أسعار إغلاق مختلفة في 20 يوم)، سعر منخفض جداً — سبريد واسع",
+   "data": {
+    "float": 5460092,
+    "shares": 12152149,
+    "last_split": null,
+    "split": {},
+    "country_ar": "أمريكي",
+    "industry": "Beverages - Wineries & Distilleries",
+    "short_available": null,
+    "runner": {
+     "pct": 1.5233333905537925,
+     "from": 3.0,
+     "from_date": "2026-05-26",
+     "to": 7.570000171661377,
+     "to_date": "2026-05-27",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 0.11,
+    "demand_high": 0.1111,
+    "stop": 0.1033,
+    "breakout": null,
+    "targets": [
+     0.1207,
+     0.14
+    ]
+   },
+   "alert": false,
+   "state": "WAITING",
+   "state_ar": "فوق منطقة الطلب بـ 8% — الطلبات تنتظر 0.11–0.1111 (لا مطاردة)",
+   "session": "post"
+  },
+  {
+   "ticker": "CJMB",
+   "price": 0.2331,
+   "price_label": "أفتر ماركت",
+   "note": "اختبار منطقة 0.231–0.2333 وفشل كسرها (أو سحب سيولة تحت 0.2308 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.1848–0.2079، ص54)",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "سعر منخفض جداً — سبريد واسع",
+   "data": {
+    "float": 5668622,
+    "shares": 12025958,
+    "last_split": null,
+    "split": {},
+    "country_ar": "أمريكي",
+    "industry": "Integrated Freight & Logistics",
+    "short_available": null,
+    "runner": {
+     "pct": 4.921450262039846,
+     "from": 0.6620000004768372,
+     "from_date": "2026-07-13",
+     "to": 3.9200000762939453,
+     "to_date": "2026-07-24",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 0.231,
+    "demand_high": 0.2333,
+    "stop": 0.2307,
+    "breakout": null,
+    "targets": [
+     0.2487,
+     0.261
+    ]
+   },
+   "alert": false,
+   "state": "IN_ZONE",
+   "state_ar": "داخل منطقة الطلب 0.231–0.2333 — متابعة فقط؛ الإشارة عند اكتمال شروط ص86 بشمعة يومية أو 4 ساعات",
+   "session": "post"
+  },
+  {
+   "ticker": "WBUY",
+   "price": 0.4495,
+   "price_label": "أفتر ماركت",
+   "note": "اختبار منطقة 0.43–0.4343 وفشل كسرها (أو سحب سيولة تحت 0.43 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.344–0.387، ص54)",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "شمعة ضخ/تصريف قبل 2 يوم (طار إلى 0.651 وأغلق 0.502 بفوليوم 32x)، اختراق وهمي سابق (Bull Trap — ص19، ص57)، سعر منخفض جداً — سبريد واسع",
+   "data": {
+    "float": 2498024,
+    "shares": 5252808,
+    "last_split": "عكسي 1:120 (2025-04-10)",
+    "split": {
+     "factor": "1:120",
+     "date": "2025-04-10",
+     "reverse": true,
+     "days": 621,
+     "recent": false
+    },
+    "country_ar": "سنغافوري",
+    "industry": "Internet Retail",
+    "short_available": null,
+    "runner": {
+     "pct": 1.2311395316931182,
+     "from": 0.6230000257492065,
+     "from_date": "2026-07-20",
+     "to": 1.3899999856948853,
+     "to_date": "2026-07-23",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 0.43,
+    "demand_high": 0.4343,
+    "stop": 0.4299,
+    "breakout": null,
+    "targets": [
+     0.4657,
+     0.475
+    ]
+   },
+   "alert": false,
+   "state": "WAITING",
+   "state_ar": "فوق منطقة الطلب بـ 3% — الطلبات تنتظر 0.43–0.4343 (لا مطاردة)",
+   "session": "post"
+  },
+  {
+   "ticker": "UCAR",
+   "price": null,
+   "price_label": "أفتر ماركت",
+   "note": "رجوع لاختبار 3.73 والثبات فوقه بشمعة يومية أو 4 ساعات (لا شراء للاختراق نفسه ص20، ص68)، والطلبات Limit عند 3.77–3.66",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "صيني عالي التذبذب — خطر (ص71)، شمعة ضخ/تصريف قبل 5 يوم (طار إلى 3.73 وأغلق 2.96 بفوليوم 733x)",
+   "data": {
+    "float": 1219390,
+    "shares": 1773146,
+    "last_split": "عكسي 1:20 (2026-09-09)",
+    "split": {
+     "factor": "1:20",
+     "date": "2026-09-09",
+     "reverse": true,
+     "days": 104,
+     "recent": true,
+     "open_after": 7.130000114440918,
+     "high_after": 8.989999771118164
+    },
+    "country_ar": "صيني",
+    "industry": "Auto & Truck Dealerships",
+    "short_available": null,
+    "runner": {
+     "pct": 6.315789364711728,
+     "from": 7.599999904632568,
+     "from_date": "2026-03-31",
+     "to": 55.599998474121094,
+     "to_date": "2026-04-10",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 3.6554,
+    "demand_high": 3.7673,
+    "stop": 3.61,
+    "breakout": null,
+    "targets": [
+     3.82,
+     4.26
     ]
    },
    "state": "NO_DATA",
@@ -1007,52 +1483,99 @@
    "session": "post"
   },
   {
-   "ticker": "SEGG",
-   "price": 0.4271,
+   "ticker": "CODX",
+   "price": 0.4661,
    "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 0.477–0.488 وفشل كسرها (أو سحب سيولة تحت 0.477 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.3816–0.4293، ص54)",
+   "note": "اختبار منطقة 0.49–0.4949 وفشل كسرها (أو سحب سيولة تحت 0.44 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.392–0.441، ص54)",
    "source": "قائمة الارتكاز (تطبيق الملف)",
    "added": "",
    "label": "قائمة الارتكاز",
-   "warn": "توه مدبل: من 0.477 إلى 0.96، اختراق وهمي سابق (Bull Trap — ص19، ص57)، سعر منخفض جداً — سبريد واسع",
+   "warn": "توه مدبل: من 0.99 إلى 2.86، شمعة ضخ/تصريف قبل 9 يوم (طار إلى 2.86 وأغلق 1.36 بفوليوم 1689x)، سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)",
    "data": {
-    "float": 4616231,
-    "shares": 4881543,
-    "last_split": "عكسي 1:7 (2026-08-03)",
+    "float": 416779,
+    "shares": 521779,
+    "last_split": "عكسي 1:25 (2026-11-24)",
     "split": {
-     "factor": "1:7",
-     "date": "2026-08-03",
+     "factor": "1:25",
+     "date": "2026-11-24",
      "reverse": true,
-     "days": 141,
+     "days": 28,
      "recent": true,
-     "open_after": 3.1500000953674316,
-     "high_after": 3.700000047683716
+     "open_after": 3.619999885559082,
+     "high_after": 5.21999979019165
     },
     "country_ar": "أمريكي",
-    "industry": "Gambling",
+    "industry": "Medical Devices",
     "short_available": null,
     "runner": {
-     "pct": 9.108695325418774,
-     "from": 3.2200000286102295,
-     "from_date": "2026-01-09",
-     "to": 32.54999923706055,
-     "to_date": "2026-01-20",
+     "pct": 9.746031746031745,
+     "from": 31.5,
+     "from_date": "2026-05-15",
+     "to": 338.5,
+     "to_date": "2026-05-28",
      "is_runner": true
     }
    },
    "levels": {
-    "demand_low": 0.477,
-    "demand_high": 0.488,
-    "stop": 0.4769,
+    "demand_low": 0.49,
+    "demand_high": 0.4949,
+    "stop": 0.4399,
     "breakout": null,
     "targets": [
-     0.551,
-     0.612
+     0.5346,
+     0.55
     ]
    },
    "alert": false,
-   "state": "BELOW_STOP",
-   "state_ar": "تحت وقف القائمة 0.4769 — الدعم مكسور، الانتظار أعمق (ص54)",
+   "state": "WAITING",
+   "state_ar": "تحت منطقة الطلب (0.49) — ينتظر استرداد أو المنطقة الأعمق",
+   "session": "post"
+  },
+  {
+   "ticker": "LONA",
+   "price": null,
+   "price_label": "أفتر ماركت",
+   "note": "اختبار منطقة 2.54–2.57 وفشل كسرها (أو سحب سيولة تحت 2.43 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (2.03–2.29، ص54)",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)",
+   "data": {
+    "float": 7776766,
+    "shares": 13076348,
+    "last_split": "عكسي 1:10 (2025-09-18)",
+    "split": {
+     "factor": "1:10",
+     "date": "2025-09-18",
+     "reverse": true,
+     "days": 460,
+     "recent": false
+    },
+    "country_ar": "أمريكي",
+    "industry": "Biotechnology",
+    "short_available": null,
+    "runner": {
+     "pct": 2.3672987546526936,
+     "from": 4.21999979019165,
+     "from_date": "2026-02-17",
+     "to": 14.210000038146973,
+     "to_date": "2026-03-18",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 2.54,
+    "demand_high": 2.5654,
+    "stop": 2.42,
+    "breakout": null,
+    "targets": [
+     2.58,
+     2.71
+    ]
+   },
+   "state": "NO_DATA",
+   "state_ar": "لا توجد بيانات سعر",
+   "alert": false,
    "session": "post"
   },
   {
@@ -1105,140 +1628,148 @@
    "session": "post"
   },
   {
-   "ticker": "GYGY",
-   "price": 0.2199,
+   "ticker": "SDOT",
+   "price": 1.0402,
    "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 0.21–0.2121 وفشل كسرها (أو سحب سيولة تحت 0.21 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.168–0.189، ص54)",
+   "note": "اختبار منطقة 1.01–1.02 وفشل كسرها (أو سحب سيولة تحت 1.01 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.808–0.909، ص54)",
    "source": "قائمة الارتكاز (تطبيق الملف)",
    "added": "",
    "label": "قائمة الارتكاز",
-   "warn": "سعر منخفض جداً — سبريد واسع",
+   "warn": "توه مدبل: من 1.01 إلى 2.39، شمعة ضخ/تصريف حديثة (سلوك قروبات وهم)، شمعة ضخ/تصريف قبل 1 يوم (طار إلى 2.39 وأغلق 1.21 بفوليوم 410x)، رفض عند MA20 (ص64)",
    "data": {
-    "float": 4413451,
-    "shares": 14392000,
-    "last_split": null,
-    "split": {},
+    "float": 1431001,
+    "shares": 1710966,
+    "last_split": "عكسي 1:20 (2026-05-27)",
+    "split": {
+     "factor": "1:20",
+     "date": "2026-05-27",
+     "reverse": true,
+     "days": 209,
+     "recent": true,
+     "open_after": 3.25,
+     "high_after": 106.0
+    },
     "country_ar": "أمريكي",
-    "industry": "Software - Infrastructure",
+    "industry": "Farm Products",
     "short_available": null,
     "runner": {
-     "pct": 1.405882375215576,
-     "from": 1.7000000476837158,
-     "from_date": "2026-08-18",
-     "to": 4.090000152587891,
-     "to_date": "2026-08-20",
+     "pct": 36.695589841367706,
+     "from": 2.812000036239624,
+     "from_date": "2026-06-02",
+     "to": 106.0,
+     "to_date": "2026-07-02",
      "is_runner": true
     }
    },
    "levels": {
-    "demand_low": 0.21,
-    "demand_high": 0.2121,
-    "stop": 0.2099,
+    "demand_low": 1.01,
+    "demand_high": 1.0201,
+    "stop": 1.0,
     "breakout": null,
     "targets": [
-     0.2625,
-     0.2853
+     1.2,
+     1.48
     ]
    },
    "alert": false,
    "state": "WAITING",
-   "state_ar": "فوق منطقة الطلب بـ 4% — الطلبات تنتظر 0.21–0.2121 (لا مطاردة)",
+   "state_ar": "فوق منطقة الطلب بـ 2% — الطلبات تنتظر 1.01–1.0201 (لا مطاردة)",
    "session": "post"
   },
   {
-   "ticker": "CNET",
-   "price": null,
+   "ticker": "NWGL",
+   "price": 1.8,
    "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 0.75–0.7575 وفشل كسرها (أو سحب سيولة تحت 0.75 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.6–0.675، ص54)",
+   "note": "اختبار منطقة 1.75–1.81 وفشل كسرها (أو سحب سيولة تحت 1.75 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.4–1.57، ص54)",
    "source": "قائمة الارتكاز (تطبيق الملف)",
    "added": "",
    "label": "قائمة الارتكاز",
-   "warn": "صيني عالي التذبذب — خطر (ص71)",
+   "warn": "توه مدبل: من 2.01 إلى 9.7، شمعة ضخ/تصريف قبل 4 يوم (طار إلى 7.67 وأغلق 3.26 بفوليوم 163x)، اختراق وهمي سابق (Bull Trap — ص19، ص57)، فلوت Yahoo 0.15M غير منطقي مقابل عدد الأسهم 1.62M — الفلتر على عدد الأسهم",
    "data": {
-    "float": 3026160,
-    "shares": 3668429,
-    "last_split": "عكسي 1:4 (2024-09-30)",
+    "float": null,
+    "shares": 1615143,
+    "last_split": "عكسي 1:80 (2026-11-06)",
     "split": {
-     "factor": "1:4",
-     "date": "2024-09-30",
+     "factor": "1:80",
+     "date": "2026-11-06",
      "reverse": true,
-     "days": 813,
+     "days": 46,
+     "recent": true,
+     "open_after": 2.2100000381469727,
+     "high_after": 9.699999809265137
+    },
+    "country_ar": "Macau",
+    "industry": "Lumber & Wood Production",
+    "short_available": null,
+    "runner": {
+     "pct": 4.706051606285044,
+     "from": 27.760000228881836,
+     "from_date": "2026-08-18",
+     "to": 158.39999389648438,
+     "to_date": "2026-09-15",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 1.75,
+    "demand_high": 1.81,
+    "stop": 1.74,
+    "breakout": null,
+    "targets": [
+     1.9866,
+     2.21
+    ]
+   },
+   "alert": false,
+   "state": "IN_ZONE",
+   "state_ar": "داخل منطقة الطلب 1.75–1.81 — متابعة فقط؛ الإشارة عند اكتمال شروط ص86 بشمعة يومية أو 4 ساعات",
+   "session": "post"
+  },
+  {
+   "ticker": "BBLG",
+   "price": 0.2701,
+   "price_label": "أفتر ماركت",
+   "note": "اختبار منطقة 0.253–0.261 وفشل كسرها (أو سحب سيولة تحت 0.234 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.2024–0.2277، ص54)",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)، سعر منخفض جداً — سبريد واسع",
+   "data": {
+    "float": 3098378,
+    "shares": 3389057,
+    "last_split": "عكسي 1:6 (2025-06-10)",
+    "split": {
+     "factor": "1:6",
+     "date": "2025-06-10",
+     "reverse": true,
+     "days": 560,
      "recent": false
     },
-    "country_ar": "صيني (هونغ كونغ)",
-    "industry": "Advertising Agencies",
-    "short_available": null,
-    "runner": {
-     "pct": 1.9062500873114931,
-     "from": 0.6399999856948853,
-     "from_date": "2026-07-24",
-     "to": 1.8600000143051147,
-     "to_date": "2026-07-30",
-     "is_runner": true
-    }
-   },
-   "levels": {
-    "demand_low": 0.75,
-    "demand_high": 0.7575,
-    "stop": 0.7499,
-    "breakout": null,
-    "targets": [
-     0.805,
-     0.83
-    ]
-   },
-   "state": "NO_DATA",
-   "state_ar": "لا توجد بيانات سعر",
-   "alert": false,
-   "session": "post"
-  },
-  {
-   "ticker": "IPDN",
-   "price": 0.7033,
-   "price_label": "أفتر ماركت",
-   "note": "رجوع لاختبار 0.91 والثبات فوقه بشمعة يومية أو 4 ساعات (لا شراء للاختراق نفسه ص20، ص68)، والطلبات Limit عند 0.9191–0.8918",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "توه مدبل: من 0.56 إلى 1.57، شمعة ضخ/تصريف حديثة (سلوك قروبات وهم)، شمعة ضخ/تصريف قبل 0 يوم (طار إلى 1.57 وأغلق 1.06 بفوليوم 200x)",
-   "data": {
-    "float": 1285921,
-    "shares": 1630015,
-    "last_split": "عكسي 1:30 (2026-09-14)",
-    "split": {
-     "factor": "1:30",
-     "date": "2026-09-14",
-     "reverse": true,
-     "days": 99,
-     "recent": true,
-     "open_after": 3.3299999237060547,
-     "high_after": 7.699999809265137
-    },
     "country_ar": "أمريكي",
-    "industry": "Staffing & Employment Services",
+    "industry": "Biotechnology",
     "short_available": null,
     "runner": {
-     "pct": 2.0192309808449003,
-     "from": 0.5199999809265137,
-     "from_date": "2026-11-20",
-     "to": 1.5700000524520874,
-     "to_date": "2026-12-21",
-     "is_runner": true
+     "pct": 0.5111111573651568,
+     "from": 0.3149999976158142,
+     "from_date": "2026-11-06",
+     "to": 0.47600001096725464,
+     "to_date": "2026-11-12",
+     "is_runner": false
     }
    },
    "levels": {
-    "demand_low": 0.8918,
-    "demand_high": 0.9191,
-    "stop": 0.8826,
+    "demand_low": 0.253,
+    "demand_high": 0.261,
+    "stop": 0.2339,
     "breakout": null,
     "targets": [
-     1.3522,
-     1.52
+     0.2637,
+     0.275
     ]
    },
    "alert": false,
-   "state": "BELOW_STOP",
-   "state_ar": "تحت وقف القائمة 0.8826 — الدعم مكسور، الانتظار أعمق (ص54)",
+   "state": "WAITING",
+   "state_ar": "فوق منطقة الطلب بـ 3% — الطلبات تنتظر 0.253–0.261 (لا مطاردة)",
    "session": "post"
   },
   {
@@ -1249,7 +1780,7 @@
    "source": "قائمة الارتكاز (تطبيق الملف)",
    "added": "",
    "label": "قائمة الارتكاز",
-   "warn": "رفض عند MA20 (ص64)",
+   "warn": "",
    "data": {
     "float": 5035023,
     "shares": 19146748,
@@ -1279,62 +1810,13 @@
     "stop": 0.4699,
     "breakout": null,
     "targets": [
-     0.6332,
-     0.6525
+     0.6054,
+     0.63
     ]
    },
    "state": "NO_DATA",
    "state_ar": "لا توجد بيانات سعر",
    "alert": false,
-   "session": "post"
-  },
-  {
-   "ticker": "BKYI",
-   "price": 1.84,
-   "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 1.87–1.89 وفشل كسرها (أو سحب سيولة تحت 1.83 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (1.5–1.68، ص54)",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "شمعة ضخ/تصريف قبل 12 يوم (طار إلى 2.84 وأغلق 2.46 بفوليوم 12x)، رفض عند MA20 (ص64)، اختراق وهمي سابق (Bull Trap — ص19، ص57)",
-   "data": {
-    "float": 1931662,
-    "shares": 2035149,
-    "last_split": "عكسي 1:10 (2026-04-30)",
-    "split": {
-     "factor": "1:10",
-     "date": "2026-04-30",
-     "reverse": true,
-     "days": 236,
-     "recent": false,
-     "open_after": 4.380000114440918,
-     "high_after": 6.099999904632568
-    },
-    "country_ar": "أمريكي",
-    "industry": "Security & Protection Services",
-    "short_available": null,
-    "runner": {
-     "pct": 1.8588956202726297,
-     "from": 1.6299999952316284,
-     "from_date": "2026-09-25",
-     "to": 4.659999847412109,
-     "to_date": "2026-09-29",
-     "is_runner": true
-    }
-   },
-   "levels": {
-    "demand_low": 1.87,
-    "demand_high": 1.8887,
-    "stop": 1.82,
-    "breakout": null,
-    "targets": [
-     1.99,
-     2.04
-    ]
-   },
-   "alert": false,
-   "state": "WAITING",
-   "state_ar": "تحت منطقة الطلب (1.87) — ينتظر استرداد أو المنطقة الأعمق",
    "session": "post"
   },
   {
@@ -1345,7 +1827,7 @@
    "source": "قائمة الارتكاز (تطبيق الملف)",
    "added": "",
    "label": "قائمة الارتكاز",
-   "warn": "شمعة ضخ/تصريف قبل 9 يوم (طار إلى 0.8 وأغلق 0.537 بفوليوم 158x)، سعر منخفض جداً — سبريد واسع",
+   "warn": "شمعة ضخ/تصريف قبل 10 يوم (طار إلى 0.8 وأغلق 0.537 بفوليوم 174x)، سعر منخفض جداً — سبريد واسع",
    "data": {
     "float": null,
     "shares": 5386816,
@@ -1387,282 +1869,6 @@
    "session": "post"
   },
   {
-   "ticker": "LONA",
-   "price": null,
-   "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 2.54–2.57 وفشل كسرها (أو سحب سيولة تحت 2.49 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (2.03–2.29، ص54)",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)",
-   "data": {
-    "float": 7776766,
-    "shares": 13076348,
-    "last_split": "عكسي 1:10 (2025-09-18)",
-    "split": {
-     "factor": "1:10",
-     "date": "2025-09-18",
-     "reverse": true,
-     "days": 460,
-     "recent": false
-    },
-    "country_ar": "أمريكي",
-    "industry": "Biotechnology",
-    "short_available": null,
-    "runner": {
-     "pct": 2.3672987546526936,
-     "from": 4.21999979019165,
-     "from_date": "2026-02-17",
-     "to": 14.210000038146973,
-     "to_date": "2026-03-18",
-     "is_runner": true
-    }
-   },
-   "levels": {
-    "demand_low": 2.54,
-    "demand_high": 2.5654,
-    "stop": 2.48,
-    "breakout": null,
-    "targets": [
-     2.58,
-     2.71
-    ]
-   },
-   "state": "NO_DATA",
-   "state_ar": "لا توجد بيانات سعر",
-   "alert": false,
-   "session": "post"
-  },
-  {
-   "ticker": "SAGT",
-   "price": null,
-   "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 0.74–0.7474 وفشل كسرها (أو سحب سيولة تحت 0.694 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.592–0.666، ص54)",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "",
-   "data": {
-    "float": 7600320,
-    "shares": 20750000,
-    "last_split": null,
-    "split": {},
-    "country_ar": "ماليزي",
-    "industry": "Software - Application",
-    "short_available": null,
-    "runner": {
-     "pct": 2.0243902935434286,
-     "from": 0.4099999964237213,
-     "from_date": "2026-10-19",
-     "to": 1.2400000095367432,
-     "to_date": "2026-11-17",
-     "is_runner": true
-    }
-   },
-   "levels": {
-    "demand_low": 0.74,
-    "demand_high": 0.7474,
-    "stop": 0.6939,
-    "breakout": null,
-    "targets": [
-     0.773,
-     0.79
-    ]
-   },
-   "state": "NO_DATA",
-   "state_ar": "لا توجد بيانات سعر",
-   "alert": false,
-   "session": "post"
-  },
-  {
-   "ticker": "MTEN",
-   "price": 0.92,
-   "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 0.96–0.9696 وفشل كسرها (أو سحب سيولة تحت 0.882 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.768–0.864، ص54)",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "صيني عالي التذبذب — خطر (ص71)، شمعة ضخ/تصريف قبل 16 يوم (طار إلى 2.21 وأغلق 1.11 بفوليوم 109x)، اختراق وهمي سابق (Bull Trap — ص19، ص57)",
-   "data": {
-    "float": 1080568,
-    "shares": 1527882,
-    "last_split": "عكسي 1:5 (2026-11-30)",
-    "split": {
-     "factor": "1:5",
-     "date": "2026-11-30",
-     "reverse": true,
-     "days": 22,
-     "recent": true,
-     "open_after": 1.0299999713897705,
-     "high_after": 1.2599999904632568
-    },
-    "country_ar": "صيني",
-    "industry": "Metal Fabrication",
-    "short_available": null,
-    "runner": {
-     "pct": 10.899999618530273,
-     "from": 4.0,
-     "from_date": "2026-05-21",
-     "to": 47.599998474121094,
-     "to_date": "2026-06-09",
-     "is_runner": true
-    }
-   },
-   "levels": {
-    "demand_low": 0.96,
-    "demand_high": 0.9696,
-    "stop": 0.8819,
-    "breakout": null,
-    "targets": [
-     0.99,
-     1.0681
-    ]
-   },
-   "alert": false,
-   "state": "WAITING",
-   "state_ar": "تحت منطقة الطلب (0.96) — ينتظر استرداد أو المنطقة الأعمق",
-   "session": "post"
-  },
-  {
-   "ticker": "AMSS",
-   "price": 0.1199,
-   "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 0.11–0.1111 وفشل كسرها (أو سحب سيولة تحت 0.11 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.088–0.099، ص54)",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "حركة السعر متقطعة (6 أسعار إغلاق مختلفة في 20 يوم)، سعر منخفض جداً — سبريد واسع",
-   "data": {
-    "float": 5460092,
-    "shares": 12152149,
-    "last_split": null,
-    "split": {},
-    "country_ar": "أمريكي",
-    "industry": "Beverages - Wineries & Distilleries",
-    "short_available": null,
-    "runner": {
-     "pct": 1.5233333905537925,
-     "from": 3.0,
-     "from_date": "2026-05-26",
-     "to": 7.570000171661377,
-     "to_date": "2026-05-27",
-     "is_runner": true
-    }
-   },
-   "levels": {
-    "demand_low": 0.11,
-    "demand_high": 0.1111,
-    "stop": 0.1099,
-    "breakout": null,
-    "targets": [
-     0.1207,
-     0.14
-    ]
-   },
-   "alert": false,
-   "state": "WAITING",
-   "state_ar": "فوق منطقة الطلب بـ 8% — الطلبات تنتظر 0.11–0.1111 (لا مطاردة)",
-   "session": "post"
-  },
-  {
-   "ticker": "SDOT",
-   "price": 1.03,
-   "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 1.01–1.02 وفشل كسرها (أو سحب سيولة تحت 1.01 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.808–0.909، ص54)",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "توه مدبل: من 1.01 إلى 2.39، شمعة ضخ/تصريف حديثة (سلوك قروبات وهم)، شمعة ضخ/تصريف قبل 0 يوم (طار إلى 2.39 وأغلق 1.21 بفوليوم 437x)، رفض عند MA20 (ص64)",
-   "data": {
-    "float": 1431001,
-    "shares": 1710966,
-    "last_split": "عكسي 1:20 (2026-05-27)",
-    "split": {
-     "factor": "1:20",
-     "date": "2026-05-27",
-     "reverse": true,
-     "days": 209,
-     "recent": true,
-     "open_after": 3.25,
-     "high_after": 106.0
-    },
-    "country_ar": "أمريكي",
-    "industry": "Farm Products",
-    "short_available": null,
-    "runner": {
-     "pct": 36.695589841367706,
-     "from": 2.812000036239624,
-     "from_date": "2026-06-02",
-     "to": 106.0,
-     "to_date": "2026-07-02",
-     "is_runner": true
-    }
-   },
-   "levels": {
-    "demand_low": 1.01,
-    "demand_high": 1.0201,
-    "stop": 1.0,
-    "breakout": null,
-    "targets": [
-     1.23,
-     1.48
-    ]
-   },
-   "alert": false,
-   "state": "WAITING",
-   "state_ar": "فوق منطقة الطلب بـ 1% — الطلبات تنتظر 1.01–1.0201 (لا مطاردة)",
-   "session": "post"
-  },
-  {
-   "ticker": "CODX",
-   "price": 0.4772,
-   "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 0.49–0.4949 وفشل كسرها (أو سحب سيولة تحت 0.49 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.392–0.441، ص54)",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "توه مدبل: من 0.99 إلى 2.86، شمعة ضخ/تصريف قبل 8 يوم (طار إلى 2.86 وأغلق 1.36 بفوليوم 1708x)، سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)، سعر منخفض جداً — سبريد واسع",
-   "data": {
-    "float": 416779,
-    "shares": 521779,
-    "last_split": "عكسي 1:25 (2026-11-24)",
-    "split": {
-     "factor": "1:25",
-     "date": "2026-11-24",
-     "reverse": true,
-     "days": 28,
-     "recent": true,
-     "open_after": 3.619999885559082,
-     "high_after": 5.21999979019165
-    },
-    "country_ar": "أمريكي",
-    "industry": "Medical Devices",
-    "short_available": null,
-    "runner": {
-     "pct": 9.746031746031745,
-     "from": 31.5,
-     "from_date": "2026-05-15",
-     "to": 338.5,
-     "to_date": "2026-05-28",
-     "is_runner": true
-    }
-   },
-   "levels": {
-    "demand_low": 0.49,
-    "demand_high": 0.4949,
-    "stop": 0.4899,
-    "breakout": null,
-    "targets": [
-     0.707,
-     0.99
-    ]
-   },
-   "alert": false,
-   "state": "BELOW_STOP",
-   "state_ar": "تحت وقف القائمة 0.4899 — الدعم مكسور، الانتظار أعمق (ص54)",
-   "session": "post"
-  },
-  {
    "ticker": "BIRD",
    "price": 1.0,
    "price_label": "أفتر ماركت",
@@ -1700,7 +1906,7 @@
     "stop": 0.9149,
     "breakout": null,
     "targets": [
-     1.0462,
+     1.04,
      1.08
     ]
    },
@@ -1710,324 +1916,52 @@
    "session": "post"
   },
   {
-   "ticker": "AXG",
-   "price": 0.5,
+   "ticker": "BYAH",
+   "price": 1.17,
    "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 0.5–0.505 وفشل كسرها (أو سحب سيولة تحت 0.4 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.4–0.45، ص54)",
+   "note": "اختبار منطقة 1.1–1.11 وفشل كسرها (أو سحب سيولة تحت 1.1 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.88–0.99، ص54)",
    "source": "قائمة الارتكاز (تطبيق الملف)",
    "added": "",
    "label": "قائمة الارتكاز",
-   "warn": "صيني عالي التذبذب — خطر (ص71)، توه مدبل: من 0.5 إلى 1.07، فلوت Yahoo 0.20M غير منطقي مقابل عدد الأسهم 3.06M — الفلتر على عدد الأسهم",
+   "warn": "صيني عالي التذبذب — خطر (ص71)، شمعة ضخ/تصريف قبل 12 يوم (طار إلى 2.89 وأغلق 2.23 بفوليوم 15x)، فلوت Yahoo 0.57M غير منطقي مقابل عدد الأسهم 5.72M — الفلتر على عدد الأسهم",
    "data": {
     "float": null,
-    "shares": 3055497,
-    "last_split": "عكسي 1:200 (2026-10-29)",
+    "shares": 5720533,
+    "last_split": "عكسي 1:8 (2026-08-06)",
     "split": {
-     "factor": "1:200",
-     "date": "2026-10-29",
+     "factor": "1:8",
+     "date": "2026-08-06",
      "reverse": true,
-     "days": 54,
+     "days": 138,
      "recent": true,
-     "open_after": 5.360000133514404,
-     "high_after": 5.360000133514404
+     "open_after": 2.696000099182129,
+     "high_after": 6.639999866485596
     },
-    "country_ar": "صيني (هونغ كونغ)",
-    "industry": "Capital Markets",
+    "country_ar": "صيني",
+    "industry": "Household & Personal Products",
     "short_available": null,
     "runner": {
-     "pct": 1.1400001049041748,
-     "from": 0.5,
-     "from_date": "2026-12-08",
-     "to": 1.0700000524520874,
-     "to_date": "2026-12-11",
+     "pct": 5.22243516580378,
+     "from": 8.343999862670898,
+     "from_date": "2026-05-22",
+     "to": 51.91999816894531,
+     "to_date": "2026-06-08",
      "is_runner": true
     }
    },
    "levels": {
-    "demand_low": 0.5,
-    "demand_high": 0.505,
-    "stop": 0.3999,
+    "demand_low": 1.1,
+    "demand_high": 1.111,
+    "stop": 1.09,
     "breakout": null,
     "targets": [
-     0.572,
-     0.67
-    ]
-   },
-   "alert": false,
-   "state": "IN_ZONE",
-   "state_ar": "داخل منطقة الطلب 0.5–0.505 — متابعة فقط؛ الإشارة عند اكتمال شروط ص86 بشمعة يومية أو 4 ساعات",
-   "session": "post"
-  },
-  {
-   "ticker": "BBLG",
-   "price": 0.2701,
-   "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 0.253–0.261 وفشل كسرها (أو سحب سيولة تحت 0.234 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.2024–0.2277، ص54)",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)، سعر منخفض جداً — سبريد واسع",
-   "data": {
-    "float": 3098378,
-    "shares": 3389057,
-    "last_split": "عكسي 1:6 (2025-06-10)",
-    "split": {
-     "factor": "1:6",
-     "date": "2025-06-10",
-     "reverse": true,
-     "days": 560,
-     "recent": false
-    },
-    "country_ar": "أمريكي",
-    "industry": "Biotechnology",
-    "short_available": null,
-    "runner": {
-     "pct": 0.5111111573651568,
-     "from": 0.3149999976158142,
-     "from_date": "2026-11-06",
-     "to": 0.47600001096725464,
-     "to_date": "2026-11-12",
-     "is_runner": false
-    }
-   },
-   "levels": {
-    "demand_low": 0.253,
-    "demand_high": 0.261,
-    "stop": 0.2339,
-    "breakout": null,
-    "targets": [
-     0.2643,
-     0.275
+     1.17,
+     1.26
     ]
    },
    "alert": false,
    "state": "WAITING",
-   "state_ar": "فوق منطقة الطلب بـ 3% — الطلبات تنتظر 0.253–0.261 (لا مطاردة)",
-   "session": "post"
-  },
-  {
-   "ticker": "CABR",
-   "price": null,
-   "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 0.6–0.612 وفشل كسرها (أو سحب سيولة تحت 0.6 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.48–0.54، ص54)",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "شمعة ضخ/تصريف قبل 13 يوم (طار إلى 0.85 وأغلق 0.67 بفوليوم 7x)، سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)",
-   "data": {
-    "float": 3577265,
-    "shares": 11503940,
-    "last_split": null,
-    "split": {},
-    "country_ar": "أمريكي",
-    "industry": "Drug Manufacturers - Specialty & Generic",
-    "short_available": null,
-    "runner": {
-     "pct": 0.8589744882941059,
-     "from": 0.7799999713897705,
-     "from_date": "2025-12-24",
-     "to": 1.4500000476837158,
-     "to_date": "2026-01-06",
-     "is_runner": false
-    }
-   },
-   "levels": {
-    "demand_low": 0.6,
-    "demand_high": 0.612,
-    "stop": 0.5999,
-    "breakout": null,
-    "targets": [
-     0.706,
-     0.73
-    ]
-   },
-   "state": "NO_DATA",
-   "state_ar": "لا توجد بيانات سعر",
-   "alert": false,
-   "session": "post"
-  },
-  {
-   "ticker": "ICU",
-   "price": 0.482601,
-   "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 0.55–0.5555 وفشل كسرها (أو سحب سيولة تحت 0.55 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.44–0.495، ص54)",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "شمعة ضخ/تصريف قبل 5 يوم (طار إلى 0.95 وأغلق 0.636 بفوليوم 571x)، سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)، سعر منخفض جداً — سبريد واسع",
-   "data": {
-    "float": 5247285,
-    "shares": 5326826,
-    "last_split": "عكسي 1:10 (2026-01-05)",
-    "split": {
-     "factor": "1:10",
-     "date": "2026-01-05",
-     "reverse": true,
-     "days": 351,
-     "recent": false,
-     "open_after": 2.572999954223633,
-     "high_after": 5.380000114440918
-    },
-    "country_ar": "أمريكي",
-    "industry": "Biotechnology",
-    "short_available": null,
-    "runner": {
-     "pct": 1.3816425059567212,
-     "from": 2.069999933242798,
-     "from_date": "2026-03-24",
-     "to": 4.929999828338623,
-     "to_date": "2026-04-06",
-     "is_runner": true
-    }
-   },
-   "levels": {
-    "demand_low": 0.55,
-    "demand_high": 0.5555,
-    "stop": 0.5499,
-    "breakout": null,
-    "targets": [
-     0.62,
-     0.7345
-    ]
-   },
-   "alert": false,
-   "state": "BELOW_STOP",
-   "state_ar": "تحت وقف القائمة 0.5499 — الدعم مكسور، الانتظار أعمق (ص54)",
-   "session": "post"
-  },
-  {
-   "ticker": "SNOA",
-   "price": 1.0985,
-   "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 1.05–1.07 وفشل كسرها (أو سحب سيولة تحت 0.72 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.84–0.945، ص54)",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)",
-   "data": {
-    "float": 5041549,
-    "shares": 5061593,
-    "last_split": "عكسي 1:20 (2024-08-30)",
-    "split": {
-     "factor": "1:20",
-     "date": "2024-08-30",
-     "reverse": true,
-     "days": 844,
-     "recent": false
-    },
-    "country_ar": "أمريكي",
-    "industry": "Drug Manufacturers - Specialty & Generic",
-    "short_available": null,
-    "runner": {
-     "pct": 0.5972221256406258,
-     "from": 0.7200000286102295,
-     "from_date": "2026-11-20",
-     "to": 1.149999976158142,
-     "to_date": "2026-12-01",
-     "is_runner": false
-    }
-   },
-   "levels": {
-    "demand_low": 1.05,
-    "demand_high": 1.07,
-    "stop": 0.7199,
-    "breakout": null,
-    "targets": [
-     1.09,
-     1.15
-    ]
-   },
-   "alert": false,
-   "state": "WAITING",
-   "state_ar": "فوق منطقة الطلب بـ 3% — الطلبات تنتظر 1.05–1.07 (لا مطاردة)",
-   "session": "post"
-  },
-  {
-   "ticker": "CVRX",
-   "price": 0.38,
-   "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 0.383–0.3868 وفشل كسرها (أو سحب سيولة تحت 0.383 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.3064–0.3447، ص54)",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "الفلووت وعدد الأسهم غير معروفين — تحقق يدوياً قبل أي دخول (أسهم فيصل ≤8M)، سعر منخفض جداً — سبريد واسع",
-   "data": {
-    "float": null,
-    "shares": null,
-    "last_split": null,
-    "split": {},
-    "country_ar": "",
-    "industry": "",
-    "short_available": null,
-    "runner": {
-     "pct": 1.0406321246389951,
-     "from": 4.429999828338623,
-     "from_date": "2026-02-18",
-     "to": 9.039999961853027,
-     "to_date": "2026-03-19",
-     "is_runner": true
-    }
-   },
-   "levels": {
-    "demand_low": 0.383,
-    "demand_high": 0.3868,
-    "stop": 0.3829,
-    "breakout": null,
-    "targets": [
-     0.4433,
-     0.479
-    ]
-   },
-   "alert": false,
-   "state": "BELOW_STOP",
-   "state_ar": "تحت وقف القائمة 0.3829 — الدعم مكسور، الانتظار أعمق (ص54)",
-   "session": "post"
-  },
-  {
-   "ticker": "MYSE",
-   "price": 0.5979,
-   "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 0.64–0.6464 وفشل كسرها (أو سحب سيولة تحت 0.548 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.512–0.576، ص54)",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "توه مدبل: من 0.64 إلى 1.43",
-   "data": {
-    "float": 4901896,
-    "shares": 5196430,
-    "last_split": "عكسي 1:10 (2023-09-20)",
-    "split": {
-     "factor": "1:10",
-     "date": "2023-09-20",
-     "reverse": true,
-     "days": 1189,
-     "recent": false
-    },
-    "country_ar": "أمريكي",
-    "industry": "Software - Application",
-    "short_available": null,
-    "runner": {
-     "pct": 3.404580330502765,
-     "from": 1.309999942779541,
-     "from_date": "2026-04-10",
-     "to": 5.769999980926514,
-     "to_date": "2026-04-16",
-     "is_runner": true
-    }
-   },
-   "levels": {
-    "demand_low": 0.64,
-    "demand_high": 0.6464,
-    "stop": 0.5479,
-    "breakout": null,
-    "targets": [
-     0.72,
-     0.7709
-    ]
-   },
-   "alert": false,
-   "state": "WAITING",
-   "state_ar": "تحت منطقة الطلب (0.64) — ينتظر استرداد أو المنطقة الأعمق",
+   "state_ar": "فوق منطقة الطلب بـ 5% — الطلبات تنتظر 1.1–1.111 (لا مطاردة)",
    "session": "post"
   },
   {
@@ -2064,6 +1998,47 @@
     "targets": [
      2.975,
      3.09
+    ]
+   },
+   "state": "NO_DATA",
+   "state_ar": "لا توجد بيانات سعر",
+   "alert": false,
+   "session": "post"
+  },
+  {
+   "ticker": "PMEC",
+   "price": null,
+   "price_label": "أفتر ماركت",
+   "note": "رجوع لاختبار 0.35 والثبات فوقه بشمعة يومية أو 4 ساعات (لا شراء للاختراق نفسه ص20، ص68)، والطلبات Limit عند 0.3535–0.343",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "توه مدبل: من 0.25 إلى 0.55، اختراق وهمي سابق (Bull Trap — ص19، ص57)، سعر منخفض جداً — سبريد واسع",
+   "data": {
+    "float": 5254812,
+    "shares": 38692211,
+    "last_split": null,
+    "split": {},
+    "country_ar": "سنغافوري",
+    "industry": "Specialty Business Services",
+    "short_available": null,
+    "runner": {
+     "pct": 1.2000000476837158,
+     "from": 0.25,
+     "from_date": "2026-12-08",
+     "to": 0.550000011920929,
+     "to_date": "2026-12-11",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 0.343,
+    "demand_high": 0.3535,
+    "stop": 0.3329,
+    "breakout": null,
+    "targets": [
+     0.364,
+     0.419
     ]
    },
    "state": "NO_DATA",
@@ -2109,8 +2084,8 @@
     "stop": 0.1999,
     "breakout": null,
     "targets": [
-     0.277,
-     0.29
+     0.29,
+     0.3
     ]
    },
    "alert": false,
@@ -2119,80 +2094,86 @@
    "session": "post"
   },
   {
-   "ticker": "TMS",
-   "price": null,
+   "ticker": "ALAR",
+   "price": 0.9044,
    "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 2.85–2.92 وفشل كسرها (أو سحب سيولة تحت 2.85 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (2.28–2.56، ص54)",
+   "note": "اختبار منطقة 0.9–0.909 وفشل كسرها (أو سحب سيولة تحت 0.87 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.72–0.81، ص54)",
    "source": "قائمة الارتكاز (تطبيق الملف)",
    "added": "",
    "label": "قائمة الارتكاز",
-   "warn": "رفض عند MA20 (ص64)، الفلووت وعدد الأسهم غير معروفين — تحقق يدوياً قبل أي دخول (أسهم فيصل ≤8M)",
+   "warn": "توه مدبل: من 0.62 إلى 1.36، شمعة ضخ/تصريف قبل 4 يوم (طار إلى 1.36 وأغلق 1.16 بفوليوم 29x)",
    "data": {
-    "float": null,
-    "shares": null,
-    "last_split": null,
-    "split": {},
-    "country_ar": "",
-    "industry": "",
+    "float": 7927231,
+    "shares": 7472705,
+    "last_split": "عكسي 1:10 (2022-11-08)",
+    "split": {
+     "factor": "1:10",
+     "date": "2022-11-08",
+     "reverse": true,
+     "days": 1505,
+     "recent": false
+    },
+    "country_ar": "إسرائيلي",
+    "industry": "Software - Infrastructure",
     "short_available": null,
     "runner": {
-     "pct": 0.9424603245936525,
-     "from": 5.039999961853027,
-     "from_date": "2026-07-31",
-     "to": 9.789999961853027,
-     "to_date": "2026-08-17",
-     "is_runner": false
-    }
-   },
-   "levels": {
-    "demand_low": 2.845,
-    "demand_high": 2.92,
-    "stop": 2.84,
-    "breakout": null,
-    "targets": [
-     3.1799,
-     3.54
-    ]
-   },
-   "state": "NO_DATA",
-   "state_ar": "لا توجد بيانات سعر",
-   "alert": false,
-   "session": "post"
-  },
-  {
-   "ticker": "GMM",
-   "price": null,
-   "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 0.921–0.9302 وفشل كسرها (أو سحب سيولة تحت 0.812 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.7368–0.8289، ص54)",
-   "source": "قائمة الارتكاز (تطبيق الملف)",
-   "added": "",
-   "label": "قائمة الارتكاز",
-   "warn": "شمعة ضخ/تصريف قبل 8 يوم (طار إلى 1.2 وأغلق 1.01 بفوليوم 65x)، الفلووت وعدد الأسهم غير معروفين — تحقق يدوياً قبل أي دخول (أسهم فيصل ≤8M)",
-   "data": {
-    "float": null,
-    "shares": null,
-    "last_split": null,
-    "split": {},
-    "country_ar": "",
-    "industry": "",
-    "short_available": null,
-    "runner": {
-     "pct": 4.802171248387295,
-     "from": 0.8289999961853027,
-     "from_date": "2026-11-05",
-     "to": 4.809999942779541,
-     "to_date": "2026-11-16",
+     "pct": 1.1935483932991304,
+     "from": 0.6200000047683716,
+     "from_date": "2026-12-10",
+     "to": 1.3600000143051147,
+     "to_date": "2026-12-16",
      "is_runner": true
     }
    },
    "levels": {
-    "demand_low": 0.921,
-    "demand_high": 0.9302,
-    "stop": 0.8119,
+    "demand_low": 0.9,
+    "demand_high": 0.909,
+    "stop": 0.8699,
     "breakout": null,
     "targets": [
-     1.02,
-     1.08
+     0.9713,
+     1.03
+    ]
+   },
+   "alert": false,
+   "state": "IN_ZONE",
+   "state_ar": "داخل منطقة الطلب 0.9–0.909 — متابعة فقط؛ الإشارة عند اكتمال شروط ص86 بشمعة يومية أو 4 ساعات",
+   "session": "post"
+  },
+  {
+   "ticker": "ALPS",
+   "price": null,
+   "price_label": "أفتر ماركت",
+   "note": "اختبار منطقة 1.14–1.16 وفشل كسرها (أو سحب سيولة تحت 0.387 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.916–1.03، ص54)",
+   "source": "قائمة الارتكاز (تطبيق الملف)",
+   "added": "",
+   "label": "قائمة الارتكاز",
+   "warn": "توه مدبل: من 0.387 إلى 0.84",
+   "data": {
+    "float": null,
+    "shares": 6336012.600000001,
+    "last_split": null,
+    "split": {},
+    "country_ar": "",
+    "industry": "",
+    "short_available": null,
+    "runner": {
+     "pct": 2.7984497401537785,
+     "from": 0.3869999945163727,
+     "from_date": "2026-12-03",
+     "to": 1.4700000286102295,
+     "to_date": "2026-12-18",
+     "is_runner": true
+    }
+   },
+   "levels": {
+    "demand_low": 1.145,
+    "demand_high": 1.1564,
+    "stop": 0.3869,
+    "breakout": null,
+    "targets": [
+     1.2138,
+     1.34
     ]
    },
    "state": "NO_DATA",
@@ -2204,11 +2185,11 @@
    "ticker": "MBIO",
    "price": 0.21,
    "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 0.205–0.207 وفشل كسرها (أو سحب سيولة تحت 0.205 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.164–0.1845، ص54)",
+   "note": "اختبار منطقة 0.205–0.207 وفشل كسرها (أو سحب سيولة تحت 0.2 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.164–0.1845، ص54)",
    "source": "قائمة الارتكاز (تطبيق الملف)",
    "added": "",
    "label": "قائمة الارتكاز",
-   "warn": "شمعة ضخ/تصريف قبل 8 يوم (طار إلى 0.302 وأغلق 0.269 بفوليوم 380x)، سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)، سعر منخفض جداً — سبريد واسع",
+   "warn": "شمعة ضخ/تصريف قبل 9 يوم (طار إلى 0.302 وأغلق 0.269 بفوليوم 367x)، سهم طبي — الخبر قد يغير الاتجاه (ص72، ص94)، سعر منخفض جداً — سبريد واسع",
    "data": {
     "float": 5354587,
     "shares": 6738693,
@@ -2235,7 +2216,7 @@
    "levels": {
     "demand_low": 0.205,
     "demand_high": 0.207,
-    "stop": 0.2049,
+    "stop": 0.1999,
     "breakout": null,
     "targets": [
      0.2196,
@@ -2248,44 +2229,44 @@
    "session": "post"
   },
   {
-   "ticker": "PMAX",
-   "price": 1.04,
+   "ticker": "EPSM",
+   "price": 0.6301,
    "price_label": "أفتر ماركت",
-   "note": "اختبار منطقة 1.0–1.01 وفشل كسرها (أو سحب سيولة تحت 0.99 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.8–0.9، ص54)",
+   "note": "اختبار منطقة 0.623–0.64 وفشل كسرها (أو سحب سيولة تحت 0.535 ثم استرداد) + شمعة انعكاس يومية أو 4 ساعات بفوليوم يتحسن (ص86)؛ وإذا كسرها وبقي تحتها فالانتظار أعمق 10–20% (0.4984–0.5607، ص54)",
    "source": "قائمة الارتكاز (تطبيق الملف)",
    "added": "",
    "label": "قائمة الارتكاز",
-   "warn": "توه مدبل: من 0.99 إلى 2.89، شمعة ضخ/تصريف قبل 5 يوم (طار إلى 4.2 وأغلق 3.14 بفوليوم 41x)، الفلووت وعدد الأسهم غير معروفين — تحقق يدوياً قبل أي دخول (أسهم فيصل ≤8M)",
+   "warn": "صيني عالي التذبذب — خطر (ص71)، توه مدبل: من 0.623 إلى 1.92، شمعة ضخ/تصريف قبل 3 يوم (طار إلى 0.826 وأغلق 0.67 بفوليوم 25x)",
    "data": {
-    "float": null,
-    "shares": null,
+    "float": 2634673,
+    "shares": 2649034,
     "last_split": null,
     "split": {},
-    "country_ar": "",
-    "industry": "",
+    "country_ar": "صيني",
+    "industry": "Beverages - Wineries & Distilleries",
     "short_available": null,
     "runner": {
-     "pct": 2.826666514078776,
-     "from": 3.0,
-     "from_date": "2026-09-02",
-     "to": 11.479999542236328,
-     "to_date": "2026-09-24",
+     "pct": 4.818181456941561,
+     "from": 0.33000001311302185,
+     "from_date": "2026-11-23",
+     "to": 1.9199999570846558,
+     "to_date": "2026-12-14",
      "is_runner": true
     }
    },
    "levels": {
-    "demand_low": 1.0,
-    "demand_high": 1.01,
-    "stop": 0.9899,
+    "demand_low": 0.623,
+    "demand_high": 0.64,
+    "stop": 0.5349,
     "breakout": null,
     "targets": [
-     1.17,
-     2.1
+     0.666,
+     0.711
     ]
    },
    "alert": false,
-   "state": "WAITING",
-   "state_ar": "فوق منطقة الطلب بـ 3% — الطلبات تنتظر 1–1.01 (لا مطاردة)",
+   "state": "IN_ZONE",
+   "state_ar": "داخل منطقة الطلب 0.623–0.64 — متابعة فقط؛ الإشارة عند اكتمال شروط ص86 بشمعة يومية أو 4 ساعات",
    "session": "post"
   }
  ]

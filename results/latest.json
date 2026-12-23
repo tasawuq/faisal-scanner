@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-23T22:20:35.111581+00:00",
- "generated_at_et": "2026-12-23T17:20:35.111581-05:00",
+ "generated_at_utc": "2026-12-23T22:32:24.699731+00:00",
+ "generated_at_et": "2026-12-23T17:32:24.699731-05:00",
  "session": "post",
  "provider": "yahoo",
  "funnel": {
@@ -20,7 +20,7 @@
   "ready": 0,
   "watch": 91,
   "momentum": 0,
-  "ext_quotes": 60,
+  "ext_quotes": 0,
   "ext_movers_5pct": 0
  },
  "ready": [],
@@ -229,10 +229,7 @@
     },
     "last_split": "عكسي 1:6 (2026-09-25)",
     "short_available": null,
-    "short_pct_float": 0.1328,
-    "ext_price": 0.7766,
-    "ext_chg": -0.038861414999999996,
-    "ext_session": "post"
+    "short_pct_float": 0.1328
    },
    "news": []
   },
@@ -437,10 +434,7 @@
     },
     "last_split": "عكسي 1:20 (2026-05-04)",
     "short_available": null,
-    "short_pct_float": 0.0729,
-    "ext_price": 1.98,
-    "ext_chg": -0.038834915,
-    "ext_session": "post"
+    "short_pct_float": 0.0729
    },
    "news": []
   },
@@ -645,10 +639,7 @@
     "industry": "",
     "split": {},
     "last_split": null,
-    "short_available": null,
-    "ext_price": 0.1371,
-    "ext_chg": -0.0345071,
-    "ext_session": "post"
+    "short_available": null
    },
    "news": []
   },
@@ -867,10 +858,7 @@
      "high_after": 9.699999809265137
     },
     "last_split": "عكسي 1:80 (2026-11-06)",
-    "short_available": null,
-    "ext_price": 1.711,
-    "ext_chg": -0.022285733,
-    "ext_session": "post"
+    "short_available": null
    },
    "news": [
     {
@@ -1515,10 +1503,7 @@
     },
     "last_split": "عكسي 1:120 (2025-04-10)",
     "short_available": null,
-    "short_pct_float": 0.0392,
-    "ext_price": 0.441,
-    "ext_chg": -0.026275067,
-    "ext_session": "post"
+    "short_pct_float": 0.0392
    },
    "news": []
   },
@@ -2559,10 +2544,7 @@
     },
     "last_split": "عكسي 222:1000 (2026-04-13)",
     "short_available": null,
-    "short_pct_float": 0.3038,
-    "ext_price": 0.9898,
-    "ext_chg": -0.02960785,
-    "ext_session": "post"
+    "short_pct_float": 0.3038
    },
    "news": []
   },
@@ -2773,10 +2755,7 @@
     },
     "last_split": "عكسي 1:6 (2026-10-07)",
     "short_available": null,
-    "short_pct_float": 0.0011999999,
-    "ext_price": 0.9597,
-    "ext_chg": 0.010316894,
-    "ext_session": "post"
+    "short_pct_float": 0.0011999999
    },
    "news": []
   },
@@ -8505,6 +8484,7 @@
  ],
  "momentum": [],
  "errors": [
+  "yahoo quotes empty in post — nasdaq fallback 0/60",
   "nasdaq splits: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time"
  ],
  "ext_debug": [],

@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-02T00:10:08.447688+00:00",
- "generated_at_et": "2027-01-01T19:10:08.447688-05:00",
+ "generated_at_utc": "2027-01-02T00:35:20.400672+00:00",
+ "generated_at_et": "2027-01-01T19:35:20.400672-05:00",
  "session": "post",
  "provider": "yahoo",
  "funnel": {
@@ -20,7 +20,7 @@
   "ready": 2,
   "watch": 79,
   "momentum": 0,
-  "ext_quotes": 0,
+  "ext_quotes": 60,
   "ext_movers_5pct": 0
  },
  "ready": [
@@ -220,7 +220,10 @@
     },
     "last_split": "عكسي 1:12 (2025-12-08)",
     "short_available": null,
-    "short_pct_float": 0.2399
+    "short_pct_float": 0.2399,
+    "ext_price": 2.5846,
+    "ext_chg": -0.037392914,
+    "ext_session": "post"
    },
    "news": [
     {
@@ -427,7 +430,10 @@
     },
     "last_split": "عكسي 1:8 (2026-06-01)",
     "short_available": null,
-    "short_pct_float": 0.0436
+    "short_pct_float": 0.0436,
+    "ext_price": 2.9001,
+    "ext_chg": -0.013571451000000002,
+    "ext_session": "post"
    },
    "news": []
   }
@@ -717,12 +723,14 @@
    "waiting_for": [
     "تحت المتوسطات ثم بدأ يستعيدها: كان تحت المتوسطات الثلاثة خلال القاعدة، وما بدأ يستعيدها (MA20 1.35 فوق السعر) (ص66/ص82/ص84/ص86)",
     "شمعة انعكاس عند الدعم: آخر شمعة يومية مو انعكاس (ص82/ص86)",
-    "مرور وقت كافٍ بعد شمعة الضخ/التصريف (ص10، ص20)"
+    "مرور وقت كافٍ بعد شمعة الضخ/التصريف (ص10، ص20)",
+    "السعر في الأفتر 1.05 تحت الوقف — الدعم مكسور حالياً"
    ],
    "flags": [
     "صيني عالي التذبذب — خطر (ص71)",
     "شمعة ضخ/تصريف قبل 18 يوم (طار إلى 2.89 وأغلق 2.23 بفوليوم 15x)",
-    "فلوت Yahoo 0.57M غير منطقي مقابل عدد الأسهم 5.72M — الفلتر على عدد الأسهم"
+    "فلوت Yahoo 0.57M غير منطقي مقابل عدد الأسهم 5.72M — الفلتر على عدد الأسهم",
+    "نزل في الأفتر تحت الوقف (1.05)"
    ],
    "tags": [
     "تقسيم عكسي حديث 1:8 (2026-08-06) — افتتح بعده 2.7 وأعلى سعر 6.64",
@@ -754,7 +762,8 @@
     "last_date": "2026-12-31",
     "neck": null,
     "static_wait": [
-     "مرور وقت كافٍ بعد شمعة الضخ/التصريف (ص10، ص20)"
+     "مرور وقت كافٍ بعد شمعة الضخ/التصريف (ص10، ص20)",
+     "السعر في الأفتر 1.05 تحت الوقف — الدعم مكسور حالياً"
     ],
     "p86": {
      "checks": {
@@ -854,7 +863,10 @@
     },
     "last_split": "عكسي 1:8 (2026-08-06)",
     "short_available": null,
-    "short_pct_float": 0.0094
+    "short_pct_float": 0.0094,
+    "ext_price": 1.0501,
+    "ext_chg": -0.062410746,
+    "ext_session": "post"
    },
    "news": []
   },
@@ -1061,7 +1073,10 @@
     "split": {},
     "last_split": null,
     "short_available": null,
-    "short_pct_float": 0.024600001
+    "short_pct_float": 0.024600001,
+    "ext_price": 0.8,
+    "ext_chg": 0.0,
+    "ext_session": "post"
    },
    "news": []
   },
@@ -1470,7 +1485,10 @@
     },
     "last_split": "عادي 1606:1000 (2026-06-16)",
     "short_available": null,
-    "short_pct_float": 0.056399997
+    "short_pct_float": 0.056399997,
+    "ext_price": 0.578026,
+    "ext_chg": 0.044122079999999994,
+    "ext_session": "post"
    },
    "news": []
   },
@@ -8892,7 +8910,6 @@
  ],
  "momentum": [],
  "errors": [
-  "yahoo quotes empty in post — nasdaq fallback 0/60",
   "nasdaq splits: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time"
  ],
  "ext_debug": [],
